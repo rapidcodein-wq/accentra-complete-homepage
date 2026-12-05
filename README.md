@@ -1,4 +1,4 @@
-# Accentra Partners on Vercel
+# Accentra Accounting on Vercel
 
 ## Run locally
 
