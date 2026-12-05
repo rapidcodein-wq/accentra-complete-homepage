@@ -725,7 +725,7 @@
   {
     "path": "services/cfo-services",
     "title": "CFO Services",
-    "description": "CFO services and part-time CFO staffing are not currently offered by Accentra Partners.",
+    "description": "CFO services and part-time CFO staffing are not currently offered by Accentra Accounting.",
     "group": "Service availability",
     "sections": [
       {
@@ -753,7 +753,7 @@
   {
     "path": "services/hire-part-time-cfo",
     "title": "Hire a Part-Time CFO",
-    "description": "CFO services and part-time CFO staffing are not currently offered by Accentra Partners.",
+    "description": "CFO services and part-time CFO staffing are not currently offered by Accentra Accounting.",
     "group": "Service availability",
     "sections": [
       {
@@ -864,7 +864,7 @@
   {
     "path": "careers",
     "title": "Careers at Accentra",
-    "description": "Information for accounting professionals interested in future opportunities with Accentra Partners.",
+    "description": "Information for accounting professionals interested in future opportunities with Accentra Accounting.",
     "group": "Company",
     "sections": [
       {
