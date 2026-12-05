@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import "./globals.css";
-export const metadata: Metadata = {title:{default:"Accentra Partners | Your Accounting Outsourcing Partner",template:"%s | Accentra Partners"},description:"An extended accounting team for US CPA firms, accounting practices and bookkeeping businesses. Explore bookkeeping, tax preparation and offshore staffing.",icons:{icon:{url:"/favicon.svg",type:"image/svg+xml",sizes:"any"}}};
+export const metadata: Metadata = {title:{default:"Accentra Accounting | Your Accounting Outsourcing Partner",template:"%s | Accentra Accounting"},description:"An extended accounting team for US CPA firms, accounting practices and bookkeeping businesses. Explore bookkeeping, tax preparation and offshore staffing.",icons:{icon:{url:"/favicon.svg",type:"image/svg+xml",sizes:"any"}}};
 
 const resetScrollOnReload = `
   (() => {
