@@ -3,9 +3,9 @@
     "path": "blogs/choosing-outsourced-bookkeeping",
     "title": "How to Compare Outsourced Bookkeeping Services for US CPA Firms",
     "description": "Compare outsourced bookkeeping providers using the same sample close, review checklist, and total cost per accepted client file.",
-    "answer": "For a US CPA firm, the best comparison is one ordinary client close. Give each provider the same scope and check whether the returned workpapers let your reviewer sign off without rebuilding the file.",
+    "answer": "For a recurring monthly close, agree on transaction coding, bank and credit card reconciliations, and the reports your reviewer needs. Spell out any accounts payable or receivable support separately. Use one sample client file to compare what each provider delivers and how much work your reviewer still has to do.",
     "group": "Hiring & outsourcing",
-    "thumb": "/images/blog/choosing-outsourced-bookkeeping.webp",
+    "thumb": "/images/blog/bookkeeping-editorial-photo.webp",
     "datePublished": "2026-12-02",
     "sections": [
       {
@@ -38,7 +38,12 @@
       "/blogs/bookkeeping-outsourcing-pilot",
       "/blogs/outsourced-bookkeeping-cost-comparison"
     ],
-    "dateModified": "2026-12-02"
+    "dateModified": "2026-12-05",
+    "thumbAlt": "Colleagues comparing financial paperwork beside a calculator",
+    "photoCredit": {
+      "name": "Mikhail Nilov",
+      "url": "https://www.pexels.com/photo/analyzing-a-document-over-a-wooden-table-6964077/"
+    }
   },
   {
     "path": "blogs/choosing-outsourced-tax",
@@ -115,10 +120,10 @@
   },
   {
     "path": "blogs/outsource-1040-tax-preparation-pilot",
-    "title": "How to Pilot Outsourced 1040 Tax Preparation",
+    "title": "Outsourced 1040 Tax Preparation for CPA Firms: A Pilot Guide",
     "description": "Choose a first batch of individual returns, define a review-ready 1040 file, and measure how much reviewer time the pilot frees up.",
     "group": "Tax season",
-    "thumb": "/images/blog/outsource-1040-tax-preparation-pilot.webp",
+    "thumb": "/images/blog/tax-editorial-photo.webp",
     "sections": [
       {
         "title": "Send a small, representative batch",
@@ -127,6 +132,10 @@
       {
         "title": "Make the intake status explicit",
         "text": "Each file should have a prior-year reference if available, the current organizer or intake notes, indexed source documents, a named reviewer, and an internal due date. Use one status for incomplete intake and another for work ready to prepare. Otherwise a five-day-old file might look late when it has been sitting without its missing source document.\n\nExample intake note: “Wage and interest documents received. Client mentioned a brokerage account on the organizer, but the statement is missing. Intake owner will follow up. Keep the file out of the preparation batch until the reviewer clears it.”"
+      },
+      {
+        "title": "Agree on what stays with the CPA firm",
+        "text": "Before the pilot starts, name the person who handles client follow-up, clears software diagnostics, and accepts each file. Use a sample 1040 to show how the preparer should document an unresolved item and what the reviewer needs before signing and filing."
       },
       {
         "title": "Ask for the draft and its review trail",
@@ -143,8 +152,13 @@
       "/blogs/tax-preparation-handoff",
       "/blogs"
     ],
-    "answer": "Pilot outsourced 1040 preparation with a small batch of complete, representative returns. Ask for indexed workpapers, a draft, and an issue log. Compare active review time and material corrections against similar files your team prepared.",
-    "dateModified": "2026-12-02"
+    "answer": "In an Accentra pilot, the preparer returns the draft 1040, supporting workpapers, and a list of unresolved items. Your CPA firm handles final review, signing, and filing. Agree upfront on who follows up with the client and who clears software diagnostics.",
+    "dateModified": "2026-12-05",
+    "thumbAlt": "Paper tax forms and a calculator on a green desk",
+    "photoCredit": {
+      "name": "Nataliya Vaitkevich",
+      "url": "https://www.pexels.com/photo/tax-documents-on-the-table-6863184/"
+    }
   },
   {
     "path": "blogs/form-1065-workpaper-handoff-checklist",
@@ -1248,7 +1262,7 @@
   },
   {
     "path": "blogs/outsourced-bookkeeping-cost-comparison",
-    "title": "What Does Outsourced Bookkeeping Cost Your Firm per Client?",
+    "title": "Outsourced Bookkeeping Costs for CPA Firms: Compare Cost per Client",
     "description": "A monthly quote describes the invoice. To compare providers or decide whether to hire, calculate the cost of delivering one accepted client file, including the time your own team spends finishing it.",
     "group": "Hiring & outsourcing",
     "sections": [
@@ -1271,9 +1285,14 @@
       "/blogs/bookkeeping-outsourcing-pilot",
       "/blogs"
     ],
-    "thumb": "/images/blog/outsourced-bookkeeping-cost-comparison.webp",
-    "answer": "Compare the cost of an accepted client close. Include provider fees, reviewer time, and predictable rework so you can compare two quotes on the same scope.",
-    "dateModified": "2026-12-02"
+    "thumb": "/images/blog/cost-editorial-photo.webp",
+    "answer": "Add the provider fee, software or onboarding costs, and the time your team spends on review and rework. Divide by the number of accepted client files. Use the same scope and reporting deadlines when comparing hourly, fixed-fee, or dedicated support.",
+    "dateModified": "2026-12-05",
+    "thumbAlt": "An accountant working on financial reports with a laptop and calculator",
+    "photoCredit": {
+      "name": "Tima Miroshnichenko",
+      "url": "https://www.pexels.com/photo/an-accountant-s-workspace-6694492/"
+    }
   },
   {
     "path": "blogs/accounts-payable-outsourcing-controls",

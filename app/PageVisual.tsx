@@ -1,5 +1,5 @@
 // Select editorial artwork by subject. Policy pages use a text-only layout.
-export default function PageVisual({subject, image}:{subject:string;image?:string}){
+export default function PageVisual({subject, image, alt = ''}:{subject:string;image?:string;alt?:string}){
   if(/privacy|terms|do.not.sell/i.test(subject))return null;
   const editorial: [RegExp,string][]=[
     [/podcast/i,'podcast'], [/webinar/i,'webinar'], [/events/i,'events'], [/guide|insights/i,'guides'],
@@ -23,5 +23,5 @@ export default function PageVisual({subject, image}:{subject:string;image?:strin
   ];
   const match=art.find(([pattern])=>pattern.test(subject));
   const src=image||(scene?'/images/editorial/'+scene[1]+'.webp':match?'/images/blog/'+match[1]+'.webp':/about|team|partner|contact|consultation|serve/i.test(subject)?'/images/team.webp':'/images/office.webp');
-  return <img className="page-visual" src={src} width="960" height="540" alt=""/>;
+  return <img className="page-visual" src={src} width="960" height="540" alt={alt}/>;
 }
