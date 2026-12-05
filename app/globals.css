@@ -472,3 +472,38 @@ footer .footer-grid>div>a:not(:has(img)),footer h4,.footer-brand p,.placeholder,
     border-radius: 0 12px 12px 0;
   }
 }
+
+.header-banner {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: center;
+  gap: 2px 14px;
+  background: var(--navy);
+  color: #fff;
+  padding: 9px 16px;
+  text-align: center;
+  font-size: clamp(12px, 1.4vw, 14px);
+  line-height: 1.5;
+}
+
+.header-banner p {
+  margin: 0;
+}
+
+.header-banner a {
+  color: #fff;
+  font-weight: 700;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.header-banner a:hover,
+.header-banner a:focus-visible {
+  color: #a9e7e2;
+}
+
+.header-banner a span {
+  display: inline-block;
+  margin-left: 2px;
+}
