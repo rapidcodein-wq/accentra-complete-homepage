@@ -3,9 +3,9 @@
     "path": "blogs/choosing-outsourced-bookkeeping",
     "title": "How to Compare Outsourced Bookkeeping Services for US CPA Firms",
     "description": "Compare outsourced bookkeeping providers using the same sample close, review checklist, and total cost per accepted client file.",
-    "answer": "For a recurring monthly close, agree on transaction coding, bank and credit card reconciliations, and the reports your reviewer needs. Spell out any accounts payable or receivable support separately. Use one sample client file to compare what each provider delivers and how much work your reviewer still has to do.",
+    "answer": "For a US CPA firm, the best comparison is one ordinary client close. Give each provider the same scope and check whether the returned workpapers let your reviewer sign off without rebuilding the file.",
     "group": "Hiring & outsourcing",
-    "thumb": "/images/blog/bookkeeping-editorial-photo.webp",
+    "thumb": "/images/blog/choosing-outsourced-bookkeeping.webp",
     "datePublished": "2026-12-02",
     "sections": [
       {
@@ -38,20 +38,15 @@
       "/blogs/bookkeeping-outsourcing-pilot",
       "/blogs/outsourced-bookkeeping-cost-comparison"
     ],
-    "dateModified": "2026-12-05",
-    "thumbAlt": "Colleagues comparing financial paperwork beside a calculator",
-    "photoCredit": {
-      "name": "Mikhail Nilov",
-      "url": "https://www.pexels.com/photo/analyzing-a-document-over-a-wooden-table-6964077/"
-    }
+    "dateModified": "2026-12-02"
   },
   {
     "path": "blogs/choosing-outsourced-tax",
     "title": "How to Choose an Outsourced Tax Preparation Partner for a US CPA Firm",
     "description": "Compare outsourced tax preparation partners on file scope, reviewer time, workpaper quality, and who owns each step of the handoff.",
-    "answer": "Choose a partner by reviewing a representative draft and the supporting workpapers in your firm’s workflow. The draft should make source documents easy to find, leave open issues visible, and keep final review and filing with your firm.",
+    "answer": "Choose an outsourced tax preparation partner by testing a small batch of returns your CPA firm routinely handles. Ask for draft returns, indexed workpapers, and an open-items list in your firm’s workflow. Use reviewer time and rework to judge the pilot. Final review, signing, and filing stay with your firm.",
     "group": "Tax season",
-    "thumb": "/images/blog/choosing-outsourced-tax.webp",
+    "thumb": "/images/blog/tax-preparation-partner-photo.webp",
     "datePublished": "2026-12-02",
     "sections": [
       {
@@ -84,7 +79,12 @@
       "/blogs/outsource-1040-tax-preparation-pilot",
       "/blogs/tax-return-review-queue-cpa-firms"
     ],
-    "dateModified": "2026-12-02"
+    "dateModified": "2026-12-05",
+    "thumbAlt": "An accountant working on financial reports with a laptop and calculator",
+    "photoCredit": {
+      "name": "Tima Miroshnichenko",
+      "url": "https://www.pexels.com/photo/an-accountant-s-workspace-6694492/"
+    }
   },
   {
     "path": "blogs/choosing-outsourced-accounting",
@@ -197,7 +197,7 @@
     "title": "1120-S Tax Workpapers: A CPA Firm Review Checklist",
     "description": "Set up an S corporation review file with a stable trial balance, shareholder activity records, and a clear trail for draft changes.",
     "group": "Tax season",
-    "thumb": "/images/blog/1120s-tax-workpapers-review-checklist.webp",
+    "thumb": "/images/blog/1120s-workpapers-review-photo.webp",
     "sections": [
       {
         "title": "Set a clear trial balance cutoff",
@@ -221,8 +221,13 @@
       "/blogs/form-1065-workpaper-handoff-checklist",
       "/blogs"
     ],
-    "answer": "A review-ready 1120-S file starts with an approved trial balance and a clear record of shareholder activity, changes to supporting schedules, and open questions. Every draft change should tie back to supporting evidence or a documented reviewer decision.",
-    "dateModified": "2026-12-02"
+    "answer": "For a Form 1120-S review, start with the agreed trial balance, a reconciliation of draft adjustments, and supporting schedules for shareholder activity. Make it easy for the reviewer to trace draft figures to the workpapers and see which questions still need a decision.",
+    "dateModified": "2026-12-05",
+    "thumbAlt": "Colleagues reviewing financial paperwork at a desk with a calculator",
+    "photoCredit": {
+      "name": "Mikhail Nilov",
+      "url": "https://www.pexels.com/photo/analyzing-a-document-over-a-wooden-table-6964077/"
+    }
   },
   {
     "path": "blogs/tax-return-review-queue-cpa-firms",
@@ -1262,7 +1267,7 @@
   },
   {
     "path": "blogs/outsourced-bookkeeping-cost-comparison",
-    "title": "Outsourced Bookkeeping Costs for CPA Firms: Compare Cost per Client",
+    "title": "What Does Outsourced Bookkeeping Cost Your Firm per Client?",
     "description": "A monthly quote describes the invoice. To compare providers or decide whether to hire, calculate the cost of delivering one accepted client file, including the time your own team spends finishing it.",
     "group": "Hiring & outsourcing",
     "sections": [
@@ -1285,14 +1290,9 @@
       "/blogs/bookkeeping-outsourcing-pilot",
       "/blogs"
     ],
-    "thumb": "/images/blog/cost-editorial-photo.webp",
-    "answer": "Add the provider fee, software or onboarding costs, and the time your team spends on review and rework. Divide by the number of accepted client files. Use the same scope and reporting deadlines when comparing hourly, fixed-fee, or dedicated support.",
-    "dateModified": "2026-12-05",
-    "thumbAlt": "An accountant working on financial reports with a laptop and calculator",
-    "photoCredit": {
-      "name": "Tima Miroshnichenko",
-      "url": "https://www.pexels.com/photo/an-accountant-s-workspace-6694492/"
-    }
+    "thumb": "/images/blog/outsourced-bookkeeping-cost-comparison.webp",
+    "answer": "Compare the cost of an accepted client close. Include provider fees, reviewer time, and predictable rework so you can compare two quotes on the same scope.",
+    "dateModified": "2026-12-02"
   },
   {
     "path": "blogs/accounts-payable-outsourcing-controls",
