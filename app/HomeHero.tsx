@@ -60,7 +60,7 @@ export default function HomeHero() {
   return (
     <section
       className="wrap hero-carousel"
-      aria-label="Accentra Partners services"
+      aria-label="Accentra Accounting services"
       aria-roledescription="carousel"
       onMouseEnter={() => setHovered(true)}
       onMouseLeave={() => setHovered(false)}
