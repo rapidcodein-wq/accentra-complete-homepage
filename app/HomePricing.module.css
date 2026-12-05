@@ -1,0 +1,87 @@
+.section {
+  max-width: 960px;
+  scroll-margin-top: 100px;
+}
+
+.grid {
+  width: 100%;
+  table-layout: fixed;
+  border-collapse: collapse;
+  font-size: 1rem;
+}
+
+.grid th,
+.grid td {
+  padding: clamp(10px, 1.5vw, 18px);
+  border: 1px solid #c5d2e2;
+  text-align: left;
+  vertical-align: top;
+  overflow-wrap: anywhere;
+}
+
+.grid thead th {
+  background: #163657;
+  color: white;
+}
+
+.grid thead th:first-child {
+  width: 26%;
+}
+
+.grid thead th:nth-child(2) {
+  width: 25%;
+}
+
+.grid tbody tr:nth-child(even) {
+  background: #f5f8fe;
+}
+
+.rate {
+  color: var(--blue);
+}
+
+.rate strong {
+  font-size: clamp(1.15rem, 2vw, 1.65rem);
+}
+
+.rate span {
+  display: block;
+  margin-top: 5px;
+}
+
+.coverage {
+  margin: 0;
+  padding-left: 1.1em;
+  list-style: disc;
+}
+
+.coverage li + li {
+  margin-top: 4px;
+}
+
+.link {
+  display: block;
+  margin-top: 10px;
+  color: var(--blue);
+  font-size: .875rem;
+  font-weight: 500;
+  text-decoration: underline;
+  text-underline-offset: .2em;
+}
+
+.note {
+  margin-top: 14px;
+  color: var(--muted);
+}
+
+@media (max-width: 540px) {
+  .grid th,
+  .grid td {
+    padding: 10px 7px;
+    font-size: .875rem;
+  }
+
+  .grid thead th:nth-child(2) {
+    width: 28%;
+  }
+}

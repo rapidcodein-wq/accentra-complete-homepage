@@ -1,0 +1,1434 @@
+[
+  {
+    "path": "blogs/choosing-outsourced-bookkeeping",
+    "title": "How to Compare Outsourced Bookkeeping Services for US CPA Firms",
+    "description": "Compare outsourced bookkeeping providers using the same sample close, review checklist, and total cost per accepted client file.",
+    "answer": "For a US CPA firm, the best comparison is one ordinary client close. Give each provider the same scope and check whether the returned workpapers let your reviewer sign off without rebuilding the file.",
+    "group": "Hiring & outsourcing",
+    "thumb": "/images/blog/choosing-outsourced-bookkeeping.webp",
+    "datePublished": "2026-12-02",
+    "sections": [
+      {
+        "title": "What should the quote cover?",
+        "text": "Specify the reporting period, expected transaction volume, number of bank and card accounts, and the accounting software. Ask whether reconciliations, review notes, and follow-up corrections are included. List cleanup, client contact, and approval of adjustments separately so every quote covers the same work."
+      },
+      {
+        "title": "What does an accepted close look like?",
+        "text": "Ask for the reconciliations, a trial balance, supporting schedules, and an issue log. Your reviewer should be able to trace one significant balance from the trial balance to the supporting schedule and source evidence. Ask the provider to show where a missing statement or unresolved transaction would appear."
+      },
+      {
+        "title": "How do you compare two offers?",
+        "text": "Use reviewer time as part of the cost. In a hypothetical comparison, a $300 fee plus two review hours at an internal cost of $100 per hour totals $500. A $390 fee plus 45 minutes of review totals $465. Compare equivalent client files and track whether the difference repeats."
+      },
+      {
+        "title": "What should happen before the pilot expands?",
+        "text": "Agree on who can change a posted entry, answer a client question, and accept a finished close. Run a second period on the same client after addressing the first period’s recurring review notes. Add clients when the handoff is repeatable and someone in your firm has time to review them."
+      },
+      {
+        "title": "Which pricing model fits the workload?",
+        "text": "Ask for a per-client or fixed-scope quote when the account count, close dates, and output are predictable. Hourly pricing can make sense for cleanup when missing records make effort uncertain. A dedicated monthly role is easier to assess when you have a steady queue and someone at your firm to prioritize work. Compare total cost per accepted close under each model using the same assumptions."
+      },
+      {
+        "title": "Use the same questions with every provider",
+        "text": "Ask what happens if the bank statement arrives late, how many correction rounds are included, whether unused hours carry forward, and who covers the file if the assigned bookkeeper is away. Record the answers in the same quote worksheet. Flag any item the provider has not priced before comparing totals."
+      }
+    ],
+    "related": [
+      "/services/white-label-bookkeeping",
+      "/blogs/bookkeeping-outsourcing-pilot",
+      "/blogs/outsourced-bookkeeping-cost-comparison"
+    ],
+    "dateModified": "2026-12-02"
+  },
+  {
+    "path": "blogs/choosing-outsourced-tax",
+    "title": "How to Choose an Outsourced Tax Preparation Partner for a US CPA Firm",
+    "description": "Compare outsourced tax preparation partners on file scope, reviewer time, workpaper quality, and who owns each step of the handoff.",
+    "answer": "Choose a partner by reviewing a representative draft and the supporting workpapers in your firm’s workflow. The draft should make source documents easy to find, leave open issues visible, and keep final review and filing with your firm.",
+    "group": "Tax season",
+    "thumb": "/images/blog/choosing-outsourced-tax.webp",
+    "datePublished": "2026-12-02",
+    "sections": [
+      {
+        "title": "Which returns belong in the first batch?",
+        "text": "List the return types and states you expect to send. Choose a few complete files of similar complexity so your reviewers can compare like with like. Set aside files with unresolved client facts or unfamiliar positions until the engagement lead defines how they should be handled."
+      },
+      {
+        "title": "What should a prepared file include?",
+        "text": "Ask for the draft return, indexed workpapers, a short summary of material changes, and unresolved issues with owners. During the sample review, pick a figure from the draft and trace it back to the source. Confirm that the draft version matches the workpapers and the reviewer can access the references."
+      },
+      {
+        "title": "What should your engagement lead approve before access?",
+        "text": "Document which people need access, which systems they can use, how credentials and permissions are managed, and when access ends. Have your firm review applicable disclosure, consent, and data handling requirements before sharing client information. Use a redacted or fictional file when comparing providers without approved access."
+      },
+      {
+        "title": "What tells you whether the partnership is working?",
+        "text": "Track active review minutes, material corrections, and reopened files alongside turnaround. Compare the results with your normal process for comparable returns. Agree on who updates the workpapers after review and run a second batch before committing a larger share of the season’s work."
+      },
+      {
+        "title": "Ask the reviewer to trace one draft figure",
+        "text": "Use a fictional file with wages, interest, and an incomplete brokerage statement. Ask the preparer to show where the wage amount came from, where a source document is indexed, and how the missing statement is flagged. A reviewer should be able to find each item without asking the preparer where it lives."
+      },
+      {
+        "title": "Compare turnaround using two separate clocks",
+        "text": "Track how long the complete file spends with the preparer, then how long the draft waits for review. Mark time blocked by missing documents separately. Compare total time through firm signoff as well as time to first draft, since a quick draft can still create extra review work."
+      }
+    ],
+    "related": [
+      "/services/tax-preparation",
+      "/blogs/outsource-1040-tax-preparation-pilot",
+      "/blogs/tax-return-review-queue-cpa-firms"
+    ],
+    "dateModified": "2026-12-02"
+  },
+  {
+    "path": "blogs/choosing-outsourced-accounting",
+    "title": "What Should US CPA Firms Include in an Outsourced Accounting Scope?",
+    "description": "Define the tasks, handoffs, review responsibilities, and acceptance criteria for outsourced accounting services at a US CPA firm.",
+    "answer": "Start with one recurring workflow, such as monthly close. Define what the accounting team prepares, what evidence comes back, who can authorize changes, and when your firm considers the work complete.",
+    "group": "Practice management",
+    "thumb": "/images/blog/choosing-outsourced-accounting.webp",
+    "datePublished": "2026-12-02",
+    "sections": [
+      {
+        "title": "Which work can be assigned as a recurring workflow?",
+        "text": "Look for tasks with clear inputs and repeatable outputs. A bank reconciliation can start with the ledger and statement and finish with a dated tie-out and named exceptions. A reporting pack depends on approved balances and an agreed format. Assign deliverables in the order they can actually be finished."
+      },
+      {
+        "title": "How do you write a handoff someone can follow?",
+        "text": "Name the source system, input owner, cutoff, preparer, reviewer, and acceptance check. For a credit card reconciliation, specify which statement month to use, where open items go, who approves any proposed entries, and how the reviewer marks the reconciliation accepted."
+      },
+      {
+        "title": "Who owns exceptions and approvals?",
+        "text": "Give each exception an owner and a point at which it should be raised. A duplicate bank feed may go back to the bookkeeping lead. An ambiguous client transaction may need the engagement team. Record what can proceed while an issue is open and who can approve the final entry or report."
+      },
+      {
+        "title": "When is it time to expand the scope?",
+        "text": "Review one complete cycle. Compare the agreed output with what was delivered and note how much time your team spent chasing missing inputs or correcting repeat issues. Fix the instructions and repeat the workflow before adding new clients or taking on another close dependency."
+      }
+    ],
+    "related": [
+      "/services/accounting-bookkeeping",
+      "/blogs/outsourcing-scope-checklist",
+      "/blogs/month-end-close-checklist-cpa-firms"
+    ]
+  },
+  {
+    "path": "blogs/outsource-1040-tax-preparation-pilot",
+    "title": "How to Pilot Outsourced 1040 Tax Preparation",
+    "description": "Choose a first batch of individual returns, define a review-ready 1040 file, and measure how much reviewer time the pilot frees up.",
+    "group": "Tax season",
+    "thumb": "/images/blog/outsource-1040-tax-preparation-pilot.webp",
+    "sections": [
+      {
+        "title": "Send a small, representative batch",
+        "text": "Start with five to ten complete files that resemble the work you would actually send next. Include a few straightforward wage-and-interest returns and one or two slightly more involved files your reviewers know well. Have a manager screen for unfamiliar states, unclear prior-year positions, and missing support. Keep those files in a separate queue until the scope for them is clear.\n\nGive the preparer one approved sample, with access appropriate to the engagement, showing where the draft, workpaper references, diagnostics, and open questions belong. A short walkthrough of that file is often more useful than a long procedure document."
+      },
+      {
+        "title": "Make the intake status explicit",
+        "text": "Each file should have a prior-year reference if available, the current organizer or intake notes, indexed source documents, a named reviewer, and an internal due date. Use one status for incomplete intake and another for work ready to prepare. Otherwise a five-day-old file might look late when it has been sitting without its missing source document.\n\nExample intake note: “Wage and interest documents received. Client mentioned a brokerage account on the organizer, but the statement is missing. Intake owner will follow up. Keep the file out of the preparation batch until the reviewer clears it.”"
+      },
+      {
+        "title": "Ask for the draft and its review trail",
+        "text": "Use the firm’s software and naming rules. Ask for a draft return, indexed workpapers, a short summary of significant changes from the previous year, and an issue list that says what the preparer checked and who should act next. A reviewer should be able to open the related source document directly from the workpaper reference.\n\nSeparate missing client facts from questions that require the firm’s tax judgment. Agree on where answers are recorded, who updates the draft, and who closes each issue. Final review and filing stay with your firm."
+      },
+      {
+        "title": "Decide with reviewer time",
+        "text": "Track active review minutes per return, the number of material corrections, and the number of files reopened after delivery. Compare similar files from your normal process. Keep preparation turnaround as a separate measure so a fast handoff cannot hide extra work for the reviewer.\n\nReview the first two files together. If the same note appears twice, change the instructions and apply the fix to the rest of the batch. Expand only when a second batch shows that the reviewer can move through the work consistently."
+      }
+    ],
+    "related": [
+      "/blogs/choosing-outsourced-tax",
+      "/services/tax-preparation",
+      "/blogs/tax-preparation-handoff",
+      "/blogs"
+    ],
+    "answer": "Pilot outsourced 1040 preparation with a small batch of complete, representative returns. Ask for indexed workpapers, a draft, and an issue log. Compare active review time and material corrections against similar files your team prepared.",
+    "dateModified": "2026-12-02"
+  },
+  {
+    "path": "blogs/form-1065-workpaper-handoff-checklist",
+    "title": "Form 1065 Workpaper Handoff Checklist for CPA Firms",
+    "description": "Prepare a cleaner Form 1065 review package with a tied trial balance, partner activity schedules, and clear ownership of open questions.",
+    "group": "Tax season",
+    "thumb": "/images/blog/form-1065-workpaper-handoff-checklist.webp",
+    "sections": [
+      {
+        "title": "Agree on the source balances",
+        "text": "Give the preparer one dated trial balance with a clear status. Include the prior-year workpaper index and firm-approved mapping where available. If the trial balance can still change, identify the owner of adjustments and agree on how a replacement version will be communicated.\n\nTie the opening figures to the reference your firm uses and flag unexplained differences. Record who prepared and reviewed the tie-out. Keep draft adjustments in a separate log so a reviewer can see exactly which figures changed."
+      },
+      {
+        "title": "Build a partner activity schedule",
+        "text": "Start with the opening amounts your firm has approved. Record contributions, distributions, ownership changes, and any unusual transactions with dates and source references. Keep documented activity and unresolved treatment questions distinguishable at a glance.\n\nExample note: “The ledger shows a transfer from Partner B on June 18. Bank support is attached. The file contains no record of its purpose. Reviewer to confirm treatment with the engagement lead.” That gives the reviewer a specific decision instead of a vague request to check the capital schedule."
+      },
+      {
+        "title": "Keep allocations in the review queue",
+        "text": "Include the agreement and amendments available to the engagement team. Tell the preparer which allocation memo or firm-approved instructions to apply. If the current records conflict with last year’s ownership schedule or the agreement is missing an amendment, raise the issue for review before treating the draft as ready.\n\nPut partner identifiers in the approved system and use safe references in shared issue notes. Where state details are relevant, note what was provided, what is still open, and who is responsible for collecting it."
+      },
+      {
+        "title": "Send one organized review package",
+        "text": "Group the draft, trial balance tie-outs, partner activity and open items in the order your reviewers use. Mark items that can be reviewed now and items blocked by an unresolved fact. Open the package from the reviewer’s account before delivery to check that links and permissions work.\n\nAfter review, carry any standing decisions into the next year’s firm-approved instructions. Keep temporary assumptions and one-off client responses with the current file."
+      }
+    ],
+    "related": [
+      "/services/tax-preparation",
+      "/blogs/1120s-tax-workpapers-review-checklist",
+      "/blogs"
+    ],
+    "answer": "Hand off one dated trial balance, a partner activity schedule, the current agreement and approved allocation instructions, and an issue log. Mark missing records and decisions for the engagement team before releasing the draft for final review.",
+    "dateModified": "2026-12-02"
+  },
+  {
+    "path": "blogs/1120s-tax-workpapers-review-checklist",
+    "title": "1120-S Tax Workpapers: A CPA Firm Review Checklist",
+    "description": "Set up an S corporation review file with a stable trial balance, shareholder activity records, and a clear trail for draft changes.",
+    "group": "Tax season",
+    "thumb": "/images/blog/1120s-tax-workpapers-review-checklist.webp",
+    "sections": [
+      {
+        "title": "Set a clear trial balance cutoff",
+        "text": "Record the entity, period, export date, and version at the top of the lead sheet. Give the preparer a prior-year reference and any approved year-end journals. Mark late journals with their approval status, so a reviewer can trace the figures used in the draft back to a specific export.\n\nKeep a short bridge between the approved books and the tax workpapers. Include a source reference and reviewer disposition for each difference. If the books are still moving, assign one person to announce the next accepted version and update affected schedules."
+      },
+      {
+        "title": "Pull shareholder activity into a single schedule",
+        "text": "Put shareholder-level activity in one workpaper with transaction dates and links to the supporting records. Record who supplied any ownership updates. Flag gaps between legal records, accounting entries, and the prior-year file for your firm to resolve.\n\nA good note might say: “The ledger shows two payments coded to distributions in July. One has supporting documentation. The second has only a bank memo. The reviewer has the two transaction references and will confirm the classification.”"
+      },
+      {
+        "title": "Check which schedules changed",
+        "text": "Identify which workpapers need attention because the facts changed. Common review areas include asset additions or disposals, changes in debt, and unusual payroll or account movements. Have the preparer reference invoices, statements, or payroll summaries as applicable. Note missing support alongside the related line.\n\nUse a short changes summary. A reviewer should be able to tell which amounts rolled forward, which tie to new evidence, and which require a decision. This also gives the reviewer a basis for assigning questions to the right person."
+      },
+      {
+        "title": "Define what review-ready means",
+        "text": "Have the preparer deliver the draft, tie-outs, open issues, and relevant software diagnostics. Give each issue an owner and label any item that blocks final review. Update the schedules and issue log together after each revision so the draft and the supporting file describe the same figures.\n\nAsk the first reviewer where they looked twice for the same information. Reorder the checklists and references around that answer before handing off another batch."
+      }
+    ],
+    "related": [
+      "/services/tax-preparation",
+      "/blogs/form-1065-workpaper-handoff-checklist",
+      "/blogs"
+    ],
+    "answer": "A review-ready 1120-S file starts with an approved trial balance and a clear record of shareholder activity, changes to supporting schedules, and open questions. Every draft change should tie back to supporting evidence or a documented reviewer decision.",
+    "dateModified": "2026-12-02"
+  },
+  {
+    "path": "blogs/tax-return-review-queue-cpa-firms",
+    "title": "How to Fix a Tax Return Review Bottleneck",
+    "description": "Estimate weekly review capacity in minutes, set a limit on work in progress, and catch overloaded CPA reviewers before draft returns pile up.",
+    "group": "Tax season",
+    "thumb": "/images/blog/tax-return-review-queue-cpa-firms.webp",
+    "sections": [
+      {
+        "title": "Count the minutes each reviewer can protect",
+        "text": "Block out meetings, client calls, and scheduled time off before estimating capacity. Group returns by expected review effort using your own prior-season files. A queue of 40 returns tells you less than a queue with 18 hours of expected reviewer work and 12 hours available.\n\nFor example, 12 straightforward files at 20 minutes and six complex files at 70 minutes require 11 hours. If your two reviewers have ten hours available combined, the queue is already one hour over capacity before rework. Move the release date for some files or find another qualified reviewer."
+      },
+      {
+        "title": "Release work in reviewable batches",
+        "text": "Assign each batch to someone before asking the preparers to release it. Set a cutoff for when the next batch is accepted. When the queue is full, use prep time to finish source indexing, clear issues, or fix repeat review notes rather than creating more drafts that will sit.\n\nUse a simple queue with four working states: ready to prepare, in preparation, ready for review, and back for corrections. Mark blocked files with a reason and an owner so they can be excluded from the ready totals."
+      },
+      {
+        "title": "Separate corrections from judgment calls",
+        "text": "A wrong source reference can go straight back to the preparer. A material decision about a client fact or position belongs with the engagement team. Give reviewers a single place to route both types of issues and require updates to the draft and the relevant workpaper before marking a correction complete.\n\nTake five minutes at the same time each day to review the oldest waiting file, upcoming commitments, and top blockers. When one recurring correction causes the backlog, fix the checklist and verify the change on the next few files."
+      },
+      {
+        "title": "Check that the queue actually improved",
+        "text": "Look at the age of the oldest ready file, reviewer minutes by workload type, and how many files return for a second correction. Review those measures together. A shorter review queue can be a bad signal if more files are sitting unfinished in preparation.\n\nAfter two weeks, compare similar workloads and reset the release limit if needed. Use the team’s observed capacity as the basis for deciding whether more preparers will help."
+      }
+    ],
+    "related": [
+      "/blogs/choosing-outsourced-tax",
+      "/services/tax-preparation",
+      "/blogs/tax-season-capacity-planning",
+      "/blogs"
+    ],
+    "answer": "Estimate review time by return type, then release drafts in batches that fit the available reviewer hours. Track the oldest ready file and recurring corrections so additional preparation work doesn’t create a larger queue.",
+    "dateModified": "2026-12-02"
+  },
+  {
+    "path": "blogs/tax-ready-trial-balance-checklist",
+    "title": "Tax-Ready Trial Balance Checklist for CPA Firms",
+    "description": "Give your tax team a dated trial balance, supporting schedules, and a handoff note that distinguishes outstanding cleanup from review questions.",
+    "group": "Close & reporting",
+    "thumb": "/images/blog/tax-ready-trial-balance-checklist.webp",
+    "sections": [
+      {
+        "title": "Give tax one accepted version",
+        "text": "Identify the entity, fiscal period, software, and export timestamp. Label the version the tax team should use and keep it where both teams can find it. Agree who can reopen the books and how the tax team will hear about a posted change.\n\nKeep the detailed ledger with the export or link to its exact reporting period. If a journal lands after acceptance, list the affected accounts, the reason, and whether the tax team must refresh its working file."
+      },
+      {
+        "title": "Match balances to supporting schedules",
+        "text": "Build a short index showing which schedules support the major balances. Bank and credit card reconciliations, receivables and payables aging, debt statements, and fixed asset activity are common starting points. Choose the schedules based on the client, the balances, and your firm’s review scope.\n\nA useful schedule identifies the account and date, shows how the ending number was reached, and reconciles the difference to the ledger. Use a named exception where something remains unresolved. A blank cell leaves the next reviewer guessing."
+      },
+      {
+        "title": "Show which issues block the handoff",
+        "text": "Record the amount, what was checked, the evidence still missing, and who can resolve it. For example: “The loan schedule is $1,240 higher than the ledger. The December statement is attached. Bookkeeping lead to check the December payment split before the tax team relies on this balance.”\n\nDistinguish issues that prevent reliance on a figure from items your reviewer has approved for later follow-up. Give the tax team a short summary of material changes and any provisional numbers before it starts mapping."
+      },
+      {
+        "title": "Make the bridge repeatable",
+        "text": "Have bookkeeping hand over the accepted balance and support. Have tax own its mappings and document proposed adjustments in the review package. If tax identifies a posting that should go back to the books, route it through the agreed approval process and record whether it was posted.\n\nOn the next client, reuse the schedule index and handoff note. Track which accounts produced the most follow-up so those balances get extra attention in the next monthly close."
+      }
+    ],
+    "related": [
+      "/services/accounting-bookkeeping",
+      "/blogs/month-end-close-checklist-cpa-firms",
+      "/blogs"
+    ],
+    "answer": "Give the tax team a dated, accepted trial balance with reconciliations, supporting schedules, and an issue log. Identify which open items block reliance on a balance and who will resolve them.",
+    "dateModified": "2026-12-02"
+  },
+  {
+    "path": "blogs/ecommerce-payout-reconciliation",
+    "title": "Why an Ecommerce Payout Doesn’t Match Sales",
+    "description": "A merchant sells $4,800 over the weekend. On Tuesday, $4,301 lands in the bank. The owner asks where the other $499 went. The fastest place to start is the processor’s settlement report for that payout.",
+    "group": "Transaction workflows",
+    "thumb": "/images/blog/ecommerce-payout-reconciliation.webp",
+    "sections": [
+      {
+        "title": "Follow the settlement breakdown",
+        "text": "Suppose the report shows $250 in refunds, $144 in fees, and $105 held in reserve. Those amounts explain the difference, but each tells a different story. The reserve still needs tracking. Someone should be able to find it again when the processor releases it."
+      },
+      {
+        "title": "Leave a trail for review",
+        "text": "Put the payout ID, settlement period, bank deposit, and breakdown on one schedule. If the team can explain Tuesday’s deposit from that page, the next payout becomes a repeatable bookkeeping task."
+      },
+      {
+        "title": "Work the $4,800 example",
+        "text": "In this example, the settlement report shows $4,800 in captured sales, $350 in refunds, and $149 in processing fees. That leaves $4,301, which matches the bank deposit. Save the report under its payout ID and record the posting date next to it. If any deductions were already recorded in the sales ledger, check the clearing account before booking them again."
+      },
+      {
+        "title": "Know when a payout can close",
+        "text": "Match the net settlement to the deposit, then reconcile the remaining processor balance to activity paid out after cutoff. If the amount still differs, flag the payout ID, the unmatched amount, and the document you need. Leave the item open if the report cannot explain the difference."
+      }
+    ],
+    "related": [
+      "/services/bank-reconciliations",
+      "/blogs"
+    ],
+    "dateModified": "2026-12-02"
+  },
+  {
+    "path": "blogs/scope-bookkeeping-cleanup",
+    "title": "How to Scope a Bookkeeping Cleanup Before You Quote It",
+    "description": "“Six months behind” sounds like a scope. It only tells you how much calendar time has passed. One client may have six clean statements waiting to be entered. Another may have six months of duplicate bank feeds sitting on top of an uncertain opening balance.",
+    "group": "Hiring & outsourcing",
+    "thumb": "/images/blog/scope-bookkeeping-cleanup.webp",
+    "sections": [
+      {
+        "title": "Sample one month",
+        "text": "Ask for the last accepted reconciliation, a current trial balance, and statements for one representative month. Trace a handful of transactions from source to ledger. Record what’s missing, what appears twice, and which balances depend on an owner’s answer."
+      },
+      {
+        "title": "Price the work you found",
+        "text": "Use that sample to separate three jobs in your proposal: catching up routine entries, investigating exceptions, and correcting earlier periods. Give the client a decision point if the sample proves unrepresentative. That conversation is easier before your team has spent a week in the file."
+      },
+      {
+        "title": "Turn the sample into a scope you can quote",
+        "text": "Sample an ordinary month and one month with a known issue, such as a change in bank feeds. Write the scope in terms a reviewer can accept: reconcile two bank accounts and one credit card for January through June, deliver a dated trial balance, and list unresolved transactions. Note that opening-balance reconstruction requires a separate estimate if the sampled records show a mismatch."
+      },
+      {
+        "title": "Set the trigger for a revised quote",
+        "text": "Agree up front what changes the price. Examples include additional accounts, missing statements, or a prior period that needs reopening. If a trigger is hit, show the client the evidence and estimated extra effort before going beyond the agreed work. Record completed accounts separately so the team can continue on unaffected periods."
+      }
+    ],
+    "related": [
+      "/services/accounting-bookkeeping",
+      "/blogs"
+    ],
+    "dateModified": "2026-12-02"
+  },
+  {
+    "path": "blogs/inventory-count-cutoff",
+    "title": "The Inventory Count Agrees Until Someone Opens the Second Box",
+    "description": "A warehouse has 20 boxes on the shelf. The ledger says 240 units. At 12 units per box, the numbers appear to agree. Then the owner mentions that two boxes are open.",
+    "group": "Close & reporting",
+    "thumb": "/images/blog/inventory-count-cutoff.webp",
+    "sections": [
+      {
+        "title": "Capture what was counted",
+        "text": "Give the count team a way to record sealed boxes, loose units, damaged goods, and the time of the count. If shipments continue during counting, capture the last shipment and receipt references. Those details help the accountant distinguish a real shortage from stock that moved while the sheet was being completed."
+      },
+      {
+        "title": "Explain the variance",
+        "text": "When the count differs from the ledger, send the reviewer the original count, the conversion used, and the movement records. A proposed adjustment is much easier to assess when the reviewer can reconstruct what was physically there."
+      }
+    ],
+    "related": [
+      "/services/financial-reporting",
+      "/blogs"
+    ]
+  },
+  {
+    "path": "blogs/payroll-clearing-balance",
+    "title": "Payroll Clearing Has a Balance. What Should Your Bookkeeper Check?",
+    "description": "A payroll withdrawal appears in the bank on Thursday. Payday is Friday. The tax withdrawal leaves the following Monday. If the close falls between those dates, a clearing balance may have a straightforward explanation.",
+    "group": "Close & reporting",
+    "thumb": "/images/blog/payroll-clearing-balance.webp",
+    "sections": [
+      {
+        "title": "Trace a single payroll run",
+        "text": "Match the register to the posted journal, then mark each bank withdrawal against the component it settles. Keep net pay, taxes, processor fees, and any separate funding transactions identifiable. Follow outstanding amounts into the next statement period."
+      },
+      {
+        "title": "Write the handoff",
+        "text": "Identify the payroll run that created the balance, which amount cleared later, and which amount still needs investigation. “Payroll difference, please review” leaves the next person to repeat the entire exercise."
+      }
+    ],
+    "related": [
+      "/services/bank-reconciliations",
+      "/blogs"
+    ]
+  },
+  {
+    "path": "blogs/restaurant-deposit-cutoff",
+    "title": "A Café’s Saturday Sales Land on Tuesday. Which Close Gets the Deposit?",
+    "description": "Restaurant owners think in shifts. Payment processors work in batches. Banks report posting dates. A CPA reviewing a month-end weekend can be looking at three different dates for the same customer payment.",
+    "group": "Transaction workflows",
+    "thumb": "/images/blog/restaurant-deposit-cutoff.webp",
+    "sections": [
+      {
+        "title": "Follow Saturday’s batch",
+        "text": "Start with the café’s end-of-day report. Separate cash, cards, tips, and refunds. Follow the card batch into its processor settlement and then into the bank. Keep the original trading date visible beside the deposit date so the reviewer can apply the client’s accounting policy to the right activity."
+      },
+      {
+        "title": "Carry the deposit forward",
+        "text": "If a deposit is still pending at close, leave the batch ID and expected settlement evidence in the workpaper. Next month’s preparer should be able to clear it without asking the owner to explain Saturday night again."
+      }
+    ],
+    "related": [
+      "/services/bank-reconciliations",
+      "/blogs"
+    ]
+  },
+  {
+    "path": "blogs/quickbooks-migration-checks",
+    "title": "Moving a Client to QuickBooks Online? Test One Ordinary Tuesday",
+    "description": "A matching trial balance is a good migration check. It won’t tell you whether the client can still find an unpaid invoice, apply a receipt, or explain the balance on a supplier statement.",
+    "group": "Close & reporting",
+    "thumb": "/images/blog/quickbooks-migration-checks.webp",
+    "sections": [
+      {
+        "title": "Replay an ordinary day",
+        "text": "Pick a normal trading day before the conversion. Choose one invoice, one receipt, one bill, and one payment. In the new file, follow each transaction through its customer or vendor history. Then compare aged receivables, aged payables, and the bank reconciliation to the same cutoff in the old system."
+      },
+      {
+        "title": "Agree on the cutover",
+        "text": "Give every unexplained difference an owner before the team resumes routine posting. Keep a record of the final exports and the agreed cutover date. That gives the firm a clear answer when someone asks which system holds the source record."
+      }
+    ],
+    "related": [
+      "/services/accounting-bookkeeping",
+      "/blogs"
+    ]
+  },
+  {
+    "path": "blogs/contractor-job-cost-review",
+    "title": "A Contractor’s Margin Dropped. Check the Job Code Before Calling the Client",
+    "description": "One project looks unprofitable this month. Another looks unusually strong. Before drafting the client commentary, check whether a material purchase, subcontractor bill, or labor entry landed on the neighboring job.",
+    "group": "Close & reporting",
+    "thumb": "/images/blog/contractor-job-cost-review.webp",
+    "sections": [
+      {
+        "title": "Trace the unexpected cost",
+        "text": "Select the largest unexpected cost and trace it to the invoice, purchase order, and project reference. A supplier serving both jobs may use the same billing address. That address alone gives the bookkeeper little reason to choose one project over the other."
+      },
+      {
+        "title": "Confirm the allocation",
+        "text": "Send the project manager a narrow question with the document attached. Once the allocation is confirmed, record the basis and rerun both job reports. The client receives an explanation of the margin movement, and the next preparer has a rule for that supplier."
+      }
+    ],
+    "related": [
+      "/services/financial-reporting",
+      "/blogs"
+    ]
+  },
+  {
+    "path": "blogs/time-zone-accounting-handoff",
+    "title": "How to Hand Off an Accounting Question Across Time Zones",
+    "description": "At the end of the US workday, “Can you check this?” can cost a full day. The receiving team may know the file well and still lack the one detail needed to proceed.",
+    "group": "Practice management",
+    "thumb": "/images/blog/time-zone-accounting-handoff.webp",
+    "sections": [
+      {
+        "title": "Send a question someone can answer",
+        "text": "“The $680 deposit on May 3 matches two open invoices for the same amount. We checked the settlement report and customer ledger. The remittance advice is missing. Can your client contact confirm the invoice number? The rest of the reconciliation is ready.”"
+      },
+      {
+        "title": "Keep the answer with the file",
+        "text": "That note identifies the item, what was tried, who can resolve it, and what work can continue. Agree on one place to log the answer. The goal is for the next person opening the file to pick up the decision without searching three inboxes."
+      }
+    ],
+    "related": [
+      "/services/offshore-staffing",
+      "/blogs"
+    ]
+  },
+  {
+    "path": "blogs/bookkeeper-backup-close",
+    "title": "Could Someone Else Close This Client If Your Bookkeeper Were Away?",
+    "description": "Give a colleague the prior close pack and ask them to find three things: the source of the payroll journal, the reason one bank item remained open, and the person who approves adjustments. Observe where they get stuck.",
+    "group": "Practice management",
+    "thumb": "/images/blog/bookkeeper-backup-close.webp",
+    "sections": [
+      {
+        "title": "Find what lives in one person’s head",
+        "text": "Perhaps the payroll report comes from a client portal nobody else can access. Perhaps the reviewer recognizes a recurring deposit by sight, but its description never made it into the file."
+      },
+      {
+        "title": "Run the exercise again",
+        "text": "Add the report location, document the recurring item, and arrange named access for the backup. Repeat the exercise on the next close. A usable handover is one another person can actually follow."
+      }
+    ],
+    "related": [
+      "/services/offshore-staffing",
+      "/blogs"
+    ]
+  },
+  {
+    "path": "blogs/first-outsourced-close-review",
+    "title": "The First Outsourced Close Is Finished. What Should the Partner Review?",
+    "description": "The file went out on time. Before adding three more clients, sit down with the reviewer and reconstruct what it took to get there.",
+    "group": "Hiring & outsourcing",
+    "thumb": "/images/blog/first-outsourced-close-review.webp",
+    "sections": [
+      {
+        "title": "Separate three kinds of feedback",
+        "text": "Ask which workpapers they accepted on first review, which questions they answered twice, and which corrections required client knowledge that the preparer couldn’t reasonably have had. One issue may call for a better example, another for a clearer handoff, and another for keeping a decision inside the firm."
+      },
+      {
+        "title": "Choose the next assignment",
+        "text": "End with one specific change and one decision about scope. For example, add a settlement-report example, repeat the same file next month, and expand only after the reviewer can follow the reconciliation unaided. That gives both teams something observable to judge."
+      },
+      {
+        "title": "Score the first pack on three checks",
+        "text": "Choose three material balances and have the reviewer trace each from the trial balance to the reconciliation and source evidence. Record any missing link, unapproved adjustment, or exception without an owner. Track active review time and return one consolidated set of notes to the preparer."
+      },
+      {
+        "title": "Treat one successful close as a baseline",
+        "text": "Suppose the pack arrived on time but the reviewer spent an extra hour looking for statements. Fix document naming and links, then run the same client again. If the same checks pass with less follow-up in the second period, assign another client with a similar account mix."
+      }
+    ],
+    "related": [
+      "/services/accounting-bookkeeping",
+      "/services/white-label-accounting",
+      "/blogs"
+    ],
+    "dateModified": "2026-12-02"
+  },
+  {
+    "path": "services/hire-dedicated-accountant",
+    "title": "Hire a Dedicated Accountant",
+    "description": "A dedicated accountant can support ledger maintenance, month-end schedules and reporting preparation across the client work you assign.",
+    "group": "Hire Dedicated",
+    "sections": [
+      {
+        "title": "Set the accounting responsibilities",
+        "text": "Begin with the accounts, entities and reporting periods the role will cover. Define which journals can be prepared, who can post them and which balances require a reviewer’s decision. Keep approval authority with the people your firm designates."
+      },
+      {
+        "title": "Build a consistent close pack",
+        "text": "The role can prepare reconciliation schedules, supporting calculations and draft financial statements. Open items should have a clear owner and next action so your reviewer can distinguish completed work from unresolved questions."
+      },
+      {
+        "title": "Agree on a working rhythm",
+        "text": "Set priorities, working-hour overlap and the timing of progress updates before onboarding. A recurring role still needs an internal point of contact, software access and a documented review process."
+      },
+      {
+        "title": "Start with a representative file",
+        "text": "Choose a manageable assignment that reflects your usual complexity. Review the first cycle together and use the feedback to refine the checklist before increasing the workload."
+      }
+    ],
+    "related": [
+      "/services/financial-reporting",
+      "/services/bank-reconciliations",
+      "/resources/month-end-close-handover"
+    ],
+    "headline": "Recurring close work needs someone who knows the file.",
+    "cta": "Discuss this role"
+  },
+  {
+    "path": "services/hire-dedicated-bookkeeper",
+    "title": "Hire a Dedicated Bookkeeper",
+    "description": "Dedicated bookkeeping support for transaction processing, account maintenance and monthly preparation within your firm’s workflow.",
+    "group": "Hire Dedicated",
+    "sections": [
+      {
+        "title": "Define the recurring workload",
+        "text": "Document the number of client files, transaction volume, accounts and reporting frequency. Separate routine bookkeeping from cleanup projects so responsibilities and expected effort are clear."
+      },
+      {
+        "title": "Make coding decisions repeatable",
+        "text": "Share the chart of accounts, approved examples and rules for transactions that need clarification. Questions about unusual items should be raised before assumptions become recurring entries."
+      },
+      {
+        "title": "Connect preparation to review",
+        "text": "Agree on the evidence required for reconciliations and monthly handovers. Your reviewer should receive both completed schedules and an exception log, with missing source documents identified."
+      },
+      {
+        "title": "Plan for continuity",
+        "text": "Keep instructions in a shared, approved location. Record client-specific conventions and recurring questions so work does not depend on a single conversation or personal inbox."
+      }
+    ],
+    "related": [
+      "/services/accounting-bookkeeping",
+      "/services/white-label-bookkeeping",
+      "/resources/offshore-onboarding-checklist"
+    ],
+    "headline": "Give recurring client work a consistent pair of hands.",
+    "cta": "Discuss this role"
+  },
+  {
+    "path": "services/hire-dedicated-tax-preparer",
+    "title": "Hire a Dedicated Tax Preparer",
+    "description": "Dedicated tax preparation support for document organization, workpapers and draft returns under your qualified reviewer’s direction.",
+    "group": "Hire Dedicated",
+    "sections": [
+      {
+        "title": "Scope the preparation role",
+        "text": "Confirm the return types, software and complexity involved before assigning work. The engagement should distinguish preparation tasks from technical decisions, review, signing and filing authority."
+      },
+      {
+        "title": "Make document readiness visible",
+        "text": "Track what has been received, what is missing and which questions need a client response. An incomplete file should have a visible status rather than quietly waiting in the preparation queue."
+      },
+      {
+        "title": "Keep a reviewer query log",
+        "text": "Record the source of figures and unresolved points in the workpapers. Route technical questions to your designated reviewer and keep a record of the response used to complete the draft."
+      },
+      {
+        "title": "Plan the season together",
+        "text": "Agree on expected volume, due dates and availability. Turnaround depends on file readiness, scope and capacity; a staffing inquiry does not reserve a person or guarantee a start date."
+      }
+    ],
+    "related": [
+      "/services/tax-preparation",
+      "/blogs/tax-preparation-handoff",
+      "/engagement-model"
+    ],
+    "headline": "More preparation capacity for your firm’s tax workflow.",
+    "cta": "Discuss this role"
+  },
+  {
+    "path": "services/hire-dedicated-ap-specialist",
+    "title": "Hire a Dedicated AP Specialist",
+    "description": "Dedicated accounts payable support for invoice processing, vendor reconciliations and payment preparation.",
+    "group": "Hire Dedicated",
+    "sections": [
+      {
+        "title": "Map the invoice path",
+        "text": "Define how invoices arrive, which records are required and how coding decisions are approved. Include purchase order matching where your client’s process requires it, and document exceptions rather than skipping a control."
+      },
+      {
+        "title": "Prepare a reliable payment proposal",
+        "text": "Group invoices by due date and approval status. Flag possible duplicates, credit notes and vendor discrepancies. A prepared payment list is not permission to release funds."
+      },
+      {
+        "title": "Separate preparation from payment authority",
+        "text": "Your authorized team retains approval and payment release. Agree on access permissions and how changes to bank details are verified through your approved process."
+      },
+      {
+        "title": "Keep aging actionable",
+        "text": "Use a regular review to identify disputed invoices, missing approvals and old balances. Assign an owner to each unresolved item so the report leads to a clear next step."
+      }
+    ],
+    "related": [
+      "/services/accounts-payable",
+      "/security",
+      "/resources/offshore-onboarding-checklist"
+    ],
+    "headline": "Keep the invoice queue organized and approvals visible.",
+    "cta": "Discuss this role"
+  },
+  {
+    "path": "services/hire-dedicated-ar-specialist",
+    "title": "Hire a Dedicated AR Specialist",
+    "description": "Dedicated accounts receivable support for billing preparation, cash application, reconciliations and aging follow-up.",
+    "group": "Hire Dedicated",
+    "sections": [
+      {
+        "title": "Start with billing rules",
+        "text": "Document approved pricing, billing milestones and the source records used to create invoices. Decide who authorizes adjustments and who communicates with the end client."
+      },
+      {
+        "title": "Keep cash application traceable",
+        "text": "Match receipts to the available remittance information. Flag short payments, unapplied cash and disputed balances so your team can resolve them with the right context."
+      },
+      {
+        "title": "Make follow-up consistent",
+        "text": "Agree on the communication policy and escalation process. Behind-the-scenes preparation can support your firm’s follow-up without changing who owns the customer relationship."
+      },
+      {
+        "title": "Review the aging together",
+        "text": "Aging totals need explanation. Pair the report with disputed items, payment commitments and questions that require your team’s attention. Confirm the cadence and format during onboarding."
+      }
+    ],
+    "related": [
+      "/services/accounts-receivable",
+      "/services/financial-reporting",
+      "/engagement-model"
+    ],
+    "headline": "A clearer view of invoices, receipts and open balances.",
+    "cta": "Discuss this role"
+  },
+  {
+    "path": "services/white-label-bookkeeping",
+    "title": "Outsourced Bookkeeping Services for US CPA Firms",
+    "description": "Get behind-the-scenes bookkeeping support for client accounts, reconciliations and monthly close. Your US CPA firm keeps the client relationship and final review.",
+    "group": "Services",
+    "sections": [
+      {
+        "title": "Your firm owns the client relationship",
+        "text": "White-label bookkeeping is a delivery arrangement: Accentra prepares agreed work for your firm to review and deliver. Client communication follows your instructions. Your firm remains responsible for any disclosures or permissions required for the engagement."
+      },
+      {
+        "title": "Define what is included",
+        "text": "A recurring scope may include transaction coding, bank and credit card reconciliations, ledger maintenance and monthly workpapers. Cleanup, unusual transactions and additional reporting should be scoped separately when they change the workload."
+      },
+      {
+        "title": "Use a recognizable handover",
+        "text": "Provide a completed example, a file naming convention and your close checklist. Agree on how supporting evidence is organized, how reviewer comments are handled and when an incomplete file is returned for clarification."
+      },
+      {
+        "title": "Keep quality visible",
+        "text": "Review the first cycle against your own standards. Track unresolved questions and recurring corrections, then update the process. The goal is a dependable working relationship with a clear preparation and approval boundary."
+      }
+    ],
+    "related": [
+      "/blogs/choosing-outsourced-bookkeeping",
+      "/blogs/bookkeeping-outsourcing-pilot",
+      "/blogs/outsourced-bookkeeping-cost-comparison",
+      "/services/accounting-bookkeeping"
+    ]
+  },
+  {
+    "path": "services/cfo-services",
+    "title": "CFO Services",
+    "description": "CFO services and part-time CFO staffing are not currently offered by Accentra Partners.",
+    "group": "Service availability",
+    "sections": [
+      {
+        "title": "Current availability",
+        "text": "Accentra has not launched this service. This page is provided to make its status clear, not to represent an available CFO team, a confirmed capability or a bookable engagement."
+      },
+      {
+        "title": "Where our current scope can help",
+        "text": "Our accounting and financial reporting support can help prepare the underlying records and schedules your firm reviews. That support does not replace a CFO’s strategic decisions, financing advice or executive responsibility."
+      },
+      {
+        "title": "Looking for accounting support instead?",
+        "text": "Explore our existing bookkeeping, reconciliations and reporting pages. If your requirement includes CFO-level responsibilities, describe it in an inquiry so the scope can be discussed without assuming we can deliver that role."
+      }
+    ],
+    "related": [
+      "/services/financial-reporting",
+      "/services/accounting-bookkeeping",
+      "/contact"
+    ],
+    "noindex": true,
+    "status": "Not currently offered",
+    "cta": "Ask about current services"
+  },
+  {
+    "path": "services/hire-part-time-cfo",
+    "title": "Hire a Part-Time CFO",
+    "description": "CFO services and part-time CFO staffing are not currently offered by Accentra Partners.",
+    "group": "Service availability",
+    "sections": [
+      {
+        "title": "Current availability",
+        "text": "Accentra has not launched this service. This page is provided to make its status clear, not to represent an available CFO team, a confirmed capability or a bookable engagement."
+      },
+      {
+        "title": "Where our current scope can help",
+        "text": "Our accounting and financial reporting support can help prepare the underlying records and schedules your firm reviews. That support does not replace a CFO’s strategic decisions, financing advice or executive responsibility."
+      },
+      {
+        "title": "Looking for accounting support instead?",
+        "text": "Explore our existing bookkeeping, reconciliations and reporting pages. If your requirement includes CFO-level responsibilities, describe it in an inquiry so the scope can be discussed without assuming we can deliver that role."
+      }
+    ],
+    "related": [
+      "/services/financial-reporting",
+      "/services/accounting-bookkeeping",
+      "/contact"
+    ],
+    "noindex": true,
+    "status": "Not currently offered",
+    "cta": "Ask about current services"
+  },
+  {
+    "path": "engagement-model",
+    "title": "The Accentra Engagement Model",
+    "description": "Choose a defined scope or a recurring dedicated role, with responsibilities and review standards agreed before work begins.",
+    "group": "Company",
+    "sections": [
+      {
+        "title": "A defined scope of work",
+        "text": "Useful for a set of client files or a finite preparation assignment. Agree on the inputs, deliverables, review steps and exclusions. A project should have a clear handover point and a process for handling work outside the original scope."
+      },
+      {
+        "title": "A dedicated working role",
+        "text": "Useful when your firm needs continuity and recurring support. Define the role’s responsibilities, priorities, working hours and internal point of contact. Confirm availability and software fit before setting a start date."
+      },
+      {
+        "title": "A written proposal before you commit",
+        "text": "Fees depend on the volume, complexity and support required. The proposal should explain how scope changes are handled and what your team needs to provide. No published rate or onboarding guarantee is implied."
+      },
+      {
+        "title": "A review process that stays with your firm",
+        "text": "Document who prepares, checks and approves each deliverable. Keep client-facing decisions with your authorized team. Start with a manageable workload, review the first cycle and expand when the working arrangement is clear."
+      }
+    ],
+    "related": [
+      "/how-it-works",
+      "/services/offshore-staffing",
+      "/resources/choose-accounting-support"
+    ]
+  },
+  {
+    "path": "case-studies",
+    "title": "Accounting Outsourcing Case Studies",
+    "description": "A place for documented client work, with context, consent and evidence behind each result.",
+    "group": "Company",
+    "sections": [
+      {
+        "title": "No client case studies published yet",
+        "text": "We have not published verified Accentra client case studies. We will not present another firm’s experience, an invented client or an illustrative scenario as an Accentra result."
+      },
+      {
+        "title": "What a useful case study should show",
+        "text": "A future case study should explain the initial workload, the agreed responsibilities, the systems used and the review process. Any reported outcome should state the measurement period and the evidence behind it."
+      },
+      {
+        "title": "Practical guidance available now",
+        "text": "Our guides cover onboarding, month-end handovers and choosing a support model. They explain working practices without making claims about results achieved for unnamed clients."
+      }
+    ],
+    "related": [
+      "/resources/offshore-onboarding-checklist",
+      "/resources/month-end-close-handover",
+      "/resources/choose-accounting-support"
+    ],
+    "noindex": true,
+    "status": "Verified stories not yet published"
+  },
+  {
+    "path": "testimonials",
+    "title": "Client Testimonials",
+    "description": "Client feedback will appear here only when it is genuine, approved and attributable.",
+    "group": "Company",
+    "sections": [
+      {
+        "title": "No testimonials published yet",
+        "text": "Accentra has not supplied approved client testimonials for publication. There are no review scores, customer counts or endorsements represented on this page."
+      },
+      {
+        "title": "How feedback will be presented",
+        "text": "When permission is available, feedback will identify the relevant engagement context and the words the client approved. We will not use stock portraits to represent real clients or suggest an independent rating where none exists."
+      },
+      {
+        "title": "Evaluate the working plan",
+        "text": "Until published references are available, use the consultation to discuss scope, review responsibilities, communication and the evidence you need to assess a potential partnership."
+      }
+    ],
+    "related": [
+      "/engagement-model",
+      "/security",
+      "/contact"
+    ],
+    "noindex": true,
+    "status": "Approved feedback not yet published"
+  },
+  {
+    "path": "careers",
+    "title": "Careers at Accentra",
+    "description": "Information for accounting professionals interested in future opportunities with Accentra Partners.",
+    "group": "Company",
+    "sections": [
+      {
+        "title": "Current openings",
+        "text": "No active vacancies have been confirmed for this website. This page is not an offer of employment, a recruitment campaign or a promise of a future role."
+      },
+      {
+        "title": "The work our service pages describe",
+        "text": "Our current service scope includes bookkeeping, reconciliations, preparation support and financial reporting. A future role description should state its responsibilities, experience requirements, location, working hours and selection process."
+      },
+      {
+        "title": "What to look for in a verified opening",
+        "text": "Apply only through the contact method named in an official vacancy. Do not send identity documents, bank information or confidential client work through the general consultation form."
+      },
+      {
+        "title": "Business inquiries",
+        "text": "The current contact form is for service inquiries. A dedicated recruitment channel will be added if hiring opens; we are not collecting resumes through this page."
+      }
+    ],
+    "related": [
+      "/about",
+      "/services",
+      "/security"
+    ],
+    "noindex": true,
+    "status": "No confirmed openings"
+  },
+  {
+    "path": "resources/podcast",
+    "title": "The Accentra Podcast",
+    "description": "A future home for conversations about running an accounting practice.",
+    "group": "Resources",
+    "sections": [
+      {
+        "title": "No episodes published yet",
+        "text": "There are no Accentra podcast recordings or subscriptions available at this time. We will add episode pages with actual audio, guest permission and transcripts when recordings are published."
+      },
+      {
+        "title": "Topics we plan to explore",
+        "text": "Potential subjects include managing reviewer capacity, improving client handovers and building communication habits with an extended team. These are editorial ideas, not a confirmed recording schedule or guest lineup."
+      },
+      {
+        "title": "Read practical guidance today",
+        "text": "The resource center already contains original written guides on onboarding and month-end preparation. Each guide can be read without registering or sharing client information."
+      }
+    ],
+    "related": [
+      "/resources/guides",
+      "/blogs",
+      "/faqs"
+    ],
+    "noindex": true,
+    "status": "Audio episodes not yet available"
+  },
+  {
+    "path": "resources/webinars",
+    "title": "Accounting Practice Webinars",
+    "description": "A future library of practical sessions for accounting firm owners and delivery teams.",
+    "group": "Resources",
+    "sections": [
+      {
+        "title": "No webinars scheduled",
+        "text": "No live event, date or registration is currently confirmed. There is no registration form or claim of an available recording on this page."
+      },
+      {
+        "title": "What future sessions should cover",
+        "text": "A useful session should work through a concrete task: preparing an onboarding checklist, assigning review responsibilities or improving an exception log. Published events will include an agenda, speaker details, timezone and any participation requirements."
+      },
+      {
+        "title": "Start with the available guides",
+        "text": "Our written resources can help you prepare your own working plan now. Use them as a starting point and adapt them to your firm’s actual controls and client requirements."
+      }
+    ],
+    "related": [
+      "/resources/guides",
+      "/resources/offshore-onboarding-checklist",
+      "/contact"
+    ],
+    "noindex": true,
+    "status": "No scheduled sessions"
+  },
+  {
+    "path": "resources/news-events",
+    "title": "Accentra News & Events",
+    "description": "Updates about Accentra’s website, resources and confirmed business events.",
+    "group": "Resources",
+    "sections": [
+      {
+        "title": "Website resource expansion",
+        "text": "November 30, 2026: the Accentra website now organizes its information around dedicated accounting roles, services, the engagement model and practical resources. The new footer provides direct routes into each area."
+      },
+      {
+        "title": "A clear distinction between live and planned content",
+        "text": "CFO offerings, podcasts, webinars, client stories and testimonials are marked according to their current availability. No event attendance, award, review or client result is claimed without supporting information."
+      },
+      {
+        "title": "Confirmed events",
+        "text": "No public event participation or speaking schedule has been confirmed. Dates, locations and registration details will be added only after an event is verified."
+      }
+    ],
+    "related": [
+      "/resources",
+      "/blogs",
+      "/engagement-model"
+    ]
+  },
+  {
+    "path": "do-not-sell-my-info",
+    "title": "Privacy Choices",
+    "description": "Ask about the handling of your website inquiry information or submit a privacy-related request.",
+    "group": "Privacy",
+    "sections": [
+      {
+        "title": "Information collected by this site",
+        "text": "The consultation form collects the details you choose to enter, including your name, business email, firm and message. Please do not submit client financial records or sensitive identification documents."
+      },
+      {
+        "title": "Current website setup",
+        "text": "This build does not intentionally include advertising trackers, a data-broker integration or a mechanism to sell consultation submissions. This statement describes the website implementation and is not a claim about every future business process."
+      },
+      {
+        "title": "Submit a privacy request",
+        "text": "Use the contact form and start your message with “Privacy request.” Tell us whether you want to ask about access, correction, deletion or another preference. Do not include passwords or identification documents. Business contact and retention details still need to be finalized."
+      },
+      {
+        "title": "How this relates to the privacy notice",
+        "text": "The Privacy Policy explains the form’s current use and hosting context. Rights and business obligations may depend on the applicable circumstances; this page does not claim a certification or replace the final business privacy review."
+      }
+    ],
+    "related": [
+      "/privacy",
+      "/contact"
+    ],
+    "noindex": true,
+    "cta": "Submit a privacy inquiry"
+  },
+  {
+    "path": "blogs/outsourcing-scope-checklist",
+    "title": "What to Include in an Accounting Outsourcing Scope",
+    "description": "A practical way to define deliverables, responsibilities and exclusions before assigning client work.",
+    "group": "Blog",
+    "sections": [
+      {
+        "title": "Start with the unit of work",
+        "text": "“Help with bookkeeping” leaves too much open. Define the client files, periods, accounts and transaction sources involved. Note which records are ready and which still depend on client input. A useful scope allows both teams to recognize when the assignment is complete."
+      },
+      {
+        "title": "Describe the output",
+        "text": "Specify the workpapers, reconciliation schedules, draft reports and exception log that should be delivered. Attach a suitably redacted example where possible. State the format, naming convention and review location so the preparer does not have to guess what your reviewer expects."
+      },
+      {
+        "title": "Name the decision owners",
+        "text": "Preparation, posting, review and client delivery are different responsibilities. Assign each one. Explain who answers coding questions, who approves adjustments and how a blocker is escalated. If a decision is outside the preparer’s authority, the process should make that boundary visible."
+      },
+      {
+        "title": "Record exclusions and changes",
+        "text": "Separate routine processing from cleanup, additional entities and unexpected technical work. Agree on how a change is assessed before it becomes part of the workload. The point is not to anticipate every situation, but to have a shared method for handling one."
+      },
+      {
+        "title": "Review the first cycle",
+        "text": "Compare the actual work with the scope. Identify missing inputs, unclear instructions and review corrections. Use that evidence to revise the working plan before expanding the assignment. A practical scope develops with the engagement; it should not disappear after the first call."
+      }
+    ],
+    "related": [
+      "/blogs/choosing-outsourced-accounting",
+      "/engagement-model",
+      "/services/accounting-bookkeeping",
+      "/resources/offshore-onboarding-checklist"
+    ],
+    "thumb": "/images/editorial/scope.webp"
+  },
+  {
+    "path": "blogs/tax-preparation-handoff",
+    "title": "A Clearer Handoff Between Tax Preparation and Review",
+    "description": "Organize the preparation queue so reviewers can see what is ready, what is missing and what needs a decision.",
+    "group": "Blog",
+    "sections": [
+      {
+        "title": "Define “ready for preparation”",
+        "text": "A file should have a visible document checklist and a designated owner for missing information. Separate work that can proceed from work blocked by unanswered questions. This prevents a backlog from appearing smaller simply because incomplete files have been assigned."
+      },
+      {
+        "title": "Give reviewers a decision log",
+        "text": "Capture unresolved points with a reference to the source document, the question and the preparer’s notes. Keep technical conclusions with the qualified professional responsible for them. A scattered message history makes it harder to see which assumptions remain unresolved."
+      },
+      {
+        "title": "Make status labels meaningful",
+        "text": "Use a small set of states that everyone understands: awaiting documents, in preparation, ready for review, returned for correction and approved. Agree on who changes each state. A draft return should never be treated as approved just because data entry is finished."
+      },
+      {
+        "title": "Protect review time",
+        "text": "When planning capacity, account for the time your reviewer needs to check work and answer questions. Additional preparers do not automatically remove a review bottleneck. Discuss the expected flow of ready files and how priorities are changed when work arrives unevenly."
+      },
+      {
+        "title": "Close the feedback loop",
+        "text": "Track repeat corrections and update the preparation instructions. Keep feedback specific enough that the next file benefits from it. This guide concerns workflow organization; return positions, filing requirements and professional advice remain with the responsible tax professional."
+      },
+      {
+        "title": "Write a note the reviewer can act on",
+        "text": "Example: “The organizer mentions a second brokerage account. The source index contains only the first account statement. Checked the current intake folder and prior-year index. Engagement lead to request the statement or confirm that the account was closed. The draft remains open on this item.” Keep the note with the related workpaper so the next reviewer can find it."
+      }
+    ],
+    "related": [
+      "/blogs/outsource-1040-tax-preparation-pilot",
+      "/services/tax-preparation",
+      "/services/hire-dedicated-tax-preparer",
+      "/resources/month-end-close-handover"
+    ],
+    "thumb": "/images/editorial/handoff.webp",
+    "answer": "Hand tax reviewers one indexed package with the draft, supporting documents, and open questions. Label which questions need client information and which need a decision from the firm.",
+    "dateModified": "2026-12-02"
+  },
+  {
+    "path": "blogs/accounting-team-access",
+    "title": "Plan Software Access Before Your Accounting Handover",
+    "description": "Questions to resolve before a remote preparer receives access to client records and accounting tools.",
+    "group": "Blog",
+    "sections": [
+      {
+        "title": "Match access to the assignment",
+        "text": "List the software, client files and actions the role needs. Preparation may require reading records and drafting workpapers without payment release or administrative privileges. Review each permission against an actual responsibility instead of copying another user’s access."
+      },
+      {
+        "title": "Use named responsibility",
+        "text": "Agree on who creates accounts, approves changes and removes access. Named accounts support a clearer record of activity than shared credentials. Use the authentication and access controls your firm approves for the engagement."
+      },
+      {
+        "title": "Agree where documents belong",
+        "text": "Choose the approved file-transfer and storage locations before work begins. Tell the team where to put source documents, working versions and final review files. Avoid creating parallel folders that make it unclear which copy is authoritative."
+      },
+      {
+        "title": "Document escalation and offboarding",
+        "text": "Set a contact for suspected access problems or misdirected information. Decide how work is handed back and how access is revoked when a role changes or ends. Include those steps in the working plan rather than relying on memory."
+      },
+      {
+        "title": "Verify the arrangement in practice",
+        "text": "Before sharing a full workload, check that the preparer can reach the required files and cannot perform actions outside the agreed role. This is a planning guide, not evidence of a security certification or an assessment of your firm’s controls."
+      }
+    ],
+    "related": [
+      "/security",
+      "/how-it-works",
+      "/resources/offshore-onboarding-checklist"
+    ],
+    "thumb": "/images/editorial/access.webp"
+  },
+  {
+    "path": "blogs",
+    "title": "Accounting Outsourcing Blog",
+    "description": "Practical guides for US CPA firm owners on bookkeeping outsourcing, tax season staffing, month-end close and back-office controls.",
+    "group": "Resources",
+    "sections": [],
+    "related": [
+      "/blogs/outsourcing-scope-checklist",
+      "/blogs/tax-preparation-handoff",
+      "/blogs/accounting-team-access"
+    ],
+    "kind": "hub"
+  },
+  {
+    "path": "resources/guides",
+    "title": "Accounting Practice Guides",
+    "description": "Practical guides you can use to prepare a handover, organize a close and choose a support model.",
+    "group": "Resources",
+    "sections": [],
+    "related": [
+      "/resources/offshore-onboarding-checklist",
+      "/resources/month-end-close-handover",
+      "/resources/choose-accounting-support"
+    ],
+    "kind": "hub"
+  },
+  {
+    "path": "faqs",
+    "title": "Accounting Outsourcing FAQs",
+    "description": "Straight answers about scope, pricing, software, confidentiality and working with an extended accounting team.",
+    "group": "Resources",
+    "sections": [],
+    "related": [
+      "/engagement-model",
+      "/security",
+      "/contact"
+    ],
+    "kind": "faq"
+  },
+  {
+    "path": "hire-dedicated",
+    "title": "Dedicated Accounting Roles",
+    "description": "Explore a recurring accounting role built around your firm’s workload, systems and review process.",
+    "group": "Hire Dedicated",
+    "sections": [],
+    "related": [
+      "/services/hire-dedicated-accountant",
+      "/services/hire-dedicated-bookkeeper",
+      "/services/hire-dedicated-tax-preparer",
+      "/services/hire-dedicated-ap-specialist",
+      "/services/hire-dedicated-ar-specialist",
+      "/services/hire-part-time-cfo"
+    ],
+    "kind": "hub"
+  },
+  {
+    "path": "blogs/bookkeeping-outsourcing-pilot",
+    "title": "How to Test Outsourced Bookkeeping With One Client File",
+    "description": "A useful bookkeeping pilot covers one complete reporting period. Pick a file your reviewer knows well enough to spot a mistake and ordinary enough to represent the rest of the practice.",
+    "group": "Hiring & outsourcing",
+    "sections": [
+      {
+        "title": "Choose a file that will teach you something",
+        "text": "A cash-basis client with one checking account might make a trial easy, but it tells you little if your typical client has two merchant accounts and payroll. Pick a representative file. Write down what made last month difficult before assigning this month's work."
+      },
+      {
+        "title": "Give the preparer a finish line",
+        "text": "Hand over the account list, the statement period, your coding notes and a redacted example of an accepted close. Ask for reconciliations, a list of uncertain transactions and a draft trial balance. Tell the preparer which entries need permission before posting."
+      },
+      {
+        "title": "Decide whether to expand",
+        "text": "Record reviewer minutes, reopened items and questions that arrived too late. If a reviewer spends an hour correcting merchant fees, inspect the settlement instructions before adding another file. Expand once your reviewer can trace the work and explain what an additional file would require."
+      }
+    ],
+    "related": [
+      "/blogs/choosing-outsourced-bookkeeping",
+      "/services/white-label-bookkeeping",
+      "/blogs/outsourced-bookkeeping-cost-comparison",
+      "/blogs"
+    ],
+    "thumb": "/images/blog/bookkeeping-outsourcing-pilot.webp",
+    "answer": "Test outsourced bookkeeping on one client and one full reporting period. Judge the reconciliations, supporting schedules, open items, and your reviewer’s time before adding more clients.",
+    "dateModified": "2026-12-02"
+  },
+  {
+    "path": "blogs/month-end-close-checklist-cpa-firms",
+    "title": "A Month-End Close Checklist for CPA Firms With Offshore Support",
+    "description": "A close is ready for review when the balances have support and the exceptions have owners. Build the checklist around those two conditions so a partner can tell what is holding up delivery.",
+    "group": "Close & reporting",
+    "sections": [
+      {
+        "title": "Start with the cutoff",
+        "text": "Identify the last bank statement, payroll run, bill batch and sales report included in the period. If a processor pays on Tuesday for weekend sales, record which report explains the timing. The deposit date alone often leaves a loose end."
+      },
+      {
+        "title": "Build the review pack in order",
+        "text": "Reconcile cash and cards first. Tie receivables and payables to their ledgers, then update payroll liabilities, loans and recurring schedules. Mark each item prepared, blocked or ready for review. Include the source and the reporting date beside each balance."
+      },
+      {
+        "title": "Close out the exceptions",
+        "text": "An unexplained balance needs an amount, an owner and a next action. For example, a missing loan statement goes to the client contact while the preparer carries forward the last confirmed balance for comparison. The reviewer decides whether the outstanding item holds up delivery."
+      },
+      {
+        "title": "Put a release gate on the review pack",
+        "text": "Ask the preparer to confirm the period, the version of the trial balance, and where each material account ties to evidence. A credit card balance may tie to the statement while one charge still needs classification. Flag that charge with the amount, evidence, responsible person, and the reviewer’s decision on whether it blocks release."
+      },
+      {
+        "title": "Log a change that lands after review",
+        "text": "If a late bill changes expenses after the pack was reviewed, record what changed, who approved reopening the period, and which reports need to be refreshed. Supersede the old pack in the designated folder and notify the reviewer. That gives the next person one accepted version to work from."
+      }
+    ],
+    "related": [
+      "/blogs/choosing-outsourced-accounting",
+      "/services/accounting-bookkeeping",
+      "/blogs/tax-ready-trial-balance-checklist",
+      "/services/financial-reporting",
+      "/blogs/bank-reconciliation-outstanding-items",
+      "/blogs"
+    ],
+    "thumb": "/images/blog/month-end-close-checklist-cpa-firms.webp",
+    "answer": "A month-end close is ready when material balances tie to evidence, open items have owners, and your reviewer can trace changes back to the ledger. Set those acceptance checks before work starts.",
+    "dateModified": "2026-12-02"
+  },
+  {
+    "path": "blogs/tax-season-capacity-planning",
+    "title": "Tax Season Capacity Planning for Small CPA Firms",
+    "description": "Count the returns your reviewers can finish as well as the returns your preparers can start. Additional preparation help works best when the review calendar has space for the drafts it produces.",
+    "group": "Tax season",
+    "sections": [
+      {
+        "title": "Sort the queue by readiness",
+        "text": "Separate complete files from returns waiting on organizers, brokerage statements or partner decisions. Give one person responsibility for changing the status. An incomplete file sitting in a preparer's queue can make a capacity problem look larger than it is."
+      },
+      {
+        "title": "Translate the queue into hours",
+        "text": "For illustration, twelve ready returns at three preparation hours each mean 36 preparation hours. If each needs 45 minutes of review, reserve nine review hours as well. Use your own prior-season time records and split the estimate by return complexity."
+      },
+      {
+        "title": "Plan the handoff before the rush",
+        "text": "Choose one batch with similar preparation needs and assign a named reviewer. Ask for a draft, workpaper references and a single open-question list. Keep client communication and filing decisions with the authorized firm team. After review, compare estimated and actual time before assigning the next batch."
+      },
+      {
+        "title": "Run the plan against a real week",
+        "text": "If 25 routine files take 20 review minutes apiece and 10 complex files take an hour each, your queue needs 18 hours and 20 minutes of review. If the team has 16 hours, move lower-priority releases, assign more review time, or agree on revised internal dates. Before adding preparation capacity, check that the reviewer backlog would still fit."
+      },
+      {
+        "title": "Adjust for what comes back",
+        "text": "Give corrections a place in the weekly plan by using observations from your own files. For instance, six returns that each need 15 extra minutes of review add 90 minutes. Update the estimate as you see recurring corrections, and fix the intake or workpaper instruction that keeps causing them."
+      }
+    ],
+    "related": [
+      "/blogs/tax-return-review-queue-cpa-firms",
+      "/services/tax-preparation",
+      "/blogs/bookkeeping-outsourcing-pilot",
+      "/blogs"
+    ],
+    "thumb": "/images/blog/tax-season-capacity-planning.webp",
+    "dateModified": "2026-12-02"
+  },
+  {
+    "path": "blogs/outsourced-bookkeeping-cost-comparison",
+    "title": "What Does Outsourced Bookkeeping Cost Your Firm per Client?",
+    "description": "A monthly quote describes the invoice. To compare providers or decide whether to hire, calculate the cost of delivering one accepted client file, including the time your own team spends finishing it.",
+    "group": "Hiring & outsourcing",
+    "sections": [
+      {
+        "title": "Put the quotes on the same footing",
+        "text": "Write down the number of accounts, monthly transactions, payroll feeds and reporting deadlines. Ask each provider to identify cleanup work and additional review rounds separately. A flat monthly fee and an hourly quote can cover very different work."
+      },
+      {
+        "title": "Include your review time",
+        "text": "Suppose a batch costs $900 and your reviewer spends six hours at an internal cost of $60 per hour. The batch costs $1,260 before software or onboarding. If nine files pass review, the cost is $140 per accepted file. These figures illustrate the calculation and are not Accentra pricing."
+      },
+      {
+        "title": "Test the most expensive assumption",
+        "text": "Change one input at a time. If review takes twice as long, does the arrangement still work? Track the first two closes separately so setup time remains visible. Compare recurring costs only after both teams understand the file."
+      }
+    ],
+    "related": [
+      "/blogs/choosing-outsourced-bookkeeping",
+      "/services/white-label-bookkeeping",
+      "/blogs/bookkeeping-outsourcing-pilot",
+      "/blogs"
+    ],
+    "thumb": "/images/blog/outsourced-bookkeeping-cost-comparison.webp",
+    "answer": "Compare the cost of an accepted client close. Include provider fees, reviewer time, and predictable rework so you can compare two quotes on the same scope.",
+    "dateModified": "2026-12-02"
+  },
+  {
+    "path": "blogs/accounts-payable-outsourcing-controls",
+    "title": "Accounts Payable Outsourcing: Who Enters, Approves and Pays?",
+    "description": "An outsourced accounts payable team can prepare a bill queue while your firm or client keeps payment authority. The important decision is who can move a bill from one stage to the next.",
+    "group": "Transaction workflows",
+    "sections": [
+      {
+        "title": "Map the bill path",
+        "text": "For each client, document where invoices arrive, who checks coding and who confirms the purchase. Have the preparer attach the source invoice and flag possible duplicates. Give the approver a queue that separates ordinary bills from exceptions."
+      },
+      {
+        "title": "Hold changed bank details for verification",
+        "text": "A familiar supplier name does not settle whether new payment instructions are genuine. Route changes to an authorized contact for independent verification using established contact details. Keep the change record with the vendor approval history."
+      },
+      {
+        "title": "Inspect a payment batch",
+        "text": "Before release, the authorized approver checks the payee, amount, due date and evidence of approval. After release, match the payment reference back to the bill. A useful test is whether a partner can reconstruct a sample payment without asking the preparer to explain it."
+      }
+    ],
+    "related": [
+      "/services/accounts-payable",
+      "/blogs/accounts-receivable-aging-review",
+      "/blogs"
+    ],
+    "thumb": "/images/blog/accounts-payable-outsourcing-controls.webp"
+  },
+  {
+    "path": "blogs/accounts-receivable-aging-review",
+    "title": "How to Review an Accounts Receivable Aging Report Before Collections",
+    "description": "An overdue invoice is a starting point for investigation. Before anyone contacts the customer, check payments, credits and disputes so your client does not chase money it already received.",
+    "group": "Transaction workflows",
+    "sections": [
+      {
+        "title": "Fix the report date",
+        "text": "Run the aging and the receivables control account as of the same date. Check that the balances agree. A receipt posted tomorrow can change today's collection story if the team uses a current report for a prior-period review."
+      },
+      {
+        "title": "Work a single customer from top to bottom",
+        "text": "Open the customer ledger and look for unapplied receipts, credit memos and duplicate invoices. If a $2,000 invoice sits beside a $2,000 receipt, verify the remittance before matching them. A similar amount alone does not prove they belong together."
+      },
+      {
+        "title": "Send a decision-ready list",
+        "text": "Label each open balance with the invoice, amount, last action and next owner. Let the client contact handle disputed services and relationship-sensitive follow-ups. Give the bookkeeping team documented instructions for corrections and retain the evidence behind each one."
+      }
+    ],
+    "related": [
+      "/services/accounts-receivable",
+      "/blogs/accounts-payable-outsourcing-controls",
+      "/blogs"
+    ],
+    "thumb": "/images/blog/accounts-receivable-aging-review.webp"
+  },
+  {
+    "path": "blogs/bank-reconciliation-outstanding-items",
+    "title": "Bank Reconciliation: How to Investigate Outstanding Items at Close",
+    "description": "A reconciliation that balances can still contain old checks, duplicate deposits or unsupported adjustments. Review the outstanding-item list alongside the difference at the bottom of the worksheet.",
+    "group": "Close & reporting",
+    "sections": [
+      {
+        "title": "Follow one deposit across records",
+        "text": "Match the receipt to its source, the deposit batch and the bank statement. A merchant processor may deposit net of fees. Compare the gross settlement, fee and payout before treating the difference as missing revenue."
+      },
+      {
+        "title": "Separate timing from errors",
+        "text": "For an outstanding check, record the issue date, payee and subsequent clearing evidence if available. If two entries share an amount, compare their references and source documents. Ask the reviewer before reversing anything."
+      },
+      {
+        "title": "Carry forward a useful exception",
+        "text": "Describe what was checked and what is still missing. For example, record that a June deposit appears in the processor ledger but the July bank statement is pending. Assign the follow-up and keep a link to the supporting report so the next preparer can resume the investigation."
+      }
+    ],
+    "related": [
+      "/services/bank-reconciliations",
+      "/blogs/month-end-close-checklist-cpa-firms",
+      "/blogs"
+    ],
+    "thumb": "/images/blog/bank-reconciliation-outstanding-items.webp"
+  },
+  {
+    "path": "blogs/white-label-client-communication",
+    "title": "White-Label Bookkeeping: Who Talks to the Client?",
+    "description": "Under a white-label bookkeeping arrangement, define who can contact the client, whose name appears on reports and where the client relationship lives. Settle those details before the first missing receipt.",
+    "group": "Hiring & outsourcing",
+    "sections": [
+      {
+        "title": "Build a question queue",
+        "text": "Ask preparers to record the transaction date, amount, source and specific information needed. A question about a $430 card charge is easier for the client to answer when the firm includes the merchant and the proposed category."
+      },
+      {
+        "title": "Keep a firm-owned contact point",
+        "text": "Agree who reviews the queue, combines duplicate questions and sends the message. If the client replies directly to a team member, define where the response should be logged. Set expectations for urgent issues and ordinary coding questions separately."
+      },
+      {
+        "title": "Review what leaves the firm",
+        "text": "Check report headers, file names, links and sharing permissions before delivery. Agree on responsibilities for client disclosures and permissions during engagement setup. White-label presentation works only when it fits the firm's actual engagement terms and handling of client information."
+      }
+    ],
+    "related": [
+      "/services/white-label-accounting",
+      "/blogs/bookkeeping-outsourcing-pilot",
+      "/blogs"
+    ],
+    "thumb": "/images/blog/white-label-client-communication.webp"
+  },
+  {
+    "path": "blogs/audit-support-pbc-tracker",
+    "title": "An Audit PBC Tracker Your Accounting Team Can Actually Maintain",
+    "description": "A prepared-by-client request tracker gives each audit request a named owner, a period and a link to evidence. It also shows whether the accounting team has prepared a response or the auditor has accepted it.",
+    "group": "Close & reporting",
+    "sections": [
+      {
+        "title": "Translate the request into a deliverable",
+        "text": "If the request says bank support, clarify the accounts, dates and document type. A reconciliation, a statement and a confirmation are different items. Keep the auditor's original wording alongside the team's working description."
+      },
+      {
+        "title": "Make the evidence traceable",
+        "text": "Record the source system, report parameters and export date. For a fixed-asset schedule, include how the ending balance ties to the ledger. When a file changes, label the version and explain why it replaced the earlier evidence."
+      },
+      {
+        "title": "Close the loop",
+        "text": "Use separate stages for prepared, reviewed, sent and follow-up required. Give the engagement team responsibility for responses requiring judgment. Preparation support can organize evidence and schedules while the auditor retains responsibility for audit procedures and conclusions."
+      }
+    ],
+    "related": [
+      "/services/audit-support",
+      "/blogs/month-end-close-checklist-cpa-firms",
+      "/blogs"
+    ],
+    "thumb": "/images/blog/audit-support-pbc-tracker.webp"
+  },
+  {
+    "path": "blogs/offshore-accountant-interview",
+    "title": "How to Interview a Dedicated Offshore Accountant for Your CPA Firm",
+    "description": "A short work sample tells you how a candidate handles uncertainty, documents a decision and responds to reviewer feedback. Design the exercise around the actual role you need to fill.",
+    "group": "Hiring & outsourcing",
+    "sections": [
+      {
+        "title": "Give everyone the same small file",
+        "text": "Prepare fictional transactions, a statement and one intentionally ambiguous item. Ask for a short reconciliation and a list of questions. Set a reasonable time limit and explain what the candidate may assume. Keep real client information out of the exercise."
+      },
+      {
+        "title": "Read the handoff first",
+        "text": "Can a reviewer see what was completed, what remains open and what evidence supports the result? Ask the candidate to explain one discrepancy and show where a colleague would find the source. Score the explanation as well as the final balance."
+      },
+      {
+        "title": "Discuss the first working week",
+        "text": "Give a sample review note and see how the candidate would revise the file. Agree on overlap hours, check-in frequency and escalation ownership. Use the same scorecard for each candidate so the hiring decision reflects the work rather than interview polish."
+      }
+    ],
+    "related": [
+      "/services/offshore-staffing",
+      "/blogs/bookkeeping-outsourcing-pilot",
+      "/blogs"
+    ],
+    "thumb": "/images/blog/offshore-accountant-interview.webp"
+  }
+]

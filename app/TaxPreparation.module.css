@@ -1,0 +1,135 @@
+.hero {
+  background: #f4f7fc;
+  padding: clamp(32px, 6vw, 84px) 0;
+}
+
+.split {
+  display: grid;
+  grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr);
+  gap: clamp(24px, 5vw, 64px);
+  align-items: center;
+}
+
+.split h1 {
+  font-size: clamp(2.5rem, 6vw, 4.6rem);
+  line-height: 1.04;
+  margin: 12px 0 16px;
+}
+
+.split img {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  border-radius: 18px;
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 14px;
+  margin-top: 22px;
+}
+
+.content {
+  display: grid;
+  gap: clamp(38px, 7vw, 80px);
+  padding-block: clamp(36px, 6vw, 72px);
+}
+
+.content h2 {
+  margin-bottom: 12px;
+}
+
+.content p {
+  max-width: 70ch;
+}
+
+.returnGrid,
+.checklists {
+  display: grid;
+  gap: 14px;
+  margin: 20px 0;
+}
+
+.returnGrid {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+
+.returnGrid div,
+.panel {
+  padding: clamp(16px, 2.5vw, 26px);
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  background: #f5f8fe;
+}
+
+.returnGrid dt {
+  color: var(--blue);
+  font-weight: 700;
+}
+
+.returnGrid dd {
+  margin: 4px 0 0;
+}
+
+.checklists {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  margin-bottom: 0;
+}
+
+.checklist {
+  list-style: none;
+  padding: 0;
+  margin: 14px 0 0;
+  display: grid;
+  gap: 10px;
+}
+
+.checklist li {
+  display: flex;
+  gap: 10px;
+}
+
+.checklist svg {
+  flex: none;
+  color: var(--blue);
+  margin-top: 4px;
+}
+
+.workflow {
+  padding-left: 1.5rem;
+  display: grid;
+  gap: 16px;
+}
+
+.workflow li {
+  padding: 12px 0 0 6px;
+  border-top: 1px solid var(--line);
+}
+
+.workflow li::marker {
+  color: var(--blue);
+  font-weight: 700;
+}
+
+.pricing {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  border-block: 1px solid var(--line);
+  padding-block: 22px;
+}
+
+@media (max-width: 760px) {
+  .split,
+  .checklists {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .returnGrid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
