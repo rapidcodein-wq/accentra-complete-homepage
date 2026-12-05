@@ -3,9 +3,9 @@
     "path": "blogs/choosing-outsourced-bookkeeping",
     "title": "How to Compare Outsourced Bookkeeping Services for US CPA Firms",
     "description": "Compare outsourced bookkeeping providers using the same sample close, review checklist, and total cost per accepted client file.",
-    "answer": "For a US CPA firm, the best comparison is one ordinary client close. Give each provider the same scope and check whether the returned workpapers let your reviewer sign off without rebuilding the file.",
+    "answer": "Compare outsourced bookkeeping providers with one representative client file. Give each provider the same ledger, account list, close deadline, and review checklist. Compare the fee alongside the time your CPA firm spends reviewing reconciliations and correcting the close.",
     "group": "Hiring & outsourcing",
-    "thumb": "/images/blog/choosing-outsourced-bookkeeping.webp",
+    "thumb": "/images/blog/bookkeeping-provider-photo.webp",
     "datePublished": "2026-12-02",
     "sections": [
       {
@@ -38,7 +38,12 @@
       "/blogs/bookkeeping-outsourcing-pilot",
       "/blogs/outsourced-bookkeeping-cost-comparison"
     ],
-    "dateModified": "2026-12-02"
+    "dateModified": "2026-12-05",
+    "thumbAlt": "A person working through documents with a calculator",
+    "photoCredit": {
+      "name": "Mikhail Nilov",
+      "url": "https://www.pexels.com/photo/a-person-working-on-the-documents-using-a-calculator-8297220/"
+    }
   },
   {
     "path": "blogs/choosing-outsourced-tax",
@@ -1215,6 +1220,10 @@
       {
         "title": "Log a change that lands after review",
         "text": "If a late bill changes expenses after the pack was reviewed, record what changed, who approved reopening the period, and which reports need to be refreshed. Supersede the old pack in the designated folder and notify the reviewer. That gives the next person one accepted version to work from."
+      },
+      {
+        "title": "Example: a deposit that clears after month-end",
+        "text": "Record the deposit date, amount, ledger reference, and the date it cleared the bank. If it clears after month-end, keep the evidence with the reconciliation. If it still has not cleared by review, name who will investigate and when they will report back."
       }
     ],
     "related": [
@@ -1225,9 +1234,14 @@
       "/blogs/bank-reconciliation-outstanding-items",
       "/blogs"
     ],
-    "thumb": "/images/blog/month-end-close-checklist-cpa-firms.webp",
-    "answer": "A month-end close is ready when material balances tie to evidence, open items have owners, and your reviewer can trace changes back to the ledger. Set those acceptance checks before work starts.",
-    "dateModified": "2026-12-02"
+    "thumb": "/images/blog/monthly-close-photo.webp",
+    "answer": "A review-ready month-end close gives your CPA firm a tied-out trial balance, reconciliations, supporting schedules, draft financial statements, and an open-items list. Give each unresolved item an owner and a due date before you release the reports.",
+    "dateModified": "2026-12-05",
+    "thumbAlt": "Financial documents, a laptop and a phone calculator on a desk",
+    "photoCredit": {
+      "name": "Tima Miroshnichenko",
+      "url": "https://www.pexels.com/photo/banknotes-and-calculator-on-table-6694543/"
+    }
   },
   {
     "path": "blogs/tax-season-capacity-planning",
@@ -1318,7 +1332,14 @@
       "/blogs/accounts-receivable-aging-review",
       "/blogs"
     ],
-    "thumb": "/images/blog/accounts-payable-outsourcing-controls.webp"
+    "thumb": "/images/blog/payables-review-photo.webp",
+    "answer": "In outsourced accounts payable, the support team can code bills, match invoices to supporting records, and prepare a payment batch. Keep approval and release with your firm or the client. Verify changes to vendor bank details through a trusted contact before payment.",
+    "dateModified": "2026-12-05",
+    "thumbAlt": "Hands reviewing financial documents beside a phone calculator",
+    "photoCredit": {
+      "name": "Kampus Production",
+      "url": "https://www.pexels.com/photo/couple-looking-at-a-document-7477713/"
+    }
   },
   {
     "path": "blogs/accounts-receivable-aging-review",
@@ -1344,7 +1365,9 @@
       "/blogs/accounts-payable-outsourcing-controls",
       "/blogs"
     ],
-    "thumb": "/images/blog/accounts-receivable-aging-review.webp"
+    "thumb": "/images/blog/accounts-receivable-aging-review.webp",
+    "answer": "Review accounts receivable aging as of a fixed date. Tie the report to the general ledger and flag unapplied payments, disputed invoices, and older balances separately. Give each item an owner and a next action.",
+    "dateModified": "2026-12-05"
   },
   {
     "path": "blogs/bank-reconciliation-outstanding-items",
@@ -1370,7 +1393,9 @@
       "/blogs/month-end-close-checklist-cpa-firms",
       "/blogs"
     ],
-    "thumb": "/images/blog/bank-reconciliation-outstanding-items.webp"
+    "thumb": "/images/blog/bank-reconciliation-outstanding-items.webp",
+    "answer": "Separate genuine timing differences from errors before closing the books. Trace outstanding deposits and payments to the ledger and bank activity. Record the amount, age, evidence, and next step so the reviewer can see what still needs attention.",
+    "dateModified": "2026-12-05"
   },
   {
     "path": "blogs/white-label-client-communication",
