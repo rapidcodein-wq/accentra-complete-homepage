@@ -539,7 +539,7 @@
   },
   {
     "path": "services/hire-dedicated-accountant",
-    "title": "Hire a Dedicated Accountant",
+    "title": "Hire a Dedicated Offshore Accountant for Your CPA Firm",
     "description": "A dedicated accountant can support ledger maintenance, month-end schedules and reporting preparation across the client work you assign.",
     "group": "Hire Dedicated",
     "sections": [
@@ -561,6 +561,7 @@
       }
     ],
     "related": [
+      "/blogs/offshore-accountant-interview",
       "/services/financial-reporting",
       "/services/bank-reconciliations",
       "/resources/month-end-close-handover"
@@ -694,7 +695,7 @@
   },
   {
     "path": "services/white-label-bookkeeping",
-    "title": "Outsourced Bookkeeping Services for US CPA Firms",
+    "title": "White-Label Bookkeeping for US CPA Firms",
     "description": "Get behind-the-scenes bookkeeping support for client accounts, reconciliations and monthly close. Your US CPA firm keeps the client relationship and final review.",
     "group": "Services",
     "sections": [
@@ -716,6 +717,7 @@
       }
     ],
     "related": [
+      "/blogs/white-label-client-communication",
       "/blogs/choosing-outsourced-bookkeeping",
       "/blogs/bookkeeping-outsourcing-pilot",
       "/blogs/outsourced-bookkeeping-cost-comparison",

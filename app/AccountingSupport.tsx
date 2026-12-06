@@ -4,7 +4,7 @@ import styles from './TaxPreparation.module.css';
 const pages = {
   bookkeeping: {
     label: 'BOOKKEEPING SUPPORT FOR CPA FIRMS',
-    title: 'Keep client books current between closes.',
+    title: 'Outsourced bookkeeping for CPA firms',
     intro: 'We code transactions, reconcile bank and credit card accounts, and help track bills and invoices. Your team gets a clear list of anything that needs a decision.',
     image: '/images/editorial/home-books.webp',
     checklist: [
