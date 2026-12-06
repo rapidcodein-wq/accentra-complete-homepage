@@ -57,7 +57,9 @@ const serviceBlogLinks:Record<string,string[]> = {
     '/blogs/1120s-tax-workpapers-review-checklist',
     '/blogs/tax-return-review-queue-cpa-firms',
   ],
+  'accounts-payable': ['/blogs/accounts-payable-outsourcing-controls'],
   'accounting-bookkeeping': [
+    '/blogs/choosing-outsourced-bookkeeping',
     '/blogs/choosing-outsourced-accounting',
     '/blogs/month-end-close-checklist-cpa-firms',
     '/blogs/first-outsourced-close-review',
