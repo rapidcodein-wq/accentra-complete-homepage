@@ -45,8 +45,8 @@ export default function TaxPreparation() {
           <div>
             <a className="breadcrumb" href="/services">Services</a>
             <span className="eyebrow">US TAX PREPARATION FOR CPA FIRMS</span>
-            <h1>Tax prep that’s ready for your review.</h1>
-            <p>Send us the source documents and your firm’s checklist. We’ll prepare draft returns, organize the workpapers, and flag questions before they reach your reviewer.</p>
+            <h1>Outsourced tax preparation for CPA firms</h1>
+            <p>Get help with seasonal tax prep or a recurring backlog. Send us your source documents and preparation checklist. We’ll return draft returns, organized workpapers, and a list of open questions. Your firm handles final review, signing, and filing.</p>
             <div className={styles.actions}>
               <a className="button" href={inquiry}>Discuss your tax workload</a>
               <a className="textlink" href="#tax-checklist">See the handoff checklist</a>
@@ -61,7 +61,7 @@ export default function TaxPreparation() {
           <dl className={styles.returnGrid}>
             {returns.map(([form, entity]) => <div key={form}><dt>Form {form}</dt><dd>{entity}</dd></div>)}
           </dl>
-          <p>Examples include Forms 1040, 1065, 1120-S, 1120, etc. Tell us if you need additional federal forms, state returns, or a mix of return types in the same batch.</p>
+          <p>Tell us which federal forms and state returns you need help with. We confirm the scope before you send the first batch.</p>
         </section>
 
         <section id="tax-checklist" aria-labelledby="checklist-title">
