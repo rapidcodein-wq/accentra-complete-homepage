@@ -1,0 +1,145 @@
+.page {
+  background: var(--pale);
+  padding-bottom: clamp(42px, 7vw, 88px);
+}
+
+.intro, .samples {
+  max-width: 980px;
+}
+
+.intro {
+  padding-block: clamp(38px, 7vw, 80px) 32px;
+}
+
+.intro h1 {
+  max-width: 770px;
+  margin: 0 0 16px;
+  font-size: clamp(36px, 6vw, 66px);
+  line-height: 1.04;
+  letter-spacing: -.045em;
+}
+
+.intro p {
+  max-width: 630px;
+  margin: 0;
+  font-size: clamp(16px, 2vw, 20px);
+  line-height: 1.55;
+}
+
+.jumps {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 14px;
+  margin-top: 20px;
+}
+
+.jumps a {
+  padding: 8px 12px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: white;
+  color: var(--blue);
+  font-size: .9rem;
+  font-weight: 700;
+}
+
+.samples {
+  display: grid;
+  gap: 24px;
+}
+
+.card {
+  overflow: hidden;
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  background: white;
+  box-shadow: 0 12px 32px rgb(16 27 52 / 6%);
+}
+
+.cardHead {
+  position: static;
+  display: flex;
+  align-items: start;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 10px 18px;
+  padding: 22px clamp(15px, 4vw, 32px);
+  background: var(--navy);
+  color: white;
+}
+
+.cardHead h2, .next h2 {
+  margin: 0;
+  font-size: clamp(20px, 3vw, 29px);
+  letter-spacing: -.025em;
+}
+
+.cardHead p {
+  margin: 6px 0 0;
+  color: #d6e0f5;
+  font-size: .9rem;
+}
+
+.status {
+  padding: 6px 10px;
+  border: 1px solid #61749b;
+  border-radius: 6px;
+  color: white;
+  font-size: .82rem;
+}
+
+.body {
+  padding: 20px clamp(12px, 4vw, 32px) 26px;
+}
+
+.body table {
+  width: 100%;
+  table-layout: fixed;
+  border-collapse: collapse;
+  text-align: left;
+  font-size: clamp(.75rem, 1.6vw, .95rem);
+}
+
+.body caption {
+  margin-bottom: 10px;
+  text-align: left;
+  font-weight: 800;
+  font-size: 1rem;
+}
+
+.body :is(th, td) {
+  padding: 11px clamp(4px, 1.4vw, 14px);
+  border-bottom: 1px solid var(--line);
+  overflow-wrap: break-word;
+  vertical-align: top;
+}
+
+.body thead {
+  background: var(--pale);
+}
+
+.note {
+  margin-top: 19px;
+  padding: 14px 16px;
+  border-left: 3px solid var(--blue);
+  border-radius: 0 8px 8px 0;
+  background: var(--pale);
+}
+
+.note h3, .note p, .next p {
+  margin: 0;
+}
+
+.note p, .next p {
+  margin-top: 5px;
+  line-height: 1.55;
+}
+
+.next {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px 24px;
+  padding: 18px 0 0;
+}
