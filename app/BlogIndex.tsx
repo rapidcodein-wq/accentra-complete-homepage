@@ -1,12 +1,12 @@
 'use client';
 import {useState} from 'react';
-import {expanded} from './seo';
+import type {ExpandedPage} from './seo';
 
-const posts = expanded.filter(p=>p.path.startsWith('blogs/')).sort((a,b)=>Number(!!b.thumb)-Number(!!a.thumb));
-const topicOf = (p:typeof posts[number]) => p.group==='Blog'?'Practice management':p.group;
-const topics = [...new Set(posts.map(topicOf))];
+type BlogSummary = Pick<ExpandedPage,'path'|'title'|'description'|'group'|'thumb'>;
+const topicOf = (p:BlogSummary) => p.group==='Blog'?'Practice management':p.group;
 
-export default function BlogIndex(){
+export default function BlogIndex({posts}:{posts:BlogSummary[]}){
+  const topics = [...new Set(posts.map(topicOf))];
   const [topic,setTopic]=useState('');
   const [query,setQuery]=useState('');
   const visible=posts.filter(p=>(!topic||topicOf(p)===topic)&&(p.title+' '+p.description+' '+topicOf(p)).toLowerCase().includes(query.trim().toLowerCase()));
