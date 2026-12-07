@@ -1,5 +1,47 @@
 [
   {
+    "path": "blogs/tax-preparation-outsourcing-cost",
+    "title": "Tax Preparation Outsourcing Cost for CPA Firms: Per Return vs. Hourly",
+    "description": "What does outsourced tax preparation cost? Compare Accentra’s starting rates, learn what changes a quote, and calculate your cost per review-ready return.",
+    "group": "Hiring & outsourcing",
+    "thumb": "/images/blog/tax-season-capacity-planning.webp",
+    "datePublished": "2026-12-07",
+    "answer": "Accentra’s tax preparation support starts at $18 per hour or $65 per straightforward Form 1040. For your budget, add the time your firm spends reviewing the draft, plus any setup or software costs. More complex individual and business returns need a scoped quote.",
+    "sections": [
+      {
+        "title": "When does per-return pricing make sense?",
+        "text": "A fixed price is easiest to compare when the returns follow a similar pattern and clients provide complete records. Ask what qualifies as a straightforward 1040. Find out whether state returns, additional schedules, bookkeeping cleanup, and revisions after late client documents are included. A quote is much easier to budget when it says where the fixed scope ends."
+      },
+      {
+        "title": "When should you compare hourly or dedicated support?",
+        "text": "Hourly support is worth quoting when the same batch includes clean files, missing records, and workpaper cleanup. Ask the provider to estimate hours by return type and agree when it should flag work that may exceed the estimate. A dedicated arrangement is worth comparing when you have a steady queue and can keep the preparer busy. Divide the monthly fee by the number of files your firm actually accepts and account for any unused capacity."
+      },
+      {
+        "title": "What does a batch of 20 Form 1040s cost?",
+        "text": "Suppose a batch of 20 straightforward 1040s qualifies for Accentra’s $65 starting rate. The preparation quote would be $1,300. If a reviewer spends 20 minutes per file at an internal cost of $90 an hour, add $600. That brings the total to $1,900, or $95 per return, before any separate software or setup costs.\n\nAt the $18 hourly starting rate, the preparation fee reaches $65 after about 3 hours and 37 minutes per file. If the hourly option needs more review, its total cost can be higher even when the preparation fee is lower. These are planning examples. Use your actual quote and pilot results for budgeting."
+      },
+      {
+        "title": "Why do 1065 and 1120-S quotes vary?",
+        "text": "Two returns on the same form can require very different amounts of preparation. For a Form 1065, share the number of partners, the state filings in scope, and the status of the partnership’s books and supporting schedules. For a Form 1120-S, flag any gaps in shareholder records, payroll reconciliations, or fixed-asset schedules. Define who will resolve missing items before anyone estimates the work. The straightforward 1040 starting price applies to qualifying individual returns."
+      },
+      {
+        "title": "What will your reviewer receive?",
+        "text": "Agree on the handoff before pricing the batch. At Accentra, the scope can include the draft return, supporting workpapers, and notes on missing records or open questions. Your firm handles final review, filing, and client communication. Ask whether the quote includes corrections within the original scope and how the provider bills for material changes after new information arrives."
+      },
+      {
+        "title": "How should you test a quote before sending a full batch?",
+        "text": "Choose a small set that reflects the batch you plan to send. Include a straightforward file and one that normally takes longer to review. Agree on the expected workpapers and record preparation charges, reviewer time, and any extra charges. If reviewers repeatedly need to ask where a number came from, fix that handoff before adding volume. Use the results to compare providers on the cost of an accepted file."
+      }
+    ],
+    "related": [
+      "/services/tax-preparation",
+      "/blogs/outsource-1040-tax-preparation-pilot",
+      "/blogs/choosing-outsourced-tax",
+      "/blogs/tax-season-capacity-planning",
+      "/blogs/outsourcing-accounting-in-the-us"
+    ]
+  },
+  {
     "path": "blogs/outsourcing-accounting-in-the-us",
     "title": "Outsourcing Accounting in the US: A Guide for CPA Firms",
     "description": "Compare accounting outsourcing options for US CPA firms. Learn what to delegate, how to weigh provider quotes, and what to test before signing a longer engagement.",
