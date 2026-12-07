@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import "./globals.css";
+import VisitPopup from "./VisitPopup";
 export const metadata: Metadata = {title:{default:"Accentra Accounting | Your Accounting Outsourcing Partner",template:"%s | Accentra Accounting"},description:"An extended accounting team for US CPA firms, accounting practices and bookkeeping businesses. Explore bookkeeping, tax preparation and offshore staffing.",icons:{icon:{url:"/favicon.svg",type:"image/svg+xml",sizes:"any"}}};
 
 const resetScrollOnReload = `
@@ -25,7 +26,10 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
       <head>
         <script dangerouslySetInnerHTML={{ __html: resetScrollOnReload }} />
       </head>
-      <body>{children}</body>
+      <body>
+        {children}
+        <VisitPopup />
+      </body>
     </html>
   );
 }
