@@ -155,8 +155,8 @@
   },
   {
     "path": "blogs/outsourcing-accounting-in-the-us",
-    "title": "Outsourcing Accounting in the US: A Guide for CPA Firms",
-    "description": "Compare accounting outsourcing options for US CPA firms. Learn what to delegate, how to weigh provider quotes, and what to test before signing a longer engagement.",
+    "title": "Outsourcing Accounting in the US: A Buyer’s Guide for CPA Firms",
+    "description": "Compare accounting outsourcing models, provider quotes, and pilot terms before choosing a partner for your US CPA firm.",
     "answer": "US CPA firms can outsource bookkeeping, reconciliations, close schedules, accounts payable and receivable support, and tax preparation work. Choose a provider based on the files it can deliver, the time your team spends reviewing them, and how clearly it handles exceptions.",
     "group": "Hiring & outsourcing",
     "thumb": "/images/blog/choosing-outsourced-accounting.webp",
@@ -179,8 +179,8 @@
         "text": "Ask for a redacted sample of the work a reviewer will receive. Look for evidence behind reconciliations, clear notes on unresolved items, and an explanation of how corrections are tracked. Find out who does the initial quality check and how a recurring error is handled.\n\nBefore sharing client records, ask where the work is performed, whether subcontractors have access, how staff sign in, how access is removed, and how files are returned or deleted at the end of the engagement. Have your firm confirm any client permissions and professional obligations that apply before granting access. Use redacted or sample data for the first walkthrough."
       },
       {
-        "title": "How do you run a pilot before committing?",
-        "text": "Pick a representative client and give the provider a full reporting period. Set a due date and agree on what counts as complete. A bookkeeping file might need reconciliations tied to statements, a list of proposed entries, and an open-items log that names who needs to answer each question.\n\nRecord whether the work arrived on time, how many substantive corrections the reviewer made, and how long review took. For example, a payroll clearing difference can be an acceptable open item if the preparer documents the balance, shows the records checked, and flags the exact report needed to resolve it. Use the first cycle to fix the handoff, then repeat it before adding more clients."
+        "title": "What should you agree to before signing a pilot?",
+        "text": "Give shortlisted providers the same sample file and ask for a written pilot proposal. Have each one explain the deliverable, what counts as a correction, who covers absences, and when you can pause or end the engagement. Set a maximum pilot spend and a review date. Compare the proposals using your expected reviewer hours and the work you actually need covered. Once you choose a provider, use the accounting outsourcing handoff checklist linked below to set up the first close."
       },
       {
         "title": "How does Accentra support US CPA firms?",
@@ -188,11 +188,12 @@
       }
     ],
     "related": [
+      "/blogs/choosing-outsourced-accounting",
       "/services/accounting-bookkeeping",
       "/services/tax-preparation",
-      "/blogs/choosing-outsourced-accounting",
       "/how-it-works"
-    ]
+    ],
+    "dateModified": "2026-12-08"
   },
   {
     "path": "blogs/choosing-outsourced-bookkeeping",
@@ -297,33 +298,42 @@
   },
   {
     "path": "blogs/choosing-outsourced-accounting",
-    "title": "How to Outsource Accounting for a US CPA Firm",
-    "description": "See what to outsource first, how to hand off a client close, and how to tell if outsourced accounting gives your CPA firm more capacity.",
-    "answer": "If your team spends three days every month getting client books ready for review, start there. Pick one recurring workflow that already has a clear finish line. A bank reconciliation is a good candidate when you know which statements to use, who resolves open items, and what your reviewer expects to see.",
+    "title": "Accounting Outsourcing Handoff Checklist for US CPA Firms",
+    "description": "Set up your first outsourced monthly close. Assign owners, document file inputs, and use acceptance checks before expanding to more clients.",
+    "answer": "Start with one client and one reporting period. Write down the inputs, due date, preparer, reviewer, and evidence your firm needs before it can accept the close.",
     "group": "Practice management",
     "thumb": "/images/blog/choosing-outsourced-accounting.webp",
     "datePublished": "2026-12-02",
     "sections": [
       {
-        "title": "Pick the work before you pick the provider",
-        "text": "Begin with a client whose books are current and whose month-end instructions already exist. Ask the outside team to prepare the bank and credit card reconciliations and an open-items log. Give your own reviewer the same acceptance criteria they’d use for work prepared in-house.\n\nKeep entry approvals, accounting judgments, and client communication with your firm. If a deposit could be either revenue or a transfer, the preparer can identify the amount, date, and possible matching transaction. Your reviewer decides what to post."
+        "title": "Before kickoff, complete one handoff sheet",
+        "text": "Record the client identifier, reporting period, ledger, accounts in scope, source document owner, draft due date, and reviewer. Write down what the provider can prepare and which changes your firm must approve. For example, the provider might propose a reclassification while the reviewer decides whether to post it."
       },
       {
-        "title": "A sample handoff for one client close",
-        "text": "| Item | What to agree on |\n|---|---|\n| Inputs | The month’s bank and card statements, ledger access, prior reconciliation, and a list of known exceptions |\n| Deliverables | A dated reconciliation for each account, links to supporting statements, and a list of unresolved differences |\n| Questions | The preparer records each question with the amount, date, evidence, and the person who should act next |\n| Review | One reviewer checks the statement tie-out and clears exceptions before marking the close accepted |\n\nWrite down when the work can start. If a statement is missing, the preparer should flag it and continue with the accounts that have complete inputs. Your team can then see which work is waiting on the client and which work is still with the preparer."
+        "title": "Day one: Confirm files and access",
+        "text": "Have the preparer confirm that the ledger opens and that the statements cover the right period. Add missing records to an open-items log with a named owner and a due date. Agree on the approved place to store working files and how to flag a blocker. Have your firm approve access and confirm any applicable client permissions before sharing records."
       },
       {
-        "title": "Decide whether to add another client",
-        "text": "Compare the pilot with a similar close your firm handled internally. Record how many minutes your reviewer spent, which items required corrections, and whether the file was accepted by the agreed date. If your reviewer has to reconstruct the same reconciliation each month, the pilot has exposed a handoff problem worth fixing before you expand.\n\nOnce that workflow is predictable, you can add a similar client or assign the next step in the close. See how [Accentra’s accounting and bookkeeping support](https://www.accentraaccounting.com/services/accounting-bookkeeping) can fit into your firm’s monthly process."
+        "title": "During the close: Record exceptions so someone can act",
+        "text": "Ask for the account, amount, date, evidence checked, and exact question in each note. For example, a credit card statement shows a $480 payment but the matching bank entry is missing. The preparer should identify the date and account, attach the statement reference, and name who should retrieve the missing record."
+      },
+      {
+        "title": "At review: Accept or return each deliverable",
+        "text": "Compare the reconciliation and draft reports with the agreed checklist. Confirm statement ending balances, trace proposed entries to their support, and review unresolved items. Mark each deliverable accepted, returned with a specific correction, or blocked with an owner. The reviewer records approval before the firm releases anything to the client."
+      },
+      {
+        "title": "After the first close: Fix the handoff before adding work",
+        "text": "Record reviewer minutes, substantive corrections, and late inputs. If the same question came up twice, update the handoff sheet with a worked example. Repeat the same workflow before adding another client. If you’re still comparing providers and pricing models, start with the buyer’s guide linked below."
       }
     ],
     "related": [
-      "/services/accounting-bookkeeping",
+      "/blogs/outsourcing-accounting-in-the-us",
       "/blogs/outsourcing-scope-checklist",
-      "/blogs/month-end-close-checklist-cpa-firms"
+      "/blogs/month-end-close-checklist-cpa-firms",
+      "/services/accounting-bookkeeping"
     ],
     "seoTitle": "How to Outsource Accounting for US CPA Firms",
-    "dateModified": "2026-12-07"
+    "dateModified": "2026-12-08"
   },
   {
     "path": "blogs/outsource-1040-tax-preparation-pilot",
