@@ -1,5 +1,117 @@
 [
   {
+    "path": "blogs/white-label-bookkeeping-for-cpa-firms",
+    "title": "White-Label Bookkeeping for CPA Firms: A Monthly Close Walkthrough",
+    "description": "See what a white-label bookkeeping team prepares, what goes into the monthly close package, and what your CPA firm reviews and delivers.",
+    "answer": "White-label bookkeeping gives your firm a team that prepares the books and returns them for review. Your firm sets the standards, handles client communication, approves the reports, and delivers the work under its own name.",
+    "group": "Hiring & outsourcing",
+    "thumb": "/images/blog/white-label-client-communication.webp",
+    "datePublished": "2026-12-07",
+    "sections": [
+      {
+        "title": "Pick a client with a close you can describe",
+        "text": "Imagine a consulting client with two bank accounts, one credit card, and a monthly draft close due on the eighth business day. Give the bookkeeping team the account list, prior-month reconciliation, report format, and a sample of how your firm documents judgment calls. Agree who will request missing statements and when the deadline moves if a source file arrives late."
+      },
+      {
+        "title": "What should the bookkeeper deliver?",
+        "text": "For this client, ask for the draft balance sheet and profit and loss statement, reconciliations tied to source statements, and an exceptions list. If the statement shows a $1,200 transfer that the ledger treats as an expense, the workpaper should point to both ledger accounts and explain the proposed correction. A reviewer should be able to follow that trail without reopening every transaction."
+      },
+      {
+        "title": "Who handles questions and approvals?",
+        "text": "Have the team keep one question log with the transaction date, amount, reason for the question, and the person expected to answer. Route client questions through your firm's contact. Give the reviewer a clear way to approve entries and mark the package ready. Discuss any disclosure or permission requirements with your engagement lead before sharing access."
+      },
+      {
+        "title": "How do you review the first close?",
+        "text": "Trace a few balances to the statements, compare the reports with the prior month, and check whether the open questions have a clear owner. Record how much time your reviewer spends clarifying notes or asking for missing evidence. Give the provider a sample of what a good note looks like and test it on the next close."
+      },
+      {
+        "title": "When should you add another client?",
+        "text": "Expand after the team delivers a close your reviewer can accept within the agreed time. Start with a second client that uses a similar ledger and reporting package. Accentra can handle transaction coding, reconciliations, and draft reports behind the scenes so your firm can spend its time on review and client conversations."
+      }
+    ],
+    "related": [
+      "/services/white-label-bookkeeping",
+      "/blogs/white-label-client-communication",
+      "/blogs/outsourced-bookkeeping-cost-comparison",
+      "/blogs/bookkeeping-outsourcing-pilot"
+    ]
+  },
+  {
+    "path": "blogs/outsource-bookkeeping-to-india",
+    "title": "How to Outsource Bookkeeping to India: A First-Month Plan for US CPA Firms",
+    "description": "Set up a first-month bookkeeping pilot with an India-based team, from software access and time-zone overlap through reconciliations and review.",
+    "answer": "Start with one US client, one reporting period, and a named reviewer. Agree on what your India-based bookkeeping team prepares, when the teams can talk, and what the reviewer needs to accept the close.",
+    "group": "Hiring & outsourcing",
+    "thumb": "/images/blog/time-zone-accounting-handoff.webp",
+    "datePublished": "2026-12-07",
+    "sections": [
+      {
+        "title": "Week one: Test the handoff before opening client access",
+        "text": "Pick a client with a stable chart of accounts and a recent close your firm can use as a reference. Walk through a sanitized file. Ask where the provider performs the work, who can access records, how approvals are recorded, and how access is removed. Have your engagement lead confirm applicable client permissions and data requirements before sending live records."
+      },
+      {
+        "title": "Week two: Put one reporting period in scope",
+        "text": "Agree on which ledger, period, and accounts the provider should work on. Set up named accounts with the permissions needed for the pilot. Provide prior-month workpapers and define how to treat transfers, owner spending, or unreconciled opening items. State which entries need review before posting."
+      },
+      {
+        "title": "Set overlap in both local time zones",
+        "text": "Put the recurring check-in on the calendar in US local time and confirm the corresponding time in India. Recheck it when US clocks change. For a file due Friday morning, agree by when unresolved items must reach the US reviewer on Thursday. Identify who can answer when the usual reviewer is away."
+      },
+      {
+        "title": "Week three: Review the evidence behind the balances",
+        "text": "Have the team finish reconciliations for the assigned accounts and return draft reports with the evidence. Suppose a credit-card payment clears one account but the matching entry is missing. Ask the preparer to show the known side, explain the gap, and flag the source record needed before the reviewer approves an entry."
+      },
+      {
+        "title": "Week four: Decide what to repeat",
+        "text": "Compare the delivered package with the agreed scope. Track deadlines met, corrections, review minutes, and unresolved items. If questions arrive too late or repeat from week to week, change the handoff and test it again with the same client. Compare the full cost per accepted close before moving another client into the workflow."
+      }
+    ],
+    "related": [
+      "/services/accounting-bookkeeping",
+      "/services/offshore-staffing",
+      "/blogs/time-zone-accounting-handoff",
+      "/blogs/bookkeeping-outsourcing-pilot",
+      "/blogs/outsourced-bookkeeping-cost-comparison"
+    ]
+  },
+  {
+    "path": "blogs/outsourced-client-accounting-services-for-cpa-firms",
+    "title": "Outsourced Client Accounting Services for CPA Firms: What to Delegate",
+    "description": "See how a CPA firm can delegate recurring CAS work, keep advisory with its own team, and measure capacity before accepting more clients.",
+    "answer": "A CPA firm can hand off recurring bookkeeping, reconciliations, AP and AR preparation, and draft reporting while its own team reviews the numbers and advises the client. Start where additional preparation help would free up time for scheduled client work.",
+    "group": "Hiring & outsourcing",
+    "thumb": "/images/blog/monthly-close-photo.webp",
+    "datePublished": "2026-12-07",
+    "sections": [
+      {
+        "title": "Find the work holding up advisory meetings",
+        "text": "Take a week when reports are due for several clients. Record hours spent gathering statements, reconciling balances, assembling reports, reviewing the work, and preparing for client calls. If reconciliations delay the whole queue, test support there first. If the delay is review or missing client inputs, fix that step before buying more preparation hours."
+      },
+      {
+        "title": "Decide who owns each deliverable",
+        "text": "Give the provider a sample reporting package and the source-to-report steps. The provider can reconcile accounts, prepare receivables aging, organize payables for review, and assemble a draft reporting package. Your team approves adjustments, interprets results, prepares recommendations, and handles the client meeting. Keep payment approval and release with the authorized approvers."
+      },
+      {
+        "title": "Use a file your advisor can pick up quickly",
+        "text": "For a client whose cash balance fell this month, ask the preparer to tie starting and ending cash to the ledger and identify unusually large disbursements by amount and date. Your firm decides whether those movements call for a change in collections, spending, or cash planning. Put supporting records where the advisor can find them during meeting prep."
+      },
+      {
+        "title": "Measure capacity in reviewer hours",
+        "text": "Suppose four monthly packages each take three hours to prepare and one hour to review. If external preparation removes twelve hours of production but adds 30 minutes of review per package, the firm gains ten hours before setup and handoff time. Replace those assumptions with observed pilot data and check who actually has time for the new clients."
+      },
+      {
+        "title": "Expand one service tier at a time",
+        "text": "Run the same workflow for a full close cycle. Track packages accepted on time, repeated questions, review time, and time left for client meetings. Fix missing records or inconsistent report formats before adding volume. Accentra can prepare bookkeeping and reporting work to your firm's instructions so your advisors start with a reviewed set of numbers."
+      }
+    ],
+    "related": [
+      "/services/accounting-bookkeeping",
+      "/blogs/month-end-close-checklist-cpa-firms",
+      "/blogs/white-label-bookkeeping-for-cpa-firms",
+      "/blogs/outsourcing-accounting-in-the-us"
+    ]
+  },
+  {
     "path": "blogs/tax-preparation-outsourcing-cost",
     "title": "Tax Preparation Outsourcing Cost for CPA Firms: Per Return vs. Hourly",
     "description": "What does outsourced tax preparation cost? Compare Accentra’s starting rates, learn what changes a quote, and calculate your cost per review-ready return.",
@@ -130,8 +242,8 @@
   },
   {
     "path": "blogs/choosing-outsourced-tax",
-    "title": "How to Choose an Outsourced Tax Preparation Partner for a US CPA Firm",
-    "description": "Compare outsourced tax preparation partners on file scope, reviewer time, workpaper quality, and who owns each step of the handoff.",
+    "title": "How to Choose a Tax Preparation Outsourcing Company for Your CPA Firm",
+    "description": "Evaluate tax preparation providers with the same sample files, workpaper scorecard, turnaround measures, and reviewer time.",
     "answer": "Choose an outsourced tax preparation partner by testing a small batch of returns your CPA firm routinely handles. Ask for draft returns, indexed workpapers, and an open-items list in your firm’s workflow. Use reviewer time and rework to judge the pilot. Final review, signing, and filing stay with your firm.",
     "group": "Tax season",
     "thumb": "/images/blog/tax-preparation-partner-photo.webp",
@@ -160,14 +272,23 @@
       {
         "title": "Compare turnaround using two separate clocks",
         "text": "Track how long the complete file spends with the preparer, then how long the draft waits for review. Mark time blocked by missing documents separately. Compare total time through firm signoff as well as time to first draft, since a quick draft can still create extra review work."
+      },
+      {
+        "title": "Score each provider on the same sample files",
+        "text": "Use fictional or sanitized files drawn from the kinds of returns your firm sees. Give each provider the same input checklist and draft deadline. Score four items separately from zero to two: how easily a reviewer can trace draft figures to source documents, whether the workpapers are complete, how missing facts are flagged, and how promptly the team responds to a correction. Use zero for missing, one for usable after follow-up, and two for ready on delivery."
+      },
+      {
+        "title": "Keep reviewer effort next to the score",
+        "text": "Record reviewer minutes and the number of follow-up questions for each sample. Treat material issues, such as a figure with no supporting record, as a reason to revisit the process even if the overall score looks good. Ask the provider to correct the sample and explain what it will change before your next batch. Your firm keeps responsibility for final review, filing, and client communication."
       }
     ],
     "related": [
+      "/blogs/tax-preparation-outsourcing-cost",
       "/services/tax-preparation",
       "/blogs/outsource-1040-tax-preparation-pilot",
       "/blogs/tax-return-review-queue-cpa-firms"
     ],
-    "dateModified": "2026-12-05",
+    "dateModified": "2026-12-07",
     "thumbAlt": "An accountant working on financial reports with a laptop and calculator",
     "photoCredit": {
       "name": "Tima Miroshnichenko",
@@ -1330,8 +1451,8 @@
   },
   {
     "path": "blogs/tax-season-capacity-planning",
-    "title": "Tax Season Capacity Planning for Small CPA Firms",
-    "description": "Count the returns your reviewers can finish as well as the returns your preparers can start. Additional preparation help works best when the review calendar has space for the drafts it produces.",
+    "title": "Tax Season Staffing and Capacity Planning for CPA Firms",
+    "description": "Compare seasonal hiring, per-return outsourcing, and dedicated preparation for the same CPA firm tax season workload.",
     "group": "Tax season",
     "sections": [
       {
@@ -1353,21 +1474,31 @@
       {
         "title": "Adjust for what comes back",
         "text": "Give corrections a place in the weekly plan by using observations from your own files. For instance, six returns that each need 15 extra minutes of review add 90 minutes. Update the estimate as you see recurring corrections, and fix the intake or workpaper instruction that keeps causing them."
+      },
+      {
+        "title": "Compare three staffing options against the same queue",
+        "text": "Suppose your firm expects 80 straightforward 1040s to reach preparation over four weeks. At an estimated two preparation hours per return, plan for 160 hours of prep. At 30 minutes of review per return, reserve 40 hours of reviewer time. Then look at expected arrivals week by week. If 35 files come in during week three, your plan needs room for about 70 prep hours and 17.5 review hours that week."
+      },
+      {
+        "title": "Buy capacity that matches how the work arrives",
+        "text": "For a seasonal hire, price paid hours, onboarding, software, and supervision. For per-return outsourcing, quote the same return mix and ask how late records and corrections are billed. For a dedicated preparer, ask how many scheduled hours are included and what happens when the queue is light or spikes. Compare the total across all four weeks and check that each model can handle the busiest one."
       }
     ],
     "related": [
+      "/blogs/tax-preparation-outsourcing-cost",
+      "/blogs/choosing-outsourced-tax",
       "/blogs/tax-return-review-queue-cpa-firms",
       "/services/tax-preparation",
       "/blogs/bookkeeping-outsourcing-pilot",
       "/blogs"
     ],
     "thumb": "/images/blog/tax-season-capacity-planning.webp",
-    "dateModified": "2026-12-02"
+    "dateModified": "2026-12-07"
   },
   {
     "path": "blogs/outsourced-bookkeeping-cost-comparison",
-    "title": "What Does Outsourced Bookkeeping Cost Your Firm per Client?",
-    "description": "A monthly quote describes the invoice. To compare providers or decide whether to hire, calculate the cost of delivering one accepted client file, including the time your own team spends finishing it.",
+    "title": "Outsourced Bookkeeping Cost for CPA Firms: Compare Quotes per Client",
+    "description": "Compare outsourced bookkeeping quotes per monthly client after software, internal review, onboarding, and rework.",
     "group": "Hiring & outsourcing",
     "sections": [
       {
@@ -1381,9 +1512,19 @@
       {
         "title": "Test the most expensive assumption",
         "text": "Change one input at a time. If review takes twice as long, does the arrangement still work? Track the first two closes separately so setup time remains visible. Compare recurring costs only after both teams understand the file."
+      },
+      {
+        "title": "Work a one-client monthly example",
+        "text": "For the same client and month, suppose Provider A quotes $240, needs a $30 software seat, and leaves two hours of review at $75 per hour. That is $420 per accepted close. Provider B quotes $310, includes software, and leaves one hour of review at the same rate. That is $385 per accepted close. These figures illustrate the math. Ask each provider for its actual quote and measure review time during a pilot."
+      },
+      {
+        "title": "Separate setup costs from the recurring quote",
+        "text": "Ask which charges cover access setup, old reconciliation differences, and cleanup before the first close. Keep those as separate line items. For recurring work, price the number of accounts, typical volume, reports, and expected review. If the provider bills corrections separately, use the same assumption across quotes and revise it after the first two closes."
       }
     ],
     "related": [
+      "/blogs/white-label-bookkeeping-for-cpa-firms",
+      "/blogs/outsource-bookkeeping-to-india",
       "/blogs/choosing-outsourced-bookkeeping",
       "/services/white-label-bookkeeping",
       "/blogs/bookkeeping-outsourcing-pilot",
@@ -1391,7 +1532,7 @@
     ],
     "thumb": "/images/blog/outsourced-bookkeeping-cost-comparison.webp",
     "answer": "Compare the cost of an accepted client close. Include provider fees, reviewer time, and predictable rework so you can compare two quotes on the same scope.",
-    "dateModified": "2026-12-02"
+    "dateModified": "2026-12-07"
   },
   {
     "path": "blogs/accounts-payable-outsourcing-controls",
