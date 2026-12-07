@@ -55,7 +55,7 @@ export default function VisitPopup() {
       <p id="visit-popup-description">
         We prepare draft returns and workpapers. Your firm handles final review and filing.
       </p>
-      <a className="button" href="/contact">Talk about tax prep support</a>
+      <a className="button" href="/contact?service=Tax%20Preparation">Talk about tax prep support</a>
     </dialog>
   );
 }

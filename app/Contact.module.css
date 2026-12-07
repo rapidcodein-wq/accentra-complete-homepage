@@ -1,0 +1,125 @@
+.section {
+  padding-block: clamp(36px, 7vw, 100px);
+  background: var(--pale);
+}
+
+.layout {
+  display: grid;
+  grid-template-columns: minmax(0, 0.82fr) minmax(0, 1.18fr);
+  align-items: start;
+  gap: clamp(30px, 6vw, 90px);
+  max-width: 1160px;
+}
+
+.intro h1 {
+  margin: 0 0 18px;
+  font-size: clamp(38px, 5vw, 66px);
+  line-height: 1.03;
+  letter-spacing: -0.045em;
+}
+
+.lead {
+  font-size: clamp(17px, 2vw, 20px);
+  line-height: 1.55;
+}
+
+.next {
+  margin-top: 32px;
+  padding-top: 23px;
+  border-top: 1px solid var(--line);
+}
+
+.next h2 {
+  font-size: 22px;
+  margin: 0 0 8px;
+}
+
+.next p {
+  margin: 0 0 12px;
+  line-height: 1.55;
+}
+
+.next a,
+.card a {
+  color: var(--blue);
+  text-decoration: underline;
+  overflow-wrap: anywhere;
+}
+
+.card {
+  position: relative;
+  min-width: 0;
+  padding: clamp(18px, 4vw, 36px);
+  border: 1px solid var(--line);
+  border-radius: 18px;
+  background: white;
+  box-shadow: 0 12px 40px rgb(16 27 52 / 7%);
+}
+
+.card h2 {
+  margin: 0 0 6px;
+  font-size: clamp(23px, 3vw, 30px);
+  letter-spacing: -0.025em;
+}
+
+.hint,
+.messageHint,
+.optional {
+  color: var(--muted);
+  font-weight: 400;
+}
+
+.hint {
+  margin: 0 0 20px;
+}
+
+.messageHint {
+  margin: -8px 0 18px;
+  font-size: 0.875rem;
+}
+
+.fields {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+}
+
+.card input:not([type="checkbox"]),
+.card select,
+.card textarea {
+  width: 100%;
+  min-height: 46px;
+  font-size: 16px;
+}
+
+.card :is(input, select, textarea, button, a):focus-visible {
+  outline: 2px solid var(--blue);
+  outline-offset: 2px;
+}
+
+.submit {
+  width: 100%;
+  min-height: 48px;
+}
+
+.error {
+  color: #a32727;
+}
+
+@media (max-width: 850px) {
+  .layout {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .next {
+    margin-top: 16px;
+    padding-top: 14px;
+  }
+}
+
+@media (max-width: 520px) {
+  .fields {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 0;
+  }
+}
