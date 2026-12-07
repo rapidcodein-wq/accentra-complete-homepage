@@ -20,3 +20,8 @@ Set these environment variables in Vercel before deploying. For local form testi
 For a new database, apply `drizzle/0000_wise_clea.sql` once in the D1 console to create the consultations table. For an existing database with that table, use its ID and skip the migration. The form stores submissions in D1. Without those credentials, submissions return a service error.
 
 After connecting a custom domain in Vercel, set `SITE_URL` to the final origin and redeploy.
+
+
+### Consultation notifications
+
+Set the server-only `CONSULTATION_ALERT_WEBHOOK_URL` on Vercel to an approved automation endpoint that sends your internal email alert. After D1 confirms the save, the route posts a JSON event containing `event: "consultation.received"` and the request `id`. The alert receives the reference only. The inquiry fields stay in D1. Use the reference to find the inquiry, and review Vercel logs for failed delivery.

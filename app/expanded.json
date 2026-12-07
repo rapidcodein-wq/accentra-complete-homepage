@@ -5,7 +5,7 @@
     "description": "See what a white-label bookkeeping team prepares, what goes into the monthly close package, and what your CPA firm reviews and delivers.",
     "answer": "White-label bookkeeping gives your firm a team that prepares the books and returns them for review. Your firm sets the standards, handles client communication, approves the reports, and delivers the work under its own name.",
     "group": "Hiring & outsourcing",
-    "thumb": "/images/blog/white-label-client-communication.webp",
+    "thumb": "/images/blog/bookkeeping-editorial-photo.webp",
     "datePublished": "2026-12-07",
     "sections": [
       {
@@ -42,7 +42,7 @@
     "description": "Set up a first-month bookkeeping pilot with an India-based team, from software access and time-zone overlap through reconciliations and review.",
     "answer": "Start with one US client, one reporting period, and a named reviewer. Agree on what your India-based bookkeeping team prepares, when the teams can talk, and what the reviewer needs to accept the close.",
     "group": "Hiring & outsourcing",
-    "thumb": "/images/blog/time-zone-accounting-handoff.webp",
+    "thumb": "/images/blog/offshore-accountant-interview.webp",
     "datePublished": "2026-12-07",
     "sections": [
       {
@@ -80,7 +80,7 @@
     "description": "See how a CPA firm can delegate recurring CAS work, keep advisory with its own team, and measure capacity before accepting more clients.",
     "answer": "A CPA firm can hand off recurring bookkeeping, reconciliations, AP and AR preparation, and draft reporting while its own team reviews the numbers and advises the client. Start where additional preparation help would free up time for scheduled client work.",
     "group": "Hiring & outsourcing",
-    "thumb": "/images/blog/monthly-close-photo.webp",
+    "thumb": "/images/blog/first-outsourced-close-review.webp",
     "datePublished": "2026-12-07",
     "sections": [
       {
@@ -116,7 +116,7 @@
     "title": "Tax Preparation Outsourcing Cost for CPA Firms: Per Return vs. Hourly",
     "description": "What does outsourced tax preparation cost? Compare Accentra’s starting rates, learn what changes a quote, and calculate your cost per review-ready return.",
     "group": "Hiring & outsourcing",
-    "thumb": "/images/blog/tax-season-capacity-planning.webp",
+    "thumb": "/images/blog/tax-editorial-photo.webp",
     "datePublished": "2026-12-07",
     "answer": "Accentra’s tax preparation support starts at $18 per hour or $65 per straightforward Form 1040. For your budget, add the time your firm spends reviewing the draft, plus any setup or software costs. More complex individual and business returns need a scoped quote.",
     "sections": [
@@ -159,7 +159,7 @@
     "description": "Compare accounting outsourcing models, provider quotes, and pilot terms before choosing a partner for your US CPA firm.",
     "answer": "US CPA firms can outsource bookkeeping, reconciliations, close schedules, accounts payable and receivable support, and tax preparation work. Choose a provider based on the files it can deliver, the time your team spends reviewing them, and how clearly it handles exceptions.",
     "group": "Hiring & outsourcing",
-    "thumb": "/images/blog/choosing-outsourced-accounting.webp",
+    "thumb": "/images/blog/cost-editorial-photo.webp",
     "datePublished": "2026-12-07",
     "sections": [
       {
@@ -340,7 +340,7 @@
     "title": "How to Pilot Outsourced 1040 Tax Preparation at Your CPA Firm",
     "description": "Run a small outsourced 1040 preparation pilot with a sample intake record, workpaper handoff, and a scorecard for your reviewer.",
     "group": "Tax season",
-    "thumb": "/images/blog/tax-editorial-photo.webp",
+    "thumb": "/images/blog/outsource-1040-tax-preparation-pilot.webp",
     "sections": [
       {
         "title": "Choose files your reviewer can compare",
@@ -716,7 +716,7 @@
     "title": "The First Outsourced Close Is Finished. What Should the Partner Review?",
     "description": "The file went out on time. Before adding three more clients, sit down with the reviewer and reconstruct what it took to get there.",
     "group": "Hiring & outsourcing",
-    "thumb": "/images/blog/first-outsourced-close-review.webp",
+    "thumb": "/images/blog/monthly-close-photo.webp",
     "sections": [
       {
         "title": "Separate three kinds of feedback",
@@ -1016,30 +1016,15 @@
   },
   {
     "path": "case-studies",
-    "title": "Accounting Outsourcing Case Studies",
-    "description": "A place for documented client work, with context, consent and evidence behind each result.",
+    "title": "Sample Accounting Deliverables",
+    "description": "Fictional examples of an outsourced month-end close exception and tax preparation handoff.",
     "group": "Company",
-    "sections": [
-      {
-        "title": "No client case studies published yet",
-        "text": "We have not published verified Accentra client case studies. We will not present another firm’s experience, an invented client or an illustrative scenario as an Accentra result."
-      },
-      {
-        "title": "What a useful case study should show",
-        "text": "A future case study should explain the initial workload, the agreed responsibilities, the systems used and the review process. Any reported outcome should state the measurement period and the evidence behind it."
-      },
-      {
-        "title": "Practical guidance available now",
-        "text": "Our guides cover onboarding, month-end handovers and choosing a support model. They explain working practices without making claims about results achieved for unnamed clients."
-      }
-    ],
+    "sections": [],
     "related": [
       "/resources/offshore-onboarding-checklist",
       "/resources/month-end-close-handover",
       "/resources/choose-accounting-support"
-    ],
-    "noindex": true,
-    "status": "Verified stories not yet published"
+    ]
   },
   {
     "path": "testimonials",
@@ -1441,7 +1426,7 @@
       "/blogs/bank-reconciliation-outstanding-items",
       "/blogs"
     ],
-    "thumb": "/images/blog/monthly-close-photo.webp",
+    "thumb": "/images/blog/month-end-close-checklist-cpa-firms.webp",
     "answer": "A review-ready month-end close gives your CPA firm a tied-out trial balance, reconciliations, supporting schedules, draft financial statements, and an open-items list. Give each unresolved item an owner and a due date before you release the reports.",
     "dateModified": "2026-12-05",
     "thumbAlt": "Financial documents, a laptop and a phone calculator on a desk",
@@ -1693,6 +1678,6 @@
       "/blogs/bookkeeping-outsourcing-pilot",
       "/blogs"
     ],
-    "thumb": "/images/blog/offshore-accountant-interview.webp"
+    "thumb": "/images/blog/choosing-outsourced-bookkeeping.webp"
   }
 ]

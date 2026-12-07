@@ -1,8 +1,22 @@
 import { saveConsultation } from '@/db/save-consultation';
 import { z } from 'zod';
+import { after } from 'next/server';
 import { services } from '../../data';
 export const runtime = 'nodejs';
 const schema=z.object({name:z.string().trim().min(2).max(120),email:z.string().trim().email().max(200),firm:z.string().trim().min(1).max(200),service:z.string().refine(v=>[...services.map(s=>s.name),'Let’s explore the options'].includes(v)),message:z.string().max(3000).default(''),consent:z.literal(true),website:z.string().max(0).optional()});
+async function notifyConsultation(id: string, webhook: string) {
+  try {
+    const response = await fetch(webhook, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ event: 'consultation.received', id }),
+      signal: AbortSignal.timeout(5000),
+    });
+    if (!response.ok) console.error('Consultation alert returned status', response.status);
+  } catch {
+    console.error('Consultation alert delivery failed.');
+  }
+}
 export async function POST(req:Request){
  const requestUrl = new URL(req.url);
  const host = req.headers.get('host');
@@ -18,6 +32,8 @@ export async function POST(req:Request){
  const id=crypto.randomUUID();
  const saved=await saveConsultation({id,name,email:email.toLowerCase(),firm,service,message});
  if(!saved)return Response.json({error:'You’ve already sent several requests. Please try again later.'},{status:429});
+ const webhook = process.env.CONSULTATION_ALERT_WEBHOOK_URL;
+ if (webhook) after(() => notifyConsultation(id, webhook));
  return Response.json({id},{status:201,headers:{'Cache-Control':'no-store'}});
  }catch{return Response.json({error:'We couldn’t save your request. Please try again.'},{status:503})}
 }

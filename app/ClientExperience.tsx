@@ -11,7 +11,7 @@ export default function ClientExperience() {
           <dl className={styles.metrics}>
             <div><dt>Years of team experience</dt><dd>10+</dd></div>
             <div><dt>Clients supported by our team</dt><dd>67</dd></div>
-            <div><dt>Accentra founded</dt><dd>2025</dd></div>
+            <div><dt>Accentra founded</dt><dd>2021</dd></div>
           </dl>
           <a className="textlink" href="/about">Meet Accentra Partners</a>
         </div>

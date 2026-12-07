@@ -1,5 +1,6 @@
 'use client';
 
+import Image from 'next/image';
 import {useEffect, useRef, useState} from 'react';
 
 const slideNames = ['Introduction', 'Tax preparation', 'Accounting and bookkeeping'];
@@ -24,6 +25,11 @@ const serviceSlides = [
 
 export default function HomeHero() {
   const [active, setActive] = useState(0);
+  const [visited, setVisited] = useState([0]);
+
+  useEffect(() => {
+    setVisited(indices => indices.includes(active) ? indices : [...indices, active]);
+  }, [active]);
   const [allowsMotion, setAllowsMotion] = useState(false);
   const [hovered, setHovered] = useState(false);
   const [focused, setFocused] = useState(false);
@@ -114,7 +120,7 @@ export default function HomeHero() {
             </div>
           </div>
           <div className="desk-photo">
-            <img src="/images/partner-desk.webp" alt="Accounting professional at a desk with a laptop" width={1448} height={1086} fetchPriority="high"/>
+            <Image src="/images/partner-desk.webp" alt="Accounting professional at a desk with a laptop" width={1448} height={1086} sizes="(max-width: 760px) 100vw, 55vw" fetchPriority="high"/>
           </div>
         </div>
         {serviceSlides.map((slide, index) => (
@@ -126,7 +132,9 @@ export default function HomeHero() {
               <div className="hero-actions"><a className="button" href={slide.href}>Explore {slide.name.toLowerCase()}</a></div>
             </div>
             <div className="desk-photo">
-              <img src={slide.image} alt={slide.alt} width={1200} height={900} fetchPriority="low"/>
+              {(active === index + 1 || visited.includes(index + 1)) && (
+                <Image src={slide.image} alt={slide.alt} width={1200} height={900} sizes="(max-width: 760px) 100vw, 55vw" />
+              )}
             </div>
           </div>
         ))}

@@ -1,5 +1,5 @@
 import type { MetadataRoute } from 'next';
-import { allPaths, expanded, origin } from './seo';
+import { allPaths, expanded, isNoindex, origin } from './seo';
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const articleDates = new Map(
@@ -8,7 +8,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
       .map(({ path, datePublished, dateModified }) => [path, dateModified ?? datePublished]),
   );
 
-  return [...new Set(allPaths)].map(path => {
+  return [...new Set(allPaths)].filter(path => !isNoindex(path)).map(path => {
     const lastModified = articleDates.get(path);
     return {
       url: new URL('/' + path, origin).href,

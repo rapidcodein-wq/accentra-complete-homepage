@@ -60,7 +60,7 @@ export default function Contact() {
         <div className={styles.intro}>
           <h1>Let’s talk about your firm</h1>
           <p className={styles.lead}>
-            Need help with tax prep, monthly bookkeeping, or a growing backlog?
+            Since 2021, Accentra has supported accounting firms with tax prep and bookkeeping.
             Tell us where you need more capacity.
           </p>
           <div className={styles.next}>
