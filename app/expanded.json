@@ -297,62 +297,52 @@
   },
   {
     "path": "blogs/choosing-outsourced-accounting",
-    "title": "What Should US CPA Firms Include in an Outsourced Accounting Scope?",
-    "description": "Define the tasks, handoffs, review responsibilities, and acceptance criteria for outsourced accounting services at a US CPA firm.",
-    "answer": "Start with one recurring workflow, such as monthly close. Define what the accounting team prepares, what evidence comes back, who can authorize changes, and when your firm considers the work complete.",
+    "title": "How to Outsource Accounting for a US CPA Firm",
+    "description": "See what to outsource first, how to hand off a client close, and how to tell if outsourced accounting gives your CPA firm more capacity.",
+    "answer": "If your team spends three days every month getting client books ready for review, start there. Pick one recurring workflow that already has a clear finish line. A bank reconciliation is a good candidate when you know which statements to use, who resolves open items, and what your reviewer expects to see.",
     "group": "Practice management",
     "thumb": "/images/blog/choosing-outsourced-accounting.webp",
     "datePublished": "2026-12-02",
     "sections": [
       {
-        "title": "Which work can be assigned as a recurring workflow?",
-        "text": "Look for tasks with clear inputs and repeatable outputs. A bank reconciliation can start with the ledger and statement and finish with a dated tie-out and named exceptions. A reporting pack depends on approved balances and an agreed format. Assign deliverables in the order they can actually be finished."
+        "title": "Pick the work before you pick the provider",
+        "text": "Begin with a client whose books are current and whose month-end instructions already exist. Ask the outside team to prepare the bank and credit card reconciliations and an open-items log. Give your own reviewer the same acceptance criteria they’d use for work prepared in-house.\n\nKeep entry approvals, accounting judgments, and client communication with your firm. If a deposit could be either revenue or a transfer, the preparer can identify the amount, date, and possible matching transaction. Your reviewer decides what to post."
       },
       {
-        "title": "How do you write a handoff someone can follow?",
-        "text": "Name the source system, input owner, cutoff, preparer, reviewer, and acceptance check. For a credit card reconciliation, specify which statement month to use, where open items go, who approves any proposed entries, and how the reviewer marks the reconciliation accepted."
+        "title": "A sample handoff for one client close",
+        "text": "| Item | What to agree on |\n|---|---|\n| Inputs | The month’s bank and card statements, ledger access, prior reconciliation, and a list of known exceptions |\n| Deliverables | A dated reconciliation for each account, links to supporting statements, and a list of unresolved differences |\n| Questions | The preparer records each question with the amount, date, evidence, and the person who should act next |\n| Review | One reviewer checks the statement tie-out and clears exceptions before marking the close accepted |\n\nWrite down when the work can start. If a statement is missing, the preparer should flag it and continue with the accounts that have complete inputs. Your team can then see which work is waiting on the client and which work is still with the preparer."
       },
       {
-        "title": "Who owns exceptions and approvals?",
-        "text": "Give each exception an owner and a point at which it should be raised. A duplicate bank feed may go back to the bookkeeping lead. An ambiguous client transaction may need the engagement team. Record what can proceed while an issue is open and who can approve the final entry or report."
-      },
-      {
-        "title": "When is it time to expand the scope?",
-        "text": "Review one complete cycle. Compare the agreed output with what was delivered and note how much time your team spent chasing missing inputs or correcting repeat issues. Fix the instructions and repeat the workflow before adding new clients or taking on another close dependency."
+        "title": "Decide whether to add another client",
+        "text": "Compare the pilot with a similar close your firm handled internally. Record how many minutes your reviewer spent, which items required corrections, and whether the file was accepted by the agreed date. If your reviewer has to reconstruct the same reconciliation each month, the pilot has exposed a handoff problem worth fixing before you expand.\n\nOnce that workflow is predictable, you can add a similar client or assign the next step in the close. See how [Accentra’s accounting and bookkeeping support](https://www.accentraaccounting.com/services/accounting-bookkeeping) can fit into your firm’s monthly process."
       }
     ],
     "related": [
       "/services/accounting-bookkeeping",
       "/blogs/outsourcing-scope-checklist",
       "/blogs/month-end-close-checklist-cpa-firms"
-    ]
+    ],
+    "seoTitle": "How to Outsource Accounting for US CPA Firms",
+    "dateModified": "2026-12-07"
   },
   {
     "path": "blogs/outsource-1040-tax-preparation-pilot",
-    "title": "Outsourced 1040 Tax Preparation for CPA Firms: A Pilot Guide",
-    "description": "Choose a first batch of individual returns, define a review-ready 1040 file, and measure how much reviewer time the pilot frees up.",
+    "title": "How to Pilot Outsourced 1040 Tax Preparation at Your CPA Firm",
+    "description": "Run a small outsourced 1040 preparation pilot with a sample intake record, workpaper handoff, and a scorecard for your reviewer.",
     "group": "Tax season",
     "thumb": "/images/blog/tax-editorial-photo.webp",
     "sections": [
       {
-        "title": "Send a small, representative batch",
-        "text": "Start with five to ten complete files that resemble the work you would actually send next. Include a few straightforward wage-and-interest returns and one or two slightly more involved files your reviewers know well. Have a manager screen for unfamiliar states, unclear prior-year positions, and missing support. Keep those files in a separate queue until the scope for them is clear.\n\nGive the preparer one approved sample, with access appropriate to the engagement, showing where the draft, workpaper references, diagnostics, and open questions belong. A short walkthrough of that file is often more useful than a long procedure document."
+        "title": "Choose files your reviewer can compare",
+        "text": "Start with five to ten returns that resemble your ordinary work. Include straightforward wage and interest files and a couple of cases with items your reviewer already knows how to handle. Put files with missing source documents, unfamiliar state issues, or positions requiring extra research into a separate queue. Give the preparer an approved sample showing how to name workpapers, document checks, and flag open questions."
       },
       {
-        "title": "Make the intake status explicit",
-        "text": "Each file should have a prior-year reference if available, the current organizer or intake notes, indexed source documents, a named reviewer, and an internal due date. Use one status for incomplete intake and another for work ready to prepare. Otherwise a five-day-old file might look late when it has been sitting without its missing source document.\n\nExample intake note: “Wage and interest documents received. Client mentioned a brokerage account on the organizer, but the statement is missing. Intake owner will follow up. Keep the file out of the preparation batch until the reviewer clears it.”"
+        "title": "Use the same intake fields for every file",
+        "text": "| Field | Example |\n|---|---|\n| File status | Ready to prepare. Required source documents confirmed by intake. |\n| Source references | Current organizer and indexed source documents. Prior-year return available for comparison. |\n| Review owner | Assigned tax manager. Client contact goes through the engagement team. |\n| Delivery | Draft return, indexed workpapers, list of open items, and diagnostics requiring reviewer action. |\n| Exception | Organizer mentions a brokerage account and the statement is missing. Mark the file as waiting for intake and assign follow-up to the engagement team. |\n\nAgree on which software diagnostics the preparer can clear and which ones must go to your reviewer. Ask for questions in one place, with the source reference and a named owner. It saves the reviewer from chasing the same question through email and workpapers."
       },
       {
-        "title": "Agree on what stays with the CPA firm",
-        "text": "Before the pilot starts, name the person who handles client follow-up, clears software diagnostics, and accepts each file. Use a sample 1040 to show how the preparer should document an unresolved item and what the reviewer needs before signing and filing."
-      },
-      {
-        "title": "Ask for the draft and its review trail",
-        "text": "Use the firm’s software and naming rules. Ask for a draft return, indexed workpapers, a short summary of significant changes from the previous year, and an issue list that says what the preparer checked and who should act next. A reviewer should be able to open the related source document directly from the workpaper reference.\n\nSeparate missing client facts from questions that require the firm’s tax judgment. Agree on where answers are recorded, who updates the draft, and who closes each issue. Final review and filing stay with your firm."
-      },
-      {
-        "title": "Decide with reviewer time",
-        "text": "Track active review minutes per return, the number of material corrections, and the number of files reopened after delivery. Compare similar files from your normal process. Keep preparation turnaround as a separate measure so a fast handoff cannot hide extra work for the reviewer.\n\nReview the first two files together. If the same note appears twice, change the instructions and apply the fix to the rest of the batch. Expand only when a second batch shows that the reviewer can move through the work consistently."
+        "title": "Score the pilot before adding volume",
+        "text": "Compare the trial batch with similar returns prepared in-house. Track active review minutes per return, files accepted on first review, material corrections, and time from complete intake to draft delivery. If the first two files come back with the same review note, update the instructions before the rest of the batch moves.\n\nIf review time is lower and the workpapers hold up under review, send a second batch with a similar mix. Then decide which return types you’re comfortable adding. See what [Accentra’s outsourced tax preparation team](https://www.accentraaccounting.com/services/tax-preparation) can prepare and what your firm gets back for review."
       }
     ],
     "related": [
@@ -361,13 +351,14 @@
       "/blogs/tax-preparation-handoff",
       "/blogs"
     ],
-    "answer": "In an Accentra pilot, the preparer returns the draft 1040, supporting workpapers, and a list of unresolved items. Your CPA firm handles final review, signing, and filing. Agree upfront on who follows up with the client and who clears software diagnostics.",
-    "dateModified": "2026-12-05",
+    "answer": "Send a small batch of complete Form 1040 files before committing busy-season volume. Ask the preparer to return the draft, referenced workpapers, and an open-items log. Your firm handles final review, signing, filing, and client communication. Before sharing any taxpayer information, have the person responsible for your firm’s privacy procedures approve the files and how they’ll be shared.",
+    "dateModified": "2026-12-07",
     "thumbAlt": "Paper tax forms and a calculator on a green desk",
     "photoCredit": {
       "name": "Nataliya Vaitkevich",
       "url": "https://www.pexels.com/photo/tax-documents-on-the-table-6863184/"
-    }
+    },
+    "seoTitle": "Outsourced 1040 Tax Preparation for CPA Firms | Pilot Guide"
   },
   {
     "path": "blogs/form-1065-workpaper-handoff-checklist",
@@ -1497,29 +1488,21 @@
   },
   {
     "path": "blogs/outsourced-bookkeeping-cost-comparison",
-    "title": "Outsourced Bookkeeping Cost for CPA Firms: Compare Quotes per Client",
-    "description": "Compare outsourced bookkeeping quotes per monthly client after software, internal review, onboarding, and rework.",
+    "title": "How Much Does Outsourced Bookkeeping Cost for CPA Firms?",
+    "description": "Compare hourly and per-client bookkeeping quotes with a worked 20-client example that includes your firm's review time and setup costs.",
     "group": "Hiring & outsourcing",
     "sections": [
       {
-        "title": "Put the quotes on the same footing",
-        "text": "Write down the number of accounts, monthly transactions, payroll feeds and reporting deadlines. Ask each provider to identify cleanup work and additional review rounds separately. A flat monthly fee and an hourly quote can cover very different work."
+        "title": "Ask both providers to quote the same work",
+        "text": "Give each provider the same client mix, typical transaction volume, number of bank and card accounts, and reporting deadlines. Ask whether payroll tie-outs, sales platform reconciliations, and correction rounds are included. If one provider quotes monthly bookkeeping and the other includes catching up old books, ask them to price those as separate items.\n\nHourly pricing can make sense when the work changes week to week or you’re testing one batch. A per-client fee is easier to budget once you can describe a typical client and agree on what happens when the scope changes. With a dedicated monthly arrangement, ask how coverage works during time off and what you pay if volume falls."
       },
       {
-        "title": "Include your review time",
-        "text": "Suppose a batch costs $900 and your reviewer spends six hours at an internal cost of $60 per hour. The batch costs $1,260 before software or onboarding. If nine files pass review, the cost is $140 per accepted file. These figures illustrate the calculation and are not Accentra pricing."
+        "title": "Worked example for a 20-client firm",
+        "text": "Assume both providers handle the same 20 monthly closes and your reviewer costs $75 per hour. The figures below are illustrative and do not represent Accentra pricing or market averages.\n\n| Monthly cost | Hourly quote | Per-client quote |\n|---|---:|---:|\n| Provider fee | 80 hours × $20 = $1,600 | 20 clients × $90 = $1,800 |\n| Extra software | $100 | Included |\n| Internal review | 12 hours × $75 = $900 | 7 hours × $75 = $525 |\n| Total | $2,600 | $2,325 |\n| Cost per accepted close, if all 20 pass | $130.00 | $116.25 |\n\nThis comparison depends on review time. If the per-client provider takes 11 hours of internal review instead of seven, the total rises to $2,625. Measure review time during the pilot before you make a decision on the quote."
       },
       {
-        "title": "Test the most expensive assumption",
-        "text": "Change one input at a time. If review takes twice as long, does the arrangement still work? Track the first two closes separately so setup time remains visible. Compare recurring costs only after both teams understand the file."
-      },
-      {
-        "title": "Work a one-client monthly example",
-        "text": "For the same client and month, suppose Provider A quotes $240, needs a $30 software seat, and leaves two hours of review at $75 per hour. That is $420 per accepted close. Provider B quotes $310, includes software, and leaves one hour of review at the same rate. That is $385 per accepted close. These figures illustrate the math. Ask each provider for its actual quote and measure review time during a pilot."
-      },
-      {
-        "title": "Separate setup costs from the recurring quote",
-        "text": "Ask which charges cover access setup, old reconciliation differences, and cleanup before the first close. Keep those as separate line items. For recurring work, price the number of accounts, typical volume, reports, and expected review. If the provider bills corrections separately, use the same assumption across quotes and revise it after the first two closes."
+        "title": "Separate the first close from a normal month",
+        "text": "If you have three clients with unreconciled balances from last year, ask for a separate cleanup price and an estimate of the work involved. For the monthly quote, ask what would trigger additional charges and how corrections are handled. After the first two accepted closes, update your comparison with actual review time and provider costs.\n\nIf you’re putting together a scope, see what [Accentra can prepare for your bookkeeping team](https://www.accentraaccounting.com/services/accounting-bookkeeping)."
       }
     ],
     "related": [
@@ -1531,8 +1514,9 @@
       "/blogs"
     ],
     "thumb": "/images/blog/outsourced-bookkeeping-cost-comparison.webp",
-    "answer": "Compare the cost of an accepted client close. Include provider fees, reviewer time, and predictable rework so you can compare two quotes on the same scope.",
-    "dateModified": "2026-12-07"
+    "answer": "To estimate what outsourced bookkeeping will cost your CPA firm, add the provider fee, any extra software charges, and your internal review time. Divide that monthly total by the number of client closes your team accepts. Track cleanup and setup charges separately so you can see both the first-month cost and the recurring cost.",
+    "dateModified": "2026-12-07",
+    "seoTitle": "Outsourced Bookkeeping Cost for CPA Firms"
   },
   {
     "path": "blogs/accounts-payable-outsourcing-controls",
