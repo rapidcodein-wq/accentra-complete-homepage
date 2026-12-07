@@ -1,5 +1,46 @@
 [
   {
+    "path": "blogs/outsourcing-accounting-in-the-us",
+    "title": "Outsourcing Accounting in the US: A Guide for CPA Firms",
+    "description": "Compare accounting outsourcing options for US CPA firms. Learn what to delegate, how to weigh provider quotes, and what to test before signing a longer engagement.",
+    "answer": "US CPA firms can outsource bookkeeping, reconciliations, close schedules, accounts payable and receivable support, and tax preparation work. Choose a provider based on the files it can deliver, the time your team spends reviewing them, and how clearly it handles exceptions.",
+    "group": "Hiring & outsourcing",
+    "thumb": "/images/blog/choosing-outsourced-accounting.webp",
+    "datePublished": "2026-12-07",
+    "sections": [
+      {
+        "title": "What can a US CPA firm outsource?",
+        "text": "Start where work repeats and the finished file is easy to check. For a monthly bookkeeping client, a provider can categorize transactions, reconcile bank and credit card accounts, and return a close package with supporting schedules and open questions. The reviewer should be able to trace each balance to the records used to prepare it.\n\nFor accounts payable, the team can code bills and prepare a payment batch for approval. For accounts receivable, it can match deposits and flag overdue invoices for your team to address. During busy season, a tax preparation team can assemble workpapers, prepare draft returns, and flag missing information. Your firm handles final review, filing, and client communication."
+      },
+      {
+        "title": "Which outsourcing arrangement fits the workload?",
+        "text": "A project arrangement fits a backlog or a short busy-season window when you can describe the output up front. A recurring monthly arrangement fits a steady group of bookkeeping clients with similar close calendars. A dedicated accountant is worth comparing when work arrives every week across multiple clients and someone in your firm can assign priorities and review the work.\n\nAsk domestic, offshore, and hybrid providers to explain the same handoff. Who will actually prepare your files? When can your reviewer reach them? Who covers an absence? A US sales contact alone tells you little about how a Thursday question gets answered before a Friday deadline."
+      },
+      {
+        "title": "How do you compare provider quotes?",
+        "text": "Send each provider the same written scope. For example, ask for one month of bookkeeping for a client with two bank accounts, one credit card, and a payroll clearing account. Specify the statements available, the number of transactions, the close date, and what you expect in the review package. Ask how the quote changes if records arrive late or the opening balances need cleanup.\n\nCompare the cost per accepted file. Include the provider fee, onboarding, software seats, and your own review and rework time. For example, a $400 quote that takes four hours of internal review at $75 an hour costs $700 before other fees. A $520 quote that takes one hour costs $595 on the same basis. These figures illustrate the comparison. Ask providers for their actual rates and track review time during the pilot."
+      },
+      {
+        "title": "What should you ask about data access and quality?",
+        "text": "Ask for a redacted sample of the work a reviewer will receive. Look for evidence behind reconciliations, clear notes on unresolved items, and an explanation of how corrections are tracked. Find out who does the initial quality check and how a recurring error is handled.\n\nBefore sharing client records, ask where the work is performed, whether subcontractors have access, how staff sign in, how access is removed, and how files are returned or deleted at the end of the engagement. Have your firm confirm any client permissions and professional obligations that apply before granting access. Use redacted or sample data for the first walkthrough."
+      },
+      {
+        "title": "How do you run a pilot before committing?",
+        "text": "Pick a representative client and give the provider a full reporting period. Set a due date and agree on what counts as complete. A bookkeeping file might need reconciliations tied to statements, a list of proposed entries, and an open-items log that names who needs to answer each question.\n\nRecord whether the work arrived on time, how many substantive corrections the reviewer made, and how long review took. For example, a payroll clearing difference can be an acceptable open item if the preparer documents the balance, shows the records checked, and flags the exact report needed to resolve it. Use the first cycle to fix the handoff, then repeat it before adding more clients."
+      },
+      {
+        "title": "How does Accentra support US CPA firms?",
+        "text": "Accentra Accounting works behind the scenes on bookkeeping, reconciliations, close support, AP and AR tasks, and tax preparation. Start with the workload your team needs help with and agree on what comes back for review. If monthly close is where work piles up, bring a representative client scope and the checklist your reviewer already uses. That gives us something concrete to discuss."
+      }
+    ],
+    "related": [
+      "/services/accounting-bookkeeping",
+      "/services/tax-preparation",
+      "/blogs/choosing-outsourced-accounting",
+      "/how-it-works"
+    ]
+  },
+  {
     "path": "blogs/choosing-outsourced-bookkeeping",
     "title": "How to Compare Outsourced Bookkeeping Services for US CPA Firms",
     "description": "Compare outsourced bookkeeping providers using the same sample close, review checklist, and total cost per accepted client file.",
