@@ -14,24 +14,40 @@ import Expanded,{Related} from './Expanded';
 import {expanded} from './seo';
 import {BookOpen,ShieldCheck,Check,Plus} from 'lucide-react';
 function Button({children,href='/contact',light=false}:{children:React.ReactNode,href?:string,light?:boolean}){return <a className={'button '+(light?'light':'')} href={href}>{children}</a>}
-function FooterFacebookLink() {
+function FooterSocialLinks() {
   return (
-    <a
-      className="footer-facebook"
-      href="https://www.facebook.com/people/Accentra-Accounting/61597045123707/"
-      target="_blank"
-      rel="noopener noreferrer"
-      aria-label="Accentra Accounting on Facebook (opens in a new tab)"
-    >
-      <svg aria-hidden="true" viewBox="0 0 24 24" width="18" height="18" fill="currentColor">
-        <path d="M24 12.073C24 5.405 18.627 0 12 0S0 5.405 0 12.073C0 18.1 4.388 23.094 10.125 24v-8.437H7.078v-3.49h3.047v-2.66c0-3.025 1.792-4.697 4.533-4.697 1.313 0 2.686.236 2.686.236v2.971h-1.513c-1.491 0-1.956.931-1.956 1.887v2.263h3.328l-.532 3.49h-2.796V24C19.612 23.094 24 18.1 24 12.073Z" />
-      </svg>
-      Facebook
-    </a>
+    <div className="footer-social-links">
+      <a
+        className="footer-social-link"
+        href="https://www.facebook.com/people/Accentra-Accounting/61597045123707/"
+        target="_blank"
+        rel="noopener noreferrer"
+        aria-label="Accentra Accounting on Facebook (opens in a new tab)"
+      >
+        <svg aria-hidden="true" viewBox="0 0 24 24" width="18" height="18" fill="currentColor">
+          <path d="M24 12.073C24 5.405 18.627 0 12 0S0 5.405 0 12.073C0 18.1 4.388 23.094 10.125 24v-8.437H7.078v-3.49h3.047v-2.66c0-3.025 1.792-4.697 4.533-4.697 1.313 0 2.686.236 2.686.236v2.971h-1.513c-1.491 0-1.956.931-1.956 1.887v2.263h3.328l-.532 3.49h-2.796V24C19.612 23.094 24 18.1 24 12.073Z" />
+        </svg>
+        Facebook
+      </a>
+      <a
+        className="footer-social-link"
+        href="https://www.instagram.com/accentra_accounting/"
+        target="_blank"
+        rel="noopener noreferrer"
+        aria-label="Accentra Accounting on Instagram (opens in a new tab)"
+      >
+        <svg aria-hidden="true" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" strokeWidth="2">
+          <rect x="3" y="3" width="18" height="18" rx="5" />
+          <circle cx="12" cy="12" r="4" />
+          <circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none" />
+        </svg>
+        Instagram
+      </a>
+    </div>
   );
 }
 
-function Footer(){const columns=[{title:'Hire Dedicated',links:[['Hire Dedicated Accountant','/services/hire-dedicated-accountant'],['Hire Dedicated Bookkeeper','/services/hire-dedicated-bookkeeper'],['Hire Dedicated Tax Preparer','/services/hire-dedicated-tax-preparer'],['Hire Dedicated AP Specialist','/services/hire-dedicated-ap-specialist'],['Hire Dedicated AR Specialist','/services/hire-dedicated-ar-specialist'],['Hire Part-Time CFO','/services/hire-part-time-cfo']]},{title:'Services',links:[['White-Label Accounting','/services/white-label-accounting'],['White-Label Bookkeeping','/services/white-label-bookkeeping'],['Tax Preparation','/services/tax-preparation'],['CFO Services','/services/cfo-services'],['All Accounting Services','/services']]},{title:'Company',links:[['About Accentra','/about'],['Our Engagement Model','/engagement-model'],['Sample Deliverables','/case-studies'],['Careers','/careers'],['Contact','/contact']]},{title:'Resources',links:[['Blog','/blogs'],['Guides','/resources/guides'],['FAQs','/faqs'],['Podcast','/resources/podcast'],['Webinars','/resources/webinars'],['News & Events','/resources/news-events']]}];return <footer className="expanded-footer"><div className="wrap footer-grid"><div className="footer-brand"><a className="footer-logo" href="/"><img src="/images/logo.svg" alt="Accentra Accounting"/></a><p className="footer-tagline">Your Accounting Outsourcing Partner</p><p>Founded in 2021. Accounting support for US CPA firms, accounting practices and bookkeeping businesses.</p><div className="footer-contact"><strong>Accentra Accounting</strong><p><a href="mailto:hello@accentraaccounting.com">hello@accentraaccounting.com</a></p></div><FooterFacebookLink/><a className="market-pill" href="/who-we-serve">Serving US accounting firms</a></div>{columns.map(col=><div key={col.title}><h2>{col.title}</h2><nav className="footer-links" aria-label={col.title+' footer links'}>{col.links.map(([label,href])=><a href={href} key={label}>{label}</a>)}</nav></div>)}</div><div className="wrap footer-directory"><a href="/services/accounts-payable">Accounts Payable</a><a href="/services/accounts-receivable">Accounts Receivable</a><a href="/services/bank-reconciliations">Bank Reconciliations</a><a href="/services/financial-reporting">Financial Reporting</a><a href="/services/audit-support">Audit Support</a><a href="/security">Data & Confidentiality</a></div><div className="wrap footer-bottom"><span>© {new Date().getFullYear()} Accentra Accounting. All rights reserved.</span><div><a href="/privacy">Privacy Policy</a><a href="/terms">Terms & Conditions</a><a href="/do-not-sell-my-info">Do Not Sell My Info</a></div></div></footer>}
+function Footer(){const columns=[{title:'Hire Dedicated',links:[['Hire Dedicated Accountant','/services/hire-dedicated-accountant'],['Hire Dedicated Bookkeeper','/services/hire-dedicated-bookkeeper'],['Hire Dedicated Tax Preparer','/services/hire-dedicated-tax-preparer'],['Hire Dedicated AP Specialist','/services/hire-dedicated-ap-specialist'],['Hire Dedicated AR Specialist','/services/hire-dedicated-ar-specialist'],['Hire Part-Time CFO','/services/hire-part-time-cfo']]},{title:'Services',links:[['White-Label Accounting','/services/white-label-accounting'],['White-Label Bookkeeping','/services/white-label-bookkeeping'],['Tax Preparation','/services/tax-preparation'],['CFO Services','/services/cfo-services'],['All Accounting Services','/services']]},{title:'Company',links:[['About Accentra','/about'],['Our Engagement Model','/engagement-model'],['Sample Deliverables','/case-studies'],['Careers','/careers'],['Contact','/contact']]},{title:'Resources',links:[['Blog','/blogs'],['Guides','/resources/guides'],['FAQs','/faqs'],['Podcast','/resources/podcast'],['Webinars','/resources/webinars'],['News & Events','/resources/news-events']]}];return <footer className="expanded-footer"><div className="wrap footer-grid"><div className="footer-brand"><a className="footer-logo" href="/"><img src="/images/logo.svg" alt="Accentra Accounting"/></a><p className="footer-tagline">Your Accounting Outsourcing Partner</p><p>Founded in 2021. Accounting support for US CPA firms, accounting practices and bookkeeping businesses.</p><div className="footer-contact"><strong>Accentra Accounting</strong><p><a href="mailto:hello@accentraaccounting.com">hello@accentraaccounting.com</a></p></div><FooterSocialLinks/><a className="market-pill" href="/who-we-serve">Serving US accounting firms</a></div>{columns.map(col=><div key={col.title}><h2>{col.title}</h2><nav className="footer-links" aria-label={col.title+' footer links'}>{col.links.map(([label,href])=><a href={href} key={label}>{label}</a>)}</nav></div>)}</div><div className="wrap footer-directory"><a href="/services/accounts-payable">Accounts Payable</a><a href="/services/accounts-receivable">Accounts Receivable</a><a href="/services/bank-reconciliations">Bank Reconciliations</a><a href="/services/financial-reporting">Financial Reporting</a><a href="/services/audit-support">Audit Support</a><a href="/security">Data & Confidentiality</a></div><div className="wrap footer-bottom"><span>© {new Date().getFullYear()} Accentra Accounting. All rights reserved.</span><div><a href="/privacy">Privacy Policy</a><a href="/terms">Terms & Conditions</a><a href="/do-not-sell-my-info">Do Not Sell My Info</a></div></div></footer>}
 function CTA(){return <section className="cta"><div className="wrap"><span className="eyebrow">LET’S START WITH A CONVERSATION</span><h2>Your next chapter.<br/>With the right team behind you.</h2><p>Tell us how your firm works. We’ll explore where we can help.</p><Button light>Schedule a Consultation</Button><small>No commitment. Just a practical conversation.</small></div></section>}
 function FAQ(){return <section className="section wrap faq"><div><span className="eyebrow">A FEW THINGS YOU MAY BE WONDERING</span><h2>Good questions.<br/>Straight answers.</h2><a href="/contact" className="textlink">Talk through your questions</a></div><div>{faqs.map(([q,a])=><details key={q}><summary>{q}<Plus size={18}/></summary><p>{a}</p></details>)}</div></section>}
 

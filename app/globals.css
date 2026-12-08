@@ -513,13 +513,19 @@ footer .footer-grid>div>a:not(:has(img)),footer h4,.footer-brand p,.placeholder,
 .article-table th, .article-table td { border: 1px solid var(--line); padding: .65rem .75rem; text-align: left; vertical-align: top; }
 .article-table thead th { background: var(--pale); }
 
-.expanded-footer .footer-facebook {
+.footer-social-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 12px;
+}
+
+.expanded-footer .footer-social-link {
   display: flex;
   align-items: center;
   gap: 9px;
   width: fit-content;
   min-height: 44px;
-  margin-top: 12px;
   padding: 6px 13px;
   border: 1px solid #a9baff80;
   border-radius: 999px;
@@ -530,20 +536,20 @@ footer .footer-grid>div>a:not(:has(img)),footer h4,.footer-brand p,.placeholder,
   transition: background-color .2s ease, border-color .2s ease;
 }
 
-.footer-facebook svg {
+.footer-social-link svg {
   flex: none;
   color: #9ec5ff;
 }
 
-.expanded-footer .footer-facebook:hover,
-.expanded-footer .footer-facebook:focus-visible {
+.expanded-footer .footer-social-link:hover,
+.expanded-footer .footer-social-link:focus-visible {
   background-color: #ffffff1a;
   border-color: #9ec5ff;
   color: #fff;
   text-decoration: none;
 }
 
-.footer-facebook:focus-visible {
+.footer-social-link:focus-visible {
   outline: 2px solid #9ec5ff;
   outline-offset: 3px;
 }
