@@ -180,7 +180,7 @@
       },
       {
         "title": "What should you agree to before signing a pilot?",
-        "text": "Give shortlisted providers the same sample file and ask for a written pilot proposal. Have each one explain the deliverable, what counts as a correction, who covers absences, and when you can pause or end the engagement. Set a maximum pilot spend and a review date. Compare the proposals using your expected reviewer hours and the work you actually need covered. Once you choose a provider, use the accounting outsourcing handoff checklist linked below to set up the first close."
+        "text": "Give shortlisted providers the same sample file and ask for a written pilot proposal. Have each one explain the deliverable, what counts as a correction, who covers absences, and when you can pause or end the engagement. Set a maximum pilot spend and a review date. Compare the proposals using your expected reviewer hours and the work you actually need covered. Once you choose a provider, use the [accounting outsourcing handoff checklist](https://www.accentraaccounting.com/blogs/choosing-outsourced-accounting) to set up the first close."
       },
       {
         "title": "How does Accentra support US CPA firms?",
@@ -193,7 +193,7 @@
       "/services/tax-preparation",
       "/how-it-works"
     ],
-    "dateModified": "2026-12-08"
+    "dateModified": "2026-12-09"
   },
   {
     "path": "blogs/choosing-outsourced-bookkeeping",
@@ -323,7 +323,7 @@
       },
       {
         "title": "After the first close: Fix the handoff before adding work",
-        "text": "Record reviewer minutes, substantive corrections, and late inputs. If the same question came up twice, update the handoff sheet with a worked example. Repeat the same workflow before adding another client. If you’re still comparing providers and pricing models, start with the buyer’s guide linked below."
+        "text": "Record reviewer minutes, substantive corrections, and late inputs. If the same question came up twice, update the handoff sheet with a worked example. Repeat the same workflow before adding another client. If you’re still comparing providers and pricing models, start with the [US accounting outsourcing buyer’s guide](https://www.accentraaccounting.com/blogs/outsourcing-accounting-in-the-us)."
       }
     ],
     "related": [
@@ -333,7 +333,7 @@
       "/services/accounting-bookkeeping"
     ],
     "seoTitle": "How to Outsource Accounting for US CPA Firms",
-    "dateModified": "2026-12-08"
+    "dateModified": "2026-12-09"
   },
   {
     "path": "blogs/outsource-1040-tax-preparation-pilot",
@@ -361,8 +361,8 @@
       "/blogs/tax-preparation-handoff",
       "/blogs"
     ],
-    "answer": "Send a small batch of complete Form 1040 files before committing busy-season volume. Ask the preparer to return the draft, referenced workpapers, and an open-items log. Your firm handles final review, signing, filing, and client communication. Before sharing any taxpayer information, have the person responsible for your firm’s privacy procedures approve the files and how they’ll be shared.",
-    "dateModified": "2026-12-07",
+    "answer": "Send five to ten complete Form 1040 files before committing busy-season volume. Ask the preparer to return the draft, referenced workpapers, and an open-items log. Your firm handles final review, signing, filing, and client communication. Before sharing any taxpayer information, have the person responsible for your firm’s privacy procedures approve the files and how they’ll be shared.",
+    "dateModified": "2026-12-09",
     "thumbAlt": "Paper tax forms and a calculator on a green desk",
     "photoCredit": {
       "name": "Nataliya Vaitkevich",
@@ -1509,8 +1509,8 @@
       "/blogs"
     ],
     "thumb": "/images/blog/outsourced-bookkeeping-cost-comparison.webp",
-    "answer": "To estimate what outsourced bookkeeping will cost your CPA firm, add the provider fee, any extra software charges, and your internal review time. Divide that monthly total by the number of client closes your team accepts. Track cleanup and setup charges separately so you can see both the first-month cost and the recurring cost.",
-    "dateModified": "2026-12-07",
+    "answer": "In the illustrative 20-client example below, outsourced bookkeeping costs $116.25 per accepted monthly close on a per-client quote and $130 on an hourly quote. Both totals include provider fees, software costs where applicable, and your firm’s review time. Track setup and cleanup separately when comparing quotes.",
+    "dateModified": "2026-12-09",
     "seoTitle": "Outsourced Bookkeeping Cost for CPA Firms"
   },
   {
@@ -1581,6 +1581,10 @@
     "group": "Close & reporting",
     "sections": [
       {
+        "title": "Worked example of three reconciling items",
+        "text": "| Item | Where to adjust | Evidence to check |\n| --- | --- | --- |\n| $1,200 deposit recorded on June 30 and credited by the bank on July 1 | Add $1,200 to the June 30 bank balance on the reconciliation | Deposit record and July bank activity |\n| $450 check recorded in June and cleared in July | Subtract $450 from the June 30 bank balance on the reconciliation | Check register and July clearing record |\n| $25 bank fee on the June statement and missing from the books | Record a $25 bank fee expense and reduce the ledger cash balance after review | June bank statement and ledger detail |\n\nThe first two items are already in the ledger. Carry them forward until they clear. For help preparing reconciliations and documenting exceptions, see our [bank reconciliation services](https://www.accentraaccounting.com/services/bank-reconciliations)."
+      },
+      {
         "title": "Follow one deposit across records",
         "text": "Match the receipt to its source, the deposit batch and the bank statement. A merchant processor may deposit net of fees. Compare the gross settlement, fee and payout before treating the difference as missing revenue."
       },
@@ -1599,8 +1603,8 @@
       "/blogs"
     ],
     "thumb": "/images/blog/bank-reconciliation-outstanding-items.webp",
-    "answer": "Separate genuine timing differences from errors before closing the books. Trace outstanding deposits and payments to the ledger and bank activity. Record the amount, age, evidence, and next step so the reviewer can see what still needs attention.",
-    "dateModified": "2026-12-05"
+    "answer": "Reconciling items are differences between the bank statement and the cash ledger. Some, such as deposits in transit and outstanding checks, are timing differences. Others, such as a bank fee missing from the ledger, need a book entry after review.",
+    "dateModified": "2026-12-09"
   },
   {
     "path": "blogs/white-label-client-communication",

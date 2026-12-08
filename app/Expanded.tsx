@@ -42,7 +42,7 @@ function ArticleBlock({text,tableCaption}:{text:string;tableCaption:string}){
       </tr>)}</tbody>
     </table></div>;
   }
-  const parts=text.split(/\[([^\]]+)\]\(https:\/\/www\.accentraaccounting\.com(\/services\/[a-z-]+)\)/g);
+  const parts=text.split(/\[([^\]]+)\]\(https:\/\/www\.accentraaccounting\.com(\/(?:blogs|services)\/[a-z0-9-]+)\)/g);
   return <p>{parts.map((part,index)=>{
     if(index%3===1)return <a key={index} href={parts[index+1]}>{part}</a>;
     if(index%3===0)return part;
