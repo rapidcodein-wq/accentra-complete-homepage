@@ -58,6 +58,8 @@ function PageHero({label,title,desc}:{label:string,title:string,desc:string}){re
 const serviceBlogLinks:Record<string,string[]> = {
   'tax-preparation': [
     '/blogs/choosing-outsourced-tax',
+    '/blogs/tax-preparation-outsourcing-cost',
+    '/blogs/tax-season-capacity-planning',
     '/blogs/outsource-1040-tax-preparation-pilot',
     '/blogs/form-1065-workpaper-handoff-checklist',
     '/blogs/1120s-tax-workpapers-review-checklist',
@@ -66,6 +68,8 @@ const serviceBlogLinks:Record<string,string[]> = {
   'accounts-payable': ['/blogs/accounts-payable-outsourcing-controls'],
   'accounting-bookkeeping': [
     '/blogs/choosing-outsourced-bookkeeping',
+    '/blogs/outsourced-client-accounting-services-for-cpa-firms',
+    '/blogs/outsourced-bookkeeping-cost-comparison',
     '/blogs/choosing-outsourced-accounting',
     '/blogs/month-end-close-checklist-cpa-firms',
     '/blogs/first-outsourced-close-review',

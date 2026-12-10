@@ -102,14 +102,20 @@
       {
         "title": "Expand one service tier at a time",
         "text": "Run the same workflow for a full close cycle. Track packages accepted on time, repeated questions, review time, and time left for client meetings. Fix missing records or inconsistent report formats before adding volume. Accentra can prepare bookkeeping and reporting work to your firm's instructions so your advisors start with a reviewed set of numbers."
+      },
+      {
+        "title": "What a monthly reporting handoff looks like",
+        "text": "The preparer delivers reconciliations, a draft reporting pack and an exception log. Each exception names the account, amount, source document and decision needed. The reviewer checks that cash ties to the statements, unresolved balances are flagged and draft adjustments have support. Only the firm releases the reporting pack and discusses results with the client."
       }
     ],
     "related": [
       "/services/accounting-bookkeeping",
       "/blogs/month-end-close-checklist-cpa-firms",
       "/blogs/white-label-bookkeeping-for-cpa-firms",
-      "/blogs/outsourcing-accounting-in-the-us"
-    ]
+      "/blogs/outsourcing-accounting-in-the-us",
+      "/blogs/outsourced-bookkeeping-cost-comparison"
+    ],
+    "dateModified": "2026-12-10"
   },
   {
     "path": "blogs/tax-preparation-outsourcing-cost",
@@ -578,12 +584,21 @@
       {
         "title": "Explain the variance",
         "text": "When the count differs from the ledger, send the reviewer the original count, the conversion used, and the movement records. A proposed adjustment is much easier to assess when the reviewer can reconstruct what was physically there."
+      },
+      {
+        "title": "Walk through a receipt at quarter-end",
+        "text": "Suppose the count finishes at 4 p.m. on December 31. A shipment of 40 units arrives at 5 p.m. and receiving logs it that day, but the system posts it on January 2. If the company owned those units at year-end, reconcile them into the December ending quantity. Keep the receiving log and posting record with the adjustment. Check ownership terms when dock arrival and ownership transfer fall in different periods."
+      },
+      {
+        "title": "Tie the count to the inventory ledger",
+        "text": "Start with the signed count sheet and note its timestamp. List receipts, shipments and transfers between the count and reporting cutoff. For each movement, record quantity, location, document number, ownership date and posting date. Tie the adjusted count by SKU to the inventory subledger, then tie the subledger value to the general ledger. Assign an owner and due date to any unexplained variance."
       }
     ],
     "related": [
       "/services/financial-reporting",
       "/blogs"
-    ]
+    ],
+    "dateModified": "2026-12-10"
   },
   {
     "path": "blogs/payroll-clearing-balance",
@@ -599,12 +614,21 @@
       {
         "title": "Write the handoff",
         "text": "Identify the payroll run that created the balance, which amount cleared later, and which amount still needs investigation. “Payroll difference, please review” leaves the next person to repeat the entire exercise."
+      },
+      {
+        "title": "Tie the payroll journal to the bank",
+        "text": "Assume a payroll journal credits the net-pay clearing account for $12,400 on December 30. The bank shows a $12,100 debit on December 31 and a $300 debit on January 2. Match both debits to the payroll register and payment batch. At December 31, the ledger can show an open $300 credit supported by the later settlement. Verify that clearing debits are posted in the correct periods and tie the January settlement back to the same run."
+      },
+      {
+        "title": "Separate timing differences from exceptions",
+        "text": "Record the run ID, expected amount, bank date and open balance. Keep employee net pay separate from payroll tax and benefit remittances unless the provider statement shows how a combined debit breaks down. For a rejected payment, capture the rejection notice and replacement reference before marking the item clear. Send unexplained amounts or duplicate debits to the reviewer with the bank line and payroll register attached."
       }
     ],
     "related": [
       "/services/bank-reconciliations",
       "/blogs"
-    ]
+    ],
+    "dateModified": "2026-12-10"
   },
   {
     "path": "blogs/restaurant-deposit-cutoff",
@@ -1424,11 +1448,13 @@
       "/blogs/tax-ready-trial-balance-checklist",
       "/services/financial-reporting",
       "/blogs/bank-reconciliation-outstanding-items",
+      "/blogs/inventory-count-cutoff",
+      "/blogs/payroll-clearing-balance",
       "/blogs"
     ],
     "thumb": "/images/blog/month-end-close-checklist-cpa-firms.webp",
     "answer": "A review-ready month-end close gives your CPA firm a tied-out trial balance, reconciliations, supporting schedules, draft financial statements, and an open-items list. Give each unresolved item an owner and a due date before you release the reports.",
-    "dateModified": "2026-12-05",
+    "dateModified": "2026-12-10",
     "thumbAlt": "Financial documents, a laptop and a phone calculator on a desk",
     "photoCredit": {
       "name": "Tima Miroshnichenko",
