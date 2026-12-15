@@ -1,135 +1,133 @@
 .hero {
-  background: #f4f7fc;
-  padding: clamp(32px, 6vw, 84px) 0;
+  position: relative;
+  isolation: isolate;
+  background: var(--navy);
+  color: white;
 }
 
-.split {
-  display: grid;
-  grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr);
-  gap: clamp(24px, 5vw, 64px);
-  align-items: center;
-}
-
-.split h1 {
-  font-size: clamp(2.5rem, 6vw, 4.6rem);
-  line-height: 1.04;
-  margin: 12px 0 16px;
-}
-
-.split img {
-  width: 100%;
-  aspect-ratio: 4 / 3;
+.hero img, .hero::after {
+  position: absolute;
+  inset: 0 0 0 auto;
+  width: 61%;
+  height: 100%;
   object-fit: cover;
-  border-radius: 18px;
+  z-index: -2;
+}
+
+.hero::after {
+  content: "";
+  background: linear-gradient(90deg, var(--navy), rgba(16,27,52,.86) 16%, rgba(16,27,52,.04) 76%);
+  z-index: -1;
+}
+
+.intro {
+  padding-block: clamp(52px, 6vw, 90px) clamp(90px, 9vw, 136px);
+  font-size: 14px;
+  color: #c6d5fa;
+}
+
+.intro h1 {
+  font-size: clamp(42px, 4.7vw, 68px);
+  letter-spacing: -.045em;
+  max-width: 15ch;
+  color: white;
+  margin-block: 22px;
+}
+
+.intro p {
+  max-width: min(48%, 535px);
+  color: #e4ebfc;
+  font-size: 18px;
+}
+
+.actions, .actions a, .pricing a {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: white;
 }
 
 .actions {
-  display: flex;
   flex-wrap: wrap;
-  align-items: center;
-  gap: 14px;
-  margin-top: 22px;
+  gap: 22px;
+  margin-top: 30px;
 }
 
-.content {
-  display: grid;
-  gap: clamp(38px, 7vw, 80px);
-  padding-block: clamp(36px, 6vw, 72px);
-}
-
-.content h2 {
-  margin-bottom: 12px;
-}
-
-.content p {
-  max-width: 70ch;
-}
-
-.returnGrid,
-.checklists {
-  display: grid;
-  gap: 14px;
-  margin: 20px 0;
+.scope {
+  position: relative;
+  margin-top: -52px;
 }
 
 .returnGrid {
-  grid-template-columns: repeat(4, minmax(0, 1fr));
-}
-
-.returnGrid div,
-.panel {
-  padding: clamp(16px, 2.5vw, 26px);
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  background: white;
+  box-shadow: 0 14px 40px #101b3412;
   border: 1px solid var(--line);
-  border-radius: 14px;
-  background: #f5f8fe;
+  border-radius: 12px;
+  margin: 0;
+  padding: 28px 0;
+  text-align: center;
 }
 
-.returnGrid dt {
-  color: var(--blue);
-  font-weight: 700;
-}
+.returnGrid div + div { border-left: 1px solid var(--line); }
+.returnGrid dt { color: var(--blue); font-weight: 700; font-size: 21px; }
+.returnGrid dd { margin: 0; }
 
-.returnGrid dd {
-  margin: 4px 0 0;
-}
-
-.checklists {
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  margin-bottom: 0;
-}
-
-.checklist {
-  list-style: none;
-  padding: 0;
-  margin: 14px 0 0;
+.sample, .faq, .workflow, .checklists {
   display: grid;
-  gap: 10px;
+  grid-template-columns: minmax(0, 4fr) minmax(0, 5fr);
+  gap: clamp(32px, 7vw, 108px);
 }
 
-.checklist li {
-  display: flex;
-  gap: 10px;
+.sample, .process, .tint, .faq { padding-block: clamp(52px, 6vw, 92px); }
+.sample { align-items: center; }
+.sample h2, .faq h2 { margin: 12px 0 20px; max-width: 16ch; }
+.sample p, .tint p, .workflow p, .faq p { color: #46546a; }
+.sample a, .tint a { display: inline-block; margin-top: 22px; }
+.package { padding: 0 clamp(20px, 3vw, 42px) 26px; border: 1px solid var(--line); border-radius: 14px; }
+.package > div { display: flex; gap: 18px; padding-block: 22px; }
+.package > div + div { border-top: 1px solid var(--line); }
+.package svg, .checklist svg, .faq svg { flex: none; color: var(--blue); margin-top: 4px; }
+.package > p { background: #edf3ff; padding: 18px; border-left: 3px solid var(--blue); font-size: 15px; }
+.package strong { color: var(--navy); }
+.tint { background: var(--pale); }
+.tint h2 + p { max-width: 75ch; margin-top: 14px; }
+.checklists { grid-template-columns: repeat(2, 1fr); gap: 24px; margin-top: 30px; }
+.panel { background: white; padding: clamp(22px, 3vw, 38px); border-radius: 12px; }
+.checklist { list-style: none; padding: 0; margin: 18px 0 0; }
+.checklist li { display: flex; gap: 12px; margin-top: 12px; }
+.workflow { grid-template-columns: repeat(3, 1fr); gap: 32px; padding: 0; margin: 36px 0 0; list-style-position: inside; }
+.workflow li { border-top: 2px solid var(--blue); padding-top: 18px; }
+.workflow li::marker { color: var(--blue); font-weight: 700; }
+.workflow h3 { display: inline; }
+.workflow p { margin-top: 12px; }
+.pricing { background: var(--navy); color: white; padding-block: 52px; }
+.pricing > div { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 24px; }
+.pricing p { color: #e4ebfc; margin-top: 10px; }
+.faq { padding-bottom: 38px; }
+.faq details { border-bottom: 1px solid var(--line); }
+.faq summary { display: flex; justify-content: space-between; gap: 12px; cursor: pointer; padding-block: 20px; font-size: 18px; font-weight: 600; }
+.faq summary::-webkit-details-marker { display: none; }
+.faq details[open] svg { transform: rotate(180deg); }
+.faq details p { padding-bottom: 20px; }
+
+@media (max-width: 850px) {
+  .sample, .checklists, .workflow, .faq { grid-template-columns: 1fr; gap: 24px; }
+  .intro p { max-width: 60%; }
+  .intro h1 { max-width: 14ch; }
 }
 
-.checklist svg {
-  flex: none;
-  color: var(--blue);
-  margin-top: 4px;
+@media (max-width: 640px) {
+  .hero img, .hero::after { width: 100%; height: 245px; top: auto; }
+  .hero::after { background: linear-gradient(var(--navy), transparent 52%); }
+  .intro { padding-block: 36px 235px; }
+  .intro h1 { font-size: clamp(34px, 9vw, 42px); }
+  .intro p { max-width: none; font-size: 16px; }
+  .actions { gap: 18px; }
+  .returnGrid { grid-template-columns: repeat(2, 1fr); row-gap: 18px; padding: 20px 0; }
+  .returnGrid div:nth-child(3) { border-left: none; }
+  .returnGrid dt { font-size: 17px; }
+  .returnGrid dd { font-size: 14px; }
 }
 
-.workflow {
-  padding-left: 1.5rem;
-  display: grid;
-  gap: 16px;
-}
-
-.workflow li {
-  padding: 12px 0 0 6px;
-  border-top: 1px solid var(--line);
-}
-
-.workflow li::marker {
-  color: var(--blue);
-  font-weight: 700;
-}
-
-.pricing {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  justify-content: space-between;
-  gap: 20px;
-  border-block: 1px solid var(--line);
-  padding-block: 22px;
-}
-
-@media (max-width: 760px) {
-  .split,
-  .checklists {
-    grid-template-columns: minmax(0, 1fr);
-  }
-
-  .returnGrid {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-  }
-}
