@@ -1,44 +1,58 @@
 "use client";
 
+import { usePathname } from "next/navigation";
 import { useEffect, useRef } from "react";
 import styles from "./TaxPopup.module.css";
 
-const sessionKey = "accentra:tax-popup-seen";
+const delayMs = 10_000;
 
 export default function TaxPopup() {
+  const pathname = usePathname();
   const dialog = useRef<HTMLDialogElement>(null);
 
   useEffect(() => {
     const popup = dialog.current;
     if (!popup || !popup.showModal) return;
 
-    function show() {
-      if (
-        !popup ||
-        popup.open ||
-        document.hidden ||
-        document.querySelector("dialog[open]")
-      )
-        return;
-      try {
-        if (sessionStorage.getItem(sessionKey)) return;
-        sessionStorage.setItem(sessionKey, "1");
-      } catch {
-        // Skip the promotion if the browser cannot remember a dismissal.
-        return;
-      }
-      popup.showModal();
-    }
+    let timer: number | undefined;
+    let remaining = delayMs;
+    let started = 0;
 
-    const timer = window.setTimeout(show, 8000);
+    const pause = () => {
+      if (timer === undefined) return;
+      window.clearTimeout(timer);
+      timer = undefined;
+      remaining = Math.max(0, remaining - (performance.now() - started));
+    };
+
+    const resume = () => {
+      if (document.hidden || timer !== undefined) return;
+      started = performance.now();
+      timer = window.setTimeout(() => {
+        timer = undefined;
+        document.removeEventListener("visibilitychange", onVisibilityChange);
+        if (!document.hidden && !document.querySelector("dialog[open]")) {
+          popup.showModal();
+        }
+      }, remaining);
+    };
+
+    const onVisibilityChange = () => {
+      if (document.hidden) pause();
+      else resume();
+    };
+
     const close = () => popup.close();
+    document.addEventListener("visibilitychange", onVisibilityChange);
     window.addEventListener("pagehide", close);
+    resume();
     return () => {
       window.clearTimeout(timer);
+      document.removeEventListener("visibilitychange", onVisibilityChange);
       window.removeEventListener("pagehide", close);
       close();
     };
-  }, []);
+  }, [pathname]);
 
   return (
     <dialog
