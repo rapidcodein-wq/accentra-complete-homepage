@@ -1,5 +1,52 @@
 [
   {
+    "path": "blogs/outsourcing-tax-preparation-in-us",
+    "title": "Outsourcing Tax Preparation in the US: A CPA Firm’s Guide",
+    "seoTitle": "Outsourcing Tax Preparation in the US for CPA Firms",
+    "description": "Follow a sample batch of 10 US tax returns from intake to final review. See which tasks to outsource, how to protect client files and how to measure time saved.",
+    "group": "Tax season",
+    "datePublished": "2026-12-15",
+    "thumb": "/images/blog/tax-editorial-photo.webp",
+    "answer": "Outsourcing tax preparation in the US lets a CPA firm assign document organization, workpapers and draft returns to an outside preparer. In Accentra’s model, your firm handles client conversations, technical decisions, final review and filing. The first question is where returns are getting stuck.",
+    "sections": [
+      {
+        "title": "Should your firm outsource tax preparation?",
+        "text": "Look at the last ten returns that missed an internal deadline. Count how many were waiting for documents, how many were ready for a preparer and how many sat in review. Each delay calls for a different response.\n\nIf seven complete files sat untouched while your seniors prepared other returns, an outside preparer could take part of that queue. If seven finished drafts sat with a partner, another batch of drafts could make the wait longer. In that case, ask the partner which workpaper checks or missing explanations consumed the most time."
+      },
+      {
+        "title": "What can a CPA firm delegate by return type?",
+        "text": "| Return | Outside preparer’s assignment | Question for the firm’s reviewer |\n| --- | --- | --- |\n| Form 1040 | Organize income records and reconcile statement totals to the draft | Does the file explain each change from last year? |\n| Form 1065 | Tie the trial balance to workpapers and assemble partner activity | Has the firm resolved changes in ownership or allocations? |\n| Form 1120-S | Reconcile shareholder activity and flag differences in distributions | Which discrepancies need a client explanation? |\n| Form 1120 | Prepare a book-to-draft reconciliation and list proposed adjustments | Which adjustments have adequate support and approval? |\n\nAgree on the deliverable for each assignment. A tidy folder of source documents and a completed draft with supporting schedules require different amounts of work. Ask for a sample of what your reviewer will actually receive."
+      },
+      {
+        "title": "Where will the work take place?",
+        "text": "A US tax return can be prepared by a team working domestically or abroad. Ask where each person will access the information, including backup staff and subcontractors. Before sharing any taxpayer records, have the person responsible for compliance assess the arrangement, determine applicable disclosure and consent requirements, and document the approvals.\n\nUse fictional records for an initial demonstration. Ask the provider to show how it restricts access to assigned files, records changes and removes access when a preparer leaves. Ask who handles an incident and how your firm would be notified. Record the answers alongside the agreed scope."
+      },
+      {
+        "title": "A sample batch of ten returns",
+        "text": "Imagine a firm has six individual returns, two partnerships and two S corporations. One individual is waiting for a final K-1. One partnership has an unresolved ownership change. The engagement manager holds those two files and releases the other eight with the current organizer, source records, prior-year workpapers and a named reviewer.\n\nThe preparer spots a brokerage statement whose total differs from the organizer. A useful note names both documents, gives the two figures and asks whether the client supplied a replacement statement. Your coordinator can now ask a specific question without rereading the entire file.\n\nWhen the final K-1 arrives, the manager assigns the ninth return. The partnership stays with the engagement lead until the ownership question is resolved. That distinction keeps client waiting time separate from the provider’s turnaround time."
+      },
+      {
+        "title": "How much staff time did the firm actually recover?",
+        "text": "Take the eight completed files in this example. Suppose each previously required two hours of internal preparation and 30 minutes of review. That adds up to 20 internal hours.\n\nWith outside preparation, assume the firm spends 15 minutes per file on handoff and 45 minutes on review. Add two hours across the batch for setup and corrections. Total internal time is ten hours. The firm recovered ten hours, but senior review rose from four hours to six. A partner with only four available hours would still have a backlog.\n\nUse your actual staff costs and provider quote to decide whether those hours justify the fee. The [outsourced tax preparation cost comparison](https://www.accentraaccounting.com/blogs/tax-preparation-outsourcing-cost) covers hourly and per-return estimates."
+      },
+      {
+        "title": "What should you ask before expanding the arrangement?",
+        "text": "Ask the reviewer to select one figure at random and trace it to the source. Check how many drafts came back for avoidable corrections, how quickly those corrections were resolved and whether anyone had to rebuild a workpaper. Repeat the exercise on a business return before expanding beyond individual returns.\n\nIf review time rose, identify the cause. A missing cross-reference may be easy to fix with a workpaper template. A repeated technical mistake may call for a narrower assignment or a different preparer. Decide on the next batch only after the reviewer has explained the difference."
+      },
+      {
+        "title": "How does Accentra work with US firms?",
+        "text": "Your firm sets the scope, approved software and review expectations. Accentra organizes records, prepares the agreed draft and workpapers, and flags outstanding questions for your team. Your firm reviews and files the return. To discuss a first batch, share the approximate return mix, software and internal deadlines. A client list or taxpayer documents can wait until the appropriate arrangements are in place.\n\nSee the [tax preparation service checklist](https://www.accentraaccounting.com/services/tax-preparation) for the inputs your team can gather before assigning work."
+      }
+    ],
+    "related": [
+      "/services/tax-preparation",
+      "/blogs/choosing-outsourced-tax",
+      "/blogs/tax-document-collection-checklist-cpa-firms",
+      "/blogs/seasonal-tax-preparer-vs-outsourcing",
+      "/blogs/tax-extension-season-outsourcing"
+    ]
+  },
+  {
     "path": "blogs/tax-document-collection-checklist-cpa-firms",
     "title": "Tax Document Collection Checklist for CPA Firms",
     "description": "Build a client-specific tax organizer, track missing forms and handle corrected documents before your team starts a 1040 draft.",
@@ -260,12 +307,14 @@
       }
     ],
     "related": [
+      "/blogs/outsourcing-tax-preparation-in-us",
       "/services/tax-preparation",
       "/blogs/outsource-1040-tax-preparation-pilot",
       "/blogs/choosing-outsourced-tax",
       "/blogs/tax-season-capacity-planning",
       "/blogs/outsourcing-accounting-in-the-us"
-    ]
+    ],
+    "dateModified": "2026-12-15"
   },
   {
     "path": "blogs/outsourcing-accounting-in-the-us",
@@ -398,12 +447,13 @@
       }
     ],
     "related": [
+      "/blogs/outsourcing-tax-preparation-in-us",
       "/blogs/tax-preparation-outsourcing-cost",
       "/services/tax-preparation",
       "/blogs/outsource-1040-tax-preparation-pilot",
       "/blogs/tax-return-review-queue-cpa-firms"
     ],
-    "dateModified": "2026-12-07",
+    "dateModified": "2026-12-15",
     "thumbAlt": "An accountant working on financial reports with a laptop and calculator",
     "photoCredit": {
       "name": "Tima Miroshnichenko",
