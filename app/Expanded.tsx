@@ -1,3 +1,5 @@
+import styles from './ArticleHero.module.css';
+import type { ExpandedPage } from './seo';
 import PageVisual from './PageVisual';
 import BlogIndex from './BlogIndex';
 import {expanded,pageInfo,breadcrumbs} from './seo';
@@ -50,4 +52,35 @@ function ArticleBlock({text,tableCaption}:{text:string;tableCaption:string}){
   })}</p>;
 }
 
-export default function Expanded({path}:{path:string}){if(path==="blogs")return <BlogIndex posts={expanded.filter(p=>p.path.startsWith("blogs/")).sort((a,b)=>Number(!!b.thumb)-Number(!!a.thumb)).map(({path,title,description,group,thumb})=>({path,title,description,group,thumb}))}/>;const page=expanded.find(p=>p.path===path)!;const serviceGuide=serviceGuideLinks[path];return <><section className="page-hero"><div className="wrap illustrated-heading"><div><nav className="page-breadcrumbs" aria-label="Breadcrumb">{breadcrumbs(path).map((b,n,all)=><span key={b.url}>{n>0&&<span aria-hidden="true"> / </span>}{n===all.length-1?<span aria-current="page">{b.name}</span>:<a href={b.url}>{b.name}</a>}</span>)}</nav><span className="eyebrow">{page.group}</span><h1>{page.title}</h1><p>{page.description}</p>{page.status&&<span className="availability-label">{page.status}</span>}</div><PageVisual subject={page.path} image={page.thumb} alt={page.thumbAlt}/></div></section><section className="section wrap expanded-content">{page.headline&&<h2 className="expanded-headline">{page.headline}</h2>}{page.kind==='faq'?<div className="faq-list">{[...faqs,...moreFaqs].map(([q,a])=><details key={q}><summary>{q}<span aria-hidden="true">+</span></summary><p>{a}</p></details>)}</div>:page.sections.length>0?<div className="editorial-layout"><article className="editorial-body">{path.startsWith("blogs/")&&<><p>By <a href="/about">Accentra Accounting</a>{page.datePublished && <> · <time dateTime={page.datePublished}>{articleDate.format(new Date(page.datePublished))}</time></>}{page.dateModified && <> · Updated <time dateTime={page.dateModified}>{articleDate.format(new Date(page.dateModified))}</time></>}</p></>}{page.photoCredit&&<p className="small">Illustrative photo by <a href={page.photoCredit.url}>{page.photoCredit.name} on Pexels</a></p>}{page.answer&&<p className="article-answer">{page.answer}</p>}{taxWorkpaperGuides.has(path)&&<p>Need help preparing this batch? See what our <a href="/services/tax-preparation">outsourced tax preparation service</a> covers and what your reviewer gets back.</p>}{serviceGuide&&<p>See what Accentra handles and what stays with your team when you use our <a href={serviceGuide.href}>{serviceGuide.label}</a>.</p>}{page.sections.map((s,i)=><section id={'section-'+i} key={s.title}><h2>{s.title}</h2>{s.text.split("\n\n").map((paragraph,index)=><ArticleBlock key={index} text={paragraph} tableCaption={s.title}/>)}</section>)}</article><aside className="editorial-aside"><span className="eyebrow">ON THIS PAGE</span>{page.sections.map((s,i)=><a href={'#section-'+i} key={s.title}>{s.title}</a>)}<div className="aside-cta"><h3>A question about your firm?</h3><p>Start with your workload. We’ll discuss the right scope.</p><a className="button" href="/contact">{page.cta||'Talk with Accentra'}</a></div></aside></div>:null}<Related paths={page.related} title={page.kind==='hub'?'Explore the collection':'Continue exploring'}/></section>{!page.status&&<section className="cta"><div className="wrap"><span className="eyebrow">BUILD A WORKING PARTNERSHIP</span><h2>Start with the work<br/>you need help with.</h2><p>Tell us about your firm, your systems and the support you have in mind.</p><a className="button light" href="/contact">Schedule a Consultation</a></div></section>}</>}
+function ArticleHero({ page }: { page: ExpandedPage }) {
+  return (
+    <>
+      <section className={styles.hero}>
+        <img src={page.thumb} alt={page.thumbAlt ?? ''} fetchPriority="high" />
+        <div className={`wrap ${styles.intro}`}>
+          <nav aria-label="Breadcrumb" className="page-breadcrumbs">
+            <a href="/">Home</a>
+            <span aria-hidden="true"> / </span>
+            <a href="/blogs">Blog</a>
+            {page.group !== 'Blog' && <span> / {page.group}</span>}
+          </nav>
+          <h1>{page.title}</h1>
+          <p>{page.description}</p>
+        </div>
+      </section>
+      <div className={`wrap ${styles.byline}`}>
+        <p>
+          By <a href="/about">Accentra Accounting</a>
+          {page.datePublished && <> · <time dateTime={page.datePublished}>{articleDate.format(new Date(page.datePublished))}</time></>}
+          {page.dateModified && <> · Updated <time dateTime={page.dateModified}>{articleDate.format(new Date(page.dateModified))}</time></>}
+        </p>
+        <a href="#article-body">Read the article ↓</a>
+      </div>
+    </>
+  );
+}
+
+export default function Expanded({path}:{path:string}){if(path==="blogs")return <BlogIndex posts={expanded.filter(p=>p.path.startsWith("blogs/")).sort((a,b)=>Number(!!b.thumb)-Number(!!a.thumb)).map(({path,title,description,group,thumb})=>({path,title,description,group,thumb}))}/>;const page=expanded.find(p=>p.path===path)!;const serviceGuide=serviceGuideLinks[path];const isArticle = path.startsWith('blogs/');
+return <>
+  {isArticle ? <ArticleHero page={page} /> : (<section className="page-hero"><div className="wrap illustrated-heading"><div><nav className="page-breadcrumbs" aria-label="Breadcrumb">{breadcrumbs(path).map((b,n,all)=><span key={b.url}>{n>0&&<span aria-hidden="true"> / </span>}{n===all.length-1?<span aria-current="page">{b.name}</span>:<a href={b.url}>{b.name}</a>}</span>)}</nav><span className="eyebrow">{page.group}</span><h1>{page.title}</h1><p>{page.description}</p>{page.status&&<span className="availability-label">{page.status}</span>}</div><PageVisual subject={page.path} image={page.thumb} alt={page.thumbAlt}/></div></section>)}
+  <section className={isArticle ? `section wrap expanded-content ${styles.body}` : 'section wrap expanded-content'}>{page.headline&&<h2 className="expanded-headline">{page.headline}</h2>}{page.kind==='faq'?<div className="faq-list">{[...faqs,...moreFaqs].map(([q,a])=><details key={q}><summary>{q}<span aria-hidden="true">+</span></summary><p>{a}</p></details>)}</div>:page.sections.length>0?<div className="editorial-layout"><article id="article-body" className="editorial-body">{page.photoCredit&&<p className="small">Illustrative photo by <a href={page.photoCredit.url}>{page.photoCredit.name} on Pexels</a></p>}{page.answer&&<p className="article-answer">{page.answer}</p>}{taxWorkpaperGuides.has(path)&&<p>Need help preparing this batch? See what our <a href="/services/tax-preparation">outsourced tax preparation service</a> covers and what your reviewer gets back.</p>}{serviceGuide&&<p>See what Accentra handles and what stays with your team when you use our <a href={serviceGuide.href}>{serviceGuide.label}</a>.</p>}{page.sections.map((s,i)=><section id={'section-'+i} key={s.title}><h2>{s.title}</h2>{s.text.split("\n\n").map((paragraph,index)=><ArticleBlock key={index} text={paragraph} tableCaption={s.title}/>)}</section>)}</article><aside className="editorial-aside"><span className="eyebrow">ON THIS PAGE</span>{page.sections.map((s,i)=><a href={'#section-'+i} key={s.title}>{s.title}</a>)}<div className="aside-cta"><h3>A question about your firm?</h3><p>Start with your workload. We’ll discuss the right scope.</p><a className="button" href="/contact">{page.cta||'Talk with Accentra'}</a></div></aside></div>:null}<Related paths={page.related} title={page.kind==='hub'?'Explore the collection':'Continue exploring'}/></section>{!page.status&&<section className="cta"><div className="wrap"><span className="eyebrow">BUILD A WORKING PARTNERSHIP</span><h2>Start with the work<br/>you need help with.</h2><p>Tell us about your firm, your systems and the support you have in mind.</p><a className="button light" href="/contact">Schedule a Consultation</a></div></section>}</>}
