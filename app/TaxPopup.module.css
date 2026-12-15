@@ -115,56 +115,45 @@
   outline: 2px solid #afd4ff;
   outline-offset: -4px;
 }
-@media (max-width: 650px) {
+@media (max-width: 650px), (max-height: 400px) {
+  .popup {
+    position: fixed;
+    inset: auto 0 max(12px, env(safe-area-inset-bottom));
+    margin: 0 auto;
+    width: min(94vw, 480px);
+    border-radius: 12px;
+    z-index: 80;
+    box-shadow: 0 5px 22px #06102540;
+  }
   .promo {
     min-height: 0;
   }
   .copy {
-    padding: 28px 0 28px 5%;
-    width: 58%;
+    padding: 14px 48px 14px 16px;
+    width: 100%;
   }
-  .label {
-    font-size: 9px;
-    letter-spacing: 0.9px;
-    margin-bottom: 12px;
+  .label, .photo, .copy p, .copy br {
+    display: none;
   }
   .copy h2 {
-    font-size: clamp(21px, 5.8vw, 34px);
+    font-size: clamp(16px, 4.5vw, 20px);
+    letter-spacing: -0.025em;
   }
-  .copy p {
-    font-size: clamp(13px, 3vw, 16px);
-    margin: 14px 0 18px;
+  .copy h2 span {
+    margin-left: 0.25em;
   }
-  .photo {
-    right: -6%;
-    width: 43%;
-    border-width: 4px;
-    box-shadow:
-      0 0 0 10px #599aff2e,
-      0 0 0 20px #599aff14;
+  .cta, .promo:hover .cta {
+    background: transparent;
+    color: white;
+    font-size: 14px;
+    gap: 8px;
+    padding: 6px 0 0;
   }
   .close {
     right: 4px;
-    top: 4px;
-    width: 36px;
-    height: 36px;
-    font-size: 22px;
-  }
-  .cta {
-    padding: 12px 14px;
-    font-size: 13px;
-    gap: 10px;
-  }
-}
-@media (max-height: 400px) {
-  .popup {
-    max-height: 94dvh;
-    overflow-y: auto;
-  }
-  .copy {
-    padding-block: 20px;
-  }
-  .promo {
-    min-height: 0;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 44px;
+    height: 44px;
   }
 }

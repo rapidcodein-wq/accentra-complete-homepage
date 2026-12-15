@@ -4,7 +4,8 @@ import { usePathname } from "next/navigation";
 import { useEffect, useRef } from "react";
 import styles from "./TaxPopup.module.css";
 
-const delayMs = 10_000;
+const delayMs = 20_000;
+const seenKey = "accentra:tax-offer-seen";
 
 export default function TaxPopup() {
   const pathname = usePathname();
@@ -25,16 +26,39 @@ export default function TaxPopup() {
       remaining = Math.max(0, remaining - (performance.now() - started));
     };
 
+    const stop = () => {
+      window.clearTimeout(timer);
+      document.removeEventListener("visibilitychange", onVisibilityChange);
+      window.removeEventListener("scroll", onScroll);
+    };
+
+    const show = () => {
+      if (document.hidden) return;
+      stop();
+      if (document.querySelector("dialog[open]")) return;
+      try {
+        if (sessionStorage.getItem(seenKey)) return;
+        sessionStorage.setItem(seenKey, "1");
+      } catch {
+        // Avoid repeated prompts when session storage is unavailable.
+        return;
+      }
+      if (window.matchMedia("(max-width: 650px), (max-height: 400px)").matches) {
+        popup.show();
+      } else {
+        popup.showModal();
+      }
+    };
+
+    const onScroll = () => {
+      const distance = document.documentElement.scrollHeight - window.innerHeight;
+      if (distance > 0 && window.scrollY >= distance / 2) show();
+    };
+
     const resume = () => {
       if (document.hidden || timer !== undefined) return;
       started = performance.now();
-      timer = window.setTimeout(() => {
-        timer = undefined;
-        document.removeEventListener("visibilitychange", onVisibilityChange);
-        if (!document.hidden && !document.querySelector("dialog[open]")) {
-          popup.showModal();
-        }
-      }, remaining);
+      timer = window.setTimeout(show, remaining);
     };
 
     const onVisibilityChange = () => {
@@ -44,11 +68,11 @@ export default function TaxPopup() {
 
     const close = () => popup.close();
     document.addEventListener("visibilitychange", onVisibilityChange);
+    window.addEventListener("scroll", onScroll, { passive: true });
     window.addEventListener("pagehide", close);
     resume();
     return () => {
-      window.clearTimeout(timer);
-      document.removeEventListener("visibilitychange", onVisibilityChange);
+      stop();
       window.removeEventListener("pagehide", close);
       close();
     };
@@ -59,6 +83,9 @@ export default function TaxPopup() {
       ref={dialog}
       className={styles.popup}
       aria-labelledby="tax-promo-title"
+      onKeyDown={(event) => {
+        if (event.key === "Escape") event.currentTarget.close();
+      }}
       onClick={(event) => {
         if (event.target === event.currentTarget) event.currentTarget.close();
       }}
