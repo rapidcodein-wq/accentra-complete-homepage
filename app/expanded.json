@@ -1,5 +1,113 @@
 [
   {
+    "path": "blogs/tax-document-collection-checklist-cpa-firms",
+    "title": "Tax Document Collection Checklist for CPA Firms",
+    "description": "Build a client-specific tax organizer, track missing forms and handle corrected documents before your team starts a 1040 draft.",
+    "answer": "Start with last year’s return and ask what changed. Give each expected document a status, a person responsible and a next action. A portal full of PDFs tells you how much arrived. Your checklist tells you whether a preparer can start.",
+    "group": "Tax season",
+    "thumb": "/images/editorial/handoff.webp",
+    "datePublished": "2026-12-15",
+    "sections": [
+      {
+        "title": "Turn last year’s return into a request list",
+        "text": "For a returning individual client, identify each employer, broker, rental property and pass-through entity in the prior file. Give each source its own row. A single checkbox for investment income can hide a missing brokerage account even when three other statements have arrived.\n\nAsk about changes before sending the organizer. Did the client switch employers, close an account, sell a property or buy into a partnership? Add new sources and flag anything that ended during the year for confirmation. For a first-year client, begin with the intake interview and any prior returns the client supplies."
+      },
+      {
+        "title": "A sample tracker for one 1040 client",
+        "text": "| Expected item | What arrived | Next action |\n| --- | --- | --- |\n| Employer A W-2 | Correct year, readable | Preparer checks against organizer |\n| Broker B consolidated statement | January account summary only | Coordinator requests the tax statement |\n| Partnership C Schedule K-1 | Client expects it next month | Record expected date and set a follow-up |\n| Rental property | Income summary, expenses missing | Ask for expense detail for this property |"
+      },
+      {
+        "title": "Send a single request the client can answer",
+        "text": "A coordinator can turn the tracker into a short message. “Thanks for uploading the wage statement. We still need Broker B’s consolidated tax statement and the rental expense summary. Please upload both through the portal. If you have an expected date for the partnership K-1, please send that too.”\n\nLog the request against each open row. When the client replies, update those rows before another team member contacts them. Keep sensitive files in the firm’s approved document system."
+      },
+      {
+        "title": "Decide when preparation can begin",
+        "text": "Suppose your team can enter wages and reconcile rental activity while waiting for the K-1. Assign those tasks and mark the remaining dependency on the file. If the missing records affect most of the work, keep the file with intake and give it a follow-up date. Your reviewer should be able to see the difference between a partial draft and a complete submission."
+      },
+      {
+        "title": "What if a corrected form arrives after preparation?",
+        "text": "Keep the original under the firm’s retention policy and label the replacement clearly. Record when the correction came in, which workpaper used the earlier figure and who will refresh the draft. Ask the reviewer to confirm the change before closing the item. If the return was already filed, send the correction to the responsible professional for a separate decision.\n\nFor a repeatable handoff, use the [tax preparation handoff guide](https://www.accentraaccounting.com/blogs/tax-preparation-handoff) to define what the preparer receives and what comes back for review."
+      }
+    ],
+    "related": [
+      "/services/tax-preparation",
+      "/blogs/tax-preparation-handoff",
+      "/blogs/seasonal-tax-preparer-vs-outsourcing"
+    ]
+  },
+  {
+    "path": "blogs/tax-extension-season-outsourcing",
+    "title": "Tax Extension Season Outsourcing for CPA Firms",
+    "description": "Sort extended returns by missing inputs, assign preparation work and reserve reviewer time with a sample backlog worksheet for CPA firms.",
+    "answer": "Before handing off extended returns, check which files can move this week. Send complete files for drafting, give missing records a follow-up owner and bring unresolved tax questions to the person who can decide them.",
+    "group": "Tax season",
+    "thumb": "/images/blog/tax-return-review-queue-cpa-firms.webp",
+    "datePublished": "2026-12-15",
+    "sections": [
+      {
+        "title": "Reopen the file where the last preparer stopped",
+        "text": "A return may have been extended months ago. Pull the last open-items list, the version of the draft used at that time and any notes about estimated figures. Check which inputs have since arrived. Record the filing and payment information the firm has verified, including applicable jurisdictions. Assign deadline decisions to the engagement lead.\n\nOne question often prevents duplicated work. Which figures in the draft still depend on an assumption? Mark each one with its source and the evidence needed to replace it."
+      },
+      {
+        "title": "Sort a backlog of 30 extended returns",
+        "text": "| Current position | Files | Work to assign today |\n| --- | --- | --- |\n| Complete records | 12 | Prepare drafts and supporting schedules |\n| Waiting on K-1s | 8 | Confirm expected delivery with the client contact |\n| Books still changing | 6 | Agree on a trial balance version and close date |\n| Technical question open | 4 | Route the decision to a senior reviewer |"
+      },
+      {
+        "title": "Let review capacity set the first delivery",
+        "text": "Imagine the reviewer has six hours available this week. At 40 minutes per file, that allows nine reviews. If the firm reserves two hours for questions and corrections, six reviews fit. Ask for the first six drafts early in the week and agree on a delivery date for the other six.\n\nTrack the actual minutes on those first six. One difficult partnership can use the time set aside for several individual returns. Split the next delivery by complexity if the original estimate proves too optimistic."
+      },
+      {
+        "title": "Trace a late K-1 through the draft",
+        "text": "Consider an owner’s individual return waiting on a partnership schedule. When it arrives, identify the issuing entity and year, check whether the document is marked corrected and compare it with any amount carried in the draft. The preparer records what changed and points to the relevant supporting pages. The reviewer resolves any questions about treatment or additional information needed.\n\nIf the partnership return is also in your firm’s queue, link the two jobs. Give the individual preparer a named contact who can confirm when the final schedule is available."
+      },
+      {
+        "title": "Close each handoff with a decision",
+        "text": "Ask for a draft, indexed workpapers, a summary of changes since extension and a list of unresolved decisions. Your firm owns client communication, final review and filing. After the first batch, check how many files reopened and why. Feed recurring issues back into the [tax return review queue](https://www.accentraaccounting.com/blogs/tax-return-review-queue-cpa-firms) before releasing more files."
+      }
+    ],
+    "related": [
+      "/services/tax-preparation",
+      "/blogs/tax-return-review-queue-cpa-firms",
+      "/blogs/seasonal-tax-preparer-vs-outsourcing"
+    ]
+  },
+  {
+    "path": "blogs/seasonal-tax-preparer-vs-outsourcing",
+    "title": "Hiring a Seasonal Tax Preparer vs. Outsourcing Tax Prep",
+    "description": "Compare a seasonal hire and outsourced tax preparation using a paid work sample, reviewer time and cost per accepted draft.",
+    "answer": "A seasonal hire can be a good fit when you have steady hours and a manager available to train someone. Outsourcing can fit a queue that arrives in bursts and can be divided into defined batches. Compare both options on the same work before committing.",
+    "group": "Tax season",
+    "thumb": "/images/blog/tax-season-capacity-planning.webp",
+    "datePublished": "2026-12-15",
+    "sections": [
+      {
+        "title": "Write down the job you need covered",
+        "text": "A partner who spends mornings tracking down documents may need an intake coordinator. A reviewer with two dozen complete files waiting for a first draft needs preparation help. Check the last ten delayed returns and write down the step where each one stopped. That gives you a job description and a starting point for interviews.\n\nFor a seasonal employee, specify expected hours, supervision and responsibility for client questions. For an outside team, define the return types, handoff schedule, review notes and responsibility for corrections."
+      },
+      {
+        "title": "Give both options the same paid work sample",
+        "text": "Build a fictional client file with a prior-year return, two wage statements and an investment summary. Include a duplicate statement and leave out one document referenced in the organizer. Use a training environment. Ask the preparer to draft the available sections, identify missing information and leave a note for the reviewer.\n\nGive every participant the same instructions and time allowance. Watch how they handle the duplicate and what they do when evidence is missing. An explicit question can save a reviewer more time than a quickly completed draft with an unexplained figure."
+      },
+      {
+        "title": "Use a scorecard your reviewer can repeat",
+        "text": "| Check | Evidence to record |\n| --- | --- |\n| Accuracy | Duplicate identified and figures traced to source |\n| Judgment | Missing record flagged with a precise question |\n| Review effort | Minutes spent locating support and writing corrections |\n| Rework | Time to resolve a standard review note |\n| Coverage | Named backup and process for unfinished files |"
+      },
+      {
+        "title": "Compare cost per accepted draft",
+        "text": "Suppose a seasonal staffing option costs $2,400 for a short assignment including onboarding. It delivers 20 accepted drafts and uses six reviewer hours. At an assumed internal review cost of $80 per hour, the total is $2,880, or $144 per accepted draft.\n\nFor the same 20 drafts, suppose an outside quote is $2,200 including setup and corrections. Ten reviewer hours bring the total to $3,000, or $150 per draft. If the team cuts review time to seven hours, the figure drops to $138. These illustrative numbers show why review time can reverse the decision. Use actual quotes and your own labor costs."
+      },
+      {
+        "title": "Ask what happens in the busiest week",
+        "text": "If twice the expected work arrives on Monday, who decides which files move first? Ask a seasonal candidate about availability and a provider about batch limits and turnaround. Confirm who supervises the work and how access ends after the assignment. Your firm should agree on data access and applicable client permissions before any live files are shared.\n\nUse the [tax preparation outsourcing cost guide](https://www.accentraaccounting.com/blogs/tax-preparation-outsourcing-cost) to compare hourly and per-return quotes against the same mix of work."
+      }
+    ],
+    "related": [
+      "/services/tax-preparation",
+      "/blogs/tax-season-capacity-planning",
+      "/services/hire-dedicated-tax-preparer"
+    ]
+  },
+  {
     "path": "blogs/white-label-bookkeeping-for-cpa-firms",
     "title": "White-Label Bookkeeping for CPA Firms: A Monthly Close Walkthrough",
     "description": "See what a white-label bookkeeping team prepares, what goes into the monthly close package, and what your CPA firm reviews and delivers.",
@@ -470,13 +578,14 @@
       }
     ],
     "related": [
+      "/blogs/tax-extension-season-outsourcing",
       "/blogs/choosing-outsourced-tax",
       "/services/tax-preparation",
       "/blogs/tax-season-capacity-planning",
       "/blogs"
     ],
     "answer": "Estimate review time by return type, then release drafts in batches that fit the available reviewer hours. Track the oldest ready file and recurring corrections so additional preparation work doesn’t create a larger queue.",
-    "dateModified": "2026-12-02"
+    "dateModified": "2026-12-15"
   },
   {
     "path": "blogs/tax-ready-trial-balance-checklist",
@@ -1284,6 +1393,7 @@
       }
     ],
     "related": [
+      "/blogs/tax-document-collection-checklist-cpa-firms",
       "/blogs/outsource-1040-tax-preparation-pilot",
       "/services/tax-preparation",
       "/services/hire-dedicated-tax-preparer",
@@ -1291,7 +1401,7 @@
     ],
     "thumb": "/images/editorial/handoff.webp",
     "answer": "Hand tax reviewers one indexed package with the draft, supporting documents, and open questions. Label which questions need client information and which need a decision from the firm.",
-    "dateModified": "2026-12-02"
+    "dateModified": "2026-12-15"
   },
   {
     "path": "blogs/accounting-team-access",
@@ -1497,6 +1607,7 @@
       }
     ],
     "related": [
+      "/blogs/seasonal-tax-preparer-vs-outsourcing",
       "/blogs/tax-preparation-outsourcing-cost",
       "/blogs/choosing-outsourced-tax",
       "/blogs/tax-return-review-queue-cpa-firms",
@@ -1505,7 +1616,7 @@
       "/blogs"
     ],
     "thumb": "/images/blog/tax-season-capacity-planning.webp",
-    "dateModified": "2026-12-07"
+    "dateModified": "2026-12-15"
   },
   {
     "path": "blogs/outsourced-bookkeeping-cost-comparison",
