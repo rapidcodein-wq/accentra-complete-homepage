@@ -1,5 +1,325 @@
 [
   {
+    "path": "blogs/outsourcing-tax-preparation-to-india",
+    "title": "Outsourcing Tax Preparation to India for US CPA Firms",
+    "description": "Plan a US to India tax return handoff with a sample workday, a decision log and a checklist for approving access before the first live file.",
+    "answer": "A CPA firm outsourcing tax preparation to India needs two schedules. One tells the preparer when a complete file will arrive. The other tells the US reviewer when a question will get answered. A gap between those schedules can cost an entire workday.",
+    "group": "Tax season",
+    "datePublished": "2026-12-15",
+    "thumb": "/images/blog/time-zone-accounting-handoff.webp",
+    "sections": [
+      {
+        "title": "Map the people who can see a return",
+        "text": "Ask for the locations of the assigned preparer, supervisor and backup. Include anyone able to open a support ticket containing a screenshot. Record which system each person can access, who grants that access and when it ends.\n\nBefore sending real data, take that map to the person responsible for [Section 7216 and disclosure review](https://www.accentraaccounting.com/blogs/section-7216-tax-preparation-outsourcing). A server address alone tells you very little about who can see the information."
+      },
+      {
+        "title": "Rehearse a January handoff",
+        "text": "In this fictional example, a New York firm and an India team agree to a short morning call. Both teams confirm their hours separately when US clocks change.\n\n| New York (EST) | India (IST) | Owner and action |\n| --- | --- | --- |\n| Monday 4 pm | Tuesday 2:30 am | US coordinator queues complete files for the next shift |\n| Monday 10:30 pm | Tuesday 9 am | Preparer checks the source index and starts drafts |\n| Tuesday 7:30 am | Tuesday 6 pm | Both leads decide which exceptions can move |\n| Tuesday 9 am | Tuesday 7:30 pm | US reviewer opens the completed batch |"
+      },
+      {
+        "title": "Put a blocked file through the schedule",
+        "text": "Suppose a brokerage statement says it replaces an earlier version, but only the original is attached. The preparer records the missing item and moves to the next return. During the call, the US lead assigns the client request and removes the file from the promised delivery count.\n\nAsk both teams to identify the latest statement, the person waiting for it and the next cutoff. If their answers differ, fix the shared log before adding work."
+      },
+      {
+        "title": "Decide whether the time difference helps",
+        "text": "Measure elapsed hours from complete intake to reviewer acceptance. Separate time spent waiting for the client from time waiting for a decision inside the firm. Compare those numbers against a similar domestic batch using the [onshore and offshore comparison](https://www.accentraaccounting.com/blogs/offshore-vs-onshore-tax-preparation). If most questions wait until the following shift, adjust the overlap or narrow the [tax preparation assignment](https://www.accentraaccounting.com/services/tax-preparation)."
+      }
+    ],
+    "related": [
+      "/services/tax-preparation",
+      "/blogs/offshore-vs-onshore-tax-preparation",
+      "/blogs/section-7216-tax-preparation-outsourcing"
+    ]
+  },
+  {
+    "path": "blogs/offshore-vs-onshore-tax-preparation",
+    "title": "Offshore vs. Onshore Tax Preparation for US CPA Firms",
+    "description": "Compare two sample tax preparation quotes using reviewer time, handoff delays and the cost of getting a draft accepted.",
+    "answer": "Onshore preparation keeps the work in the US. Offshore preparation places some work outside the US. Neither label tells you when a reviewer can reach the preparer, how corrections are billed or which staff can open the file.",
+    "group": "Tax season",
+    "datePublished": "2026-12-15",
+    "thumb": "/images/blog/tax-season-capacity-planning.webp",
+    "sections": [
+      {
+        "title": "Test both options with identical work",
+        "text": "Give each team a fictional return with a corrected wage statement, a missing schedule and one question that requires the reviewer’s judgment. Ask for the draft, a source index and one consolidated list of questions. Use the same cutoff and reviewer for both tests.\n\nAsk each provider to identify the location of every person involved. A domestic contact may supervise an overseas team. Include backups in your [provider comparison](https://www.accentraaccounting.com/blogs/choosing-outsourced-tax)."
+      },
+      {
+        "title": "What is an extra review minute worth?",
+        "text": "Assume the reviewer costs the firm $90 per hour, or $1.50 per minute. These invented quotes cover identical work and exclude setup. The example illustrates a calculation, not market rates.\n\n| Per accepted draft | Team A, onshore | Team B, offshore |\n| --- | --- | --- |\n| Preparation quote | $95 | $72 |\n| Reviewer time | 12 minutes | 28 minutes |\n| Internal review cost | $18 | $42 |\n| Combined cost | $113 | $114 |\n\nThe $23 difference pays for just over 15 extra review minutes. Here it takes 16. If Team B reduces its review time to 18 minutes by improving the source index, its combined cost falls to $99. Measure the second batch before assuming that improvement."
+      },
+      {
+        "title": "Compare response windows",
+        "text": "Send a question at the time your partner normally reviews returns. Record when each team acknowledges it and when a corrected draft actually appears. A fast acknowledgment alone won’t save a missed client meeting.\n\nFor firms considering [preparation in India](https://www.accentraaccounting.com/blogs/outsourcing-tax-preparation-to-india), repeat the test around the US daylight saving change. Ask both teams what happens when their usual lead is away."
+      },
+      {
+        "title": "Pick a route for each type of file",
+        "text": "Keep files with unresolved client decisions near the person handling those calls. Test recurring returns with complete records in the workflow that performed best. Set access and disclosure requirements before comparing costs. A quote that fails those requirements comes off the list regardless of price."
+      }
+    ],
+    "related": [
+      "/services/tax-preparation",
+      "/blogs/outsourcing-tax-preparation-to-india",
+      "/blogs/choosing-outsourced-tax"
+    ]
+  },
+  {
+    "path": "blogs/white-label-tax-preparation-services",
+    "title": "White Label Tax Preparation Services for CPA Firms",
+    "description": "See who contacts the client, who handles corrections and how to route a missing document in a white label tax preparation engagement.",
+    "answer": "In a white label tax preparation arrangement, an outside team prepares agreed work under the CPA firm’s process. The firm manages client communication. Branding and permission to disclose taxpayer information are separate decisions.",
+    "group": "Tax season",
+    "datePublished": "2026-12-15",
+    "thumb": "/images/blog/white-label-client-communication.webp",
+    "sections": [
+      {
+        "title": "Define the client boundary in writing",
+        "text": "List every place a client might see a message. Include portal reminders, document requests, software notifications, draft delivery emails and calendar invitations. Assign a sender for each. Test the settings on a fictional account before the first engagement.\n\nTake the proposed access list through a [taxpayer information disclosure review](https://www.accentraaccounting.com/blogs/section-7216-tax-preparation-outsourcing). The engagement should spell out any required disclosures and consents. Avoid promising that no client will ever need to know who handled the work."
+      },
+      {
+        "title": "Who takes the next action?",
+        "text": "| Event | Preparation team | CPA firm |\n| --- | --- | --- |\n| Missing statement | Identify the account and period in the secure log | Check the portal and contact the client |\n| Conflicting versions | Flag both versions and affected figures | Confirm which version to use |\n| Draft ready | Deliver workpapers and open questions | Review the return and explain it to the client |\n| Late correction | Record the change and rerun affected checks | Approve the revision and control release |"
+      },
+      {
+        "title": "Rewrite an internal note for the client",
+        "text": "An internal note might read, “Prior file includes a second broker. Current upload contains only the first account. Please confirm whether the other account was closed.” That gives the manager a useful starting point.\n\nAfter checking the portal, the manager could send, “Last year you had two brokerage accounts. We have the statement for one. Could you upload the other annual statement to the portal or let us know when the account closed?” The manager owns the follow-up. The preparer sees the status in the [handoff log](https://www.accentraaccounting.com/blogs/tax-preparation-handoff)."
+      },
+      {
+        "title": "Test the exception that matters most",
+        "text": "Put a dummy client address under the firm’s control into a test record. Assign a preparer, add a question and change the draft status. Check which notifications actually arrive and under whose name. Resolve accidental sends before using live files. When comparing [tax preparation services](https://www.accentraaccounting.com/services/tax-preparation), ask to see this sequence in your own setup."
+      }
+    ],
+    "related": [
+      "/services/tax-preparation",
+      "/blogs/tax-preparation-handoff",
+      "/blogs/section-7216-tax-preparation-outsourcing"
+    ]
+  },
+  {
+    "path": "blogs/hire-offshore-tax-preparer",
+    "title": "How to Hire an Offshore Tax Preparer for a CPA Firm",
+    "description": "Use a paid 45-minute work sample, scoring rubric and first-week plan to assess an offshore tax preparer for recurring US returns.",
+    "answer": "Hire for the work your reviewer needs back. For a recurring 1040 queue, ask candidates to trace figures to source documents, identify conflicting versions and write a question that the reviewer can answer in one pass.",
+    "group": "Tax season",
+    "datePublished": "2026-12-15",
+    "thumb": "/images/blog/offshore-accountant-interview.webp",
+    "sections": [
+      {
+        "title": "Write a one-paragraph assignment",
+        "text": "Try this brief for a [dedicated tax preparer](https://www.accentraaccounting.com/services/hire-dedicated-tax-preparer). “You’ll prepare recurring individual returns in our approved environment. Each draft needs a source index, a comparison with last year and a short list of exceptions. Our senior resolves tax positions, contacts clients and controls filing. Please confirm the hours you can overlap with our review team.”\n\nConfirm system experience, work location, backup arrangements and any applicable preparer requirements separately. A good interview can’t establish authorization to access taxpayer files."
+      },
+      {
+        "title": "Run a paid 45-minute exercise",
+        "text": "Use fictional records in a training environment. Include a prior-year summary, two versions of one wage statement, a current interest statement and a reference to an absent attachment. Give all candidates the same instructions.\n\nAllow ten minutes for inventory, twenty for preparing a supported draft and fifteen for a review note. Tell candidates they can leave a question open. Watch whether they identify the replacement document or count both versions."
+      },
+      {
+        "title": "Score the evidence",
+        "text": "| Skill | Points | Full credit |\n| --- | --- | --- |\n| Source control | 4 | Distinguishes both versions and records the source used |\n| Traceability | 3 | Reviewer can retrace each entered total |\n| Escalation | 2 | Flags the absent attachment without guessing |\n| Handoff | 1 | Names the next action and owner |\n\nSet the pass rule before interviews. For example, require eight points and reject any sample that invents a missing amount. Have two reviewers score independently and discuss disagreements using the candidate’s note."
+      },
+      {
+        "title": "Use the first week to check fit",
+        "text": "After access approval, assign a small [1040 pilot](https://www.accentraaccounting.com/blogs/outsource-1040-tax-preparation-pilot). Review the first file before releasing the rest. Give one specific correction, then check whether the next comparable draft reflects it. Track repeated questions and reviewer minutes. If the same problem appears across candidates, inspect your instructions before replacing the preparer."
+      }
+    ],
+    "related": [
+      "/services/hire-dedicated-tax-preparer",
+      "/blogs/choosing-outsourced-tax",
+      "/blogs/outsource-1040-tax-preparation-pilot"
+    ]
+  },
+  {
+    "path": "blogs/tax-preparation-outsourcing-budget-2027",
+    "title": "Tax Preparation Outsourcing Costs for 2027: A Budget Worksheet",
+    "description": "Build a 2027 tax season budget for 60 returns. Compare hourly and per-return costs, allow for review time and test what happens if volume falls.",
+    "answer": "Start your 2027 budget with the number of complete returns your team can release each week. Add the supplier invoice, setup, internal review and any separately billed corrections. Divide by the number of drafts your reviewer accepts.",
+    "group": "Tax season",
+    "datePublished": "2026-12-15",
+    "thumb": "/images/blog/cost-editorial-photo.webp",
+    "sections": [
+      {
+        "title": "Choose a realistic base case",
+        "text": "Suppose a firm expects 60 straightforward 1040s over six weeks. The reviewer reserves 20 minutes per file at an internal cost of $90 an hour. Setup takes three staff hours at $50 an hour. The firm expects no separately billed changes in this first estimate.\n\nFor illustration, use Accentra’s starting prices of $65 per straightforward return or $18 per hour. Confirm scope, availability and rates for 2027 before booking. The hours below are assumptions, not a productivity guarantee. See the [pricing comparison](https://www.accentraaccounting.com/blogs/tax-preparation-outsourcing-cost) for questions about more complex returns."
+      },
+      {
+        "title": "Copy these rows into your budget",
+        "text": "| Budget row | Per return | Hourly at 3 hours per file |\n| --- | --- | --- |\n| Preparation | 60 × $65 = $3,900 | 180 × $18 = $3,240 |\n| Review | 20 hours × $90 = $1,800 | $1,800 |\n| Setup | $150 | $150 |\n| Total | $5,850 | $5,190 |\n| Cost per accepted draft | $97.50 | $86.50 |"
+      },
+      {
+        "title": "Find the break-even point",
+        "text": "With identical review and setup costs, divide $65 by $18. At about 3 hours and 37 minutes per return, the two preparation charges are roughly equal. At four hours each, the hourly invoice becomes $4,320. That is $420 above the per-return invoice for the batch.\n\nAsk whether time spent waiting for answers, correcting errors or reopening a file is billable. Add those hours once, in the appropriate row."
+      },
+      {
+        "title": "Stress-test a slower month",
+        "text": "If only 40 files arrive and there is no minimum commitment, setup rises from $2.50 to $3.75 per file. With a hypothetical 180-hour minimum, the same $3,240 invoice would cost $81 per file before review and setup. Ask for the minimum in writing.\n\nFinally, block three hours and twenty minutes each week for ten reviews. If your [review queue](https://www.accentraaccounting.com/blogs/tax-return-review-queue-cpa-firms) cannot absorb that volume, change the release schedule before purchasing capacity."
+      }
+    ],
+    "related": [
+      "/blogs/tax-preparation-outsourcing-cost",
+      "/services/tax-preparation",
+      "/blogs/tax-return-review-queue-cpa-firms"
+    ]
+  },
+  {
+    "path": "blogs/ultratax-cs-outsourced-tax-preparation",
+    "title": "Outsourcing Tax Preparation in UltraTax CS",
+    "description": "Give an outside preparer a clear UltraTax CS diagnostic review process. Use a sample exception log to separate data corrections from reviewer decisions.",
+    "answer": "Ask the preparer to deliver a draft and a diagnostic log together. The reviewer should be able to tell what changed, which source supports it and which UltraTax CS messages still need a firm decision.",
+    "group": "Tax season",
+    "datePublished": "2026-12-15",
+    "thumb": "/images/blog/tax-return-review-queue-cpa-firms.webp",
+    "sections": [
+      {
+        "title": "Agree on the working environment",
+        "text": "Confirm the tax year, return module, software access terms and assigned user permissions before promising a delivery date. Ask the provider to demonstrate the process with a fictional file in the configuration your firm uses. Keep release and transmission permissions with authorized firm staff.\n\nRecord the starting version and who can edit it. If a reviewer opens a second copy during preparation, decide how changes will be reconciled before either copy moves forward."
+      },
+      {
+        "title": "Sort messages by the next action",
+        "text": "Use the [Thomson Reuters diagnostic reference](https://www.thomsonreuters.com/en-us/help/ultratax-cs/errors/review-diagnostic-messages) for the software categories. The assignments below are a suggested division of work.\n\n| Diagnostic area | Preparer action | Reviewer check |\n| --- | --- | --- |\n| Critical | Investigate incomplete or conflicting entries | Confirm the supporting evidence |\n| ELF Critical | Identify the item blocking electronic filing | Verify resolution before transmission |\n| Overrides | List changed defaults and supporting notes | Approve or reverse each change |\n| FYI | Read the message and flag relevant facts | Decide whether follow-up is needed |"
+      },
+      {
+        "title": "Walk through a corrected statement",
+        "text": "Imagine the preparer receives a revised statement after the first draft. Have them record which source it replaces, update the supported entries and run diagnostics again. Compare affected schedules with the previous draft even if no message remains.\n\nA useful note reads, “Statement B replaces A. The interest total increased by $140. Source index item 6 shows both versions. Please confirm the separate manual adjustment still applies.” That last sentence gives the reviewer a concrete decision."
+      },
+      {
+        "title": "Close the review loop",
+        "text": "The firm records its answer against the same item. The preparer updates the draft, notes the revision and returns the affected schedules for review. Keep unresolved items visible in the [preparation handoff](https://www.accentraaccounting.com/blogs/tax-preparation-handoff). A clean diagnostic screen cannot tell you whether a client forgot to upload an entire account."
+      }
+    ],
+    "related": [
+      "/services/tax-preparation",
+      "/blogs/drake-tax-outsourced-preparation",
+      "/blogs/tax-preparation-handoff"
+    ]
+  },
+  {
+    "path": "blogs/drake-tax-outsourced-preparation",
+    "title": "Outsourcing Tax Preparation in Drake Tax Desktop",
+    "description": "Set up a Drake Tax Desktop handoff with separate checks for EF Messages, return notes, revised drafts and the CPA firm’s filing decision.",
+    "answer": "For outsourced work in Drake Tax Desktop, give the reviewer three things together. Send the current calculated draft, a record of outstanding EF Messages and a short explanation of any notes that still need review.",
+    "group": "Tax season",
+    "datePublished": "2026-12-15",
+    "thumb": "/images/blog/tax-ready-trial-balance-checklist.webp",
+    "sections": [
+      {
+        "title": "Start with one controlled test return",
+        "text": "Confirm the software year, supported return types and access arrangement with the provider. Use a fictional client to test who can edit, calculate, view and transmit. The firm should retain control of transmission. Agree on one working copy and a place for questions inside the approved system.\n\nAsk a reviewer to open the test file independently. Can they identify the latest draft without asking the preparer? If two versions look current, fix the naming rule before assigning a batch."
+      },
+      {
+        "title": "Separate EF Messages from notes",
+        "text": "Calculate the return and inspect View/Print. Drake’s [EF Messages guidance](https://kb.drakesoftware.com/kb/Drake-Tax/10117.htm) explains the messages that prevent electronic filing. Review [Drake’s additional guidance](https://kb.drakesoftware.com/kb/Drake-Tax/20072.htm) alongside the instructions for your installed version. Read return notes separately, including when the return appears eligible for e-file.\n\n| Check | What the handoff should say |\n| --- | --- |\n| EF Message | Record the message number, affected return and missing input |\n| Return note | Describe the fact checked and any question left for review |\n| Source change | Identify the new document and figures affected |\n| Recalculation | Record the draft version and remaining items |"
+      },
+      {
+        "title": "Follow one correction through both checks",
+        "text": "Suppose a client sends a corrected document after the reviewer received draft 1. The US coordinator marks the old draft superseded and adds the new document to the [source tracker](https://www.accentraaccounting.com/blogs/tax-document-collection-checklist-cpa-firms). The preparer updates the entries, recalculates and compares the affected forms.\n\nIf an EF Message disappears but the new total still differs from the supporting schedule, keep the discrepancy open. Include both totals and ask which record the firm has confirmed."
+      },
+      {
+        "title": "Define the final status",
+        "text": "Use “ready for review” when the package is complete enough for the senior to examine. Reserve “approved for filing” for the firm’s separate authorization process. Ask the reviewer to return one example of a useful note so the next batch follows the same format."
+      }
+    ],
+    "related": [
+      "/services/tax-preparation",
+      "/blogs/ultratax-cs-outsourced-tax-preparation",
+      "/blogs/tax-document-collection-checklist-cpa-firms"
+    ]
+  },
+  {
+    "path": "blogs/section-7216-tax-preparation-outsourcing",
+    "title": "Section 7216 and Outsourced Tax Preparation",
+    "description": "Map who sees taxpayer information, check applicable exceptions and identify offshore consent questions before a tax preparation engagement begins.",
+    "answer": "Before a provider sees taxpayer information, identify the proposed disclosure or use and the people involved. Ask your compliance lead or qualified counsel to document the applicable rule for each step. This checklist is educational and cannot determine the legal result for a particular firm.",
+    "group": "Tax season",
+    "datePublished": "2026-12-15",
+    "thumb": "/images/blog/choosing-outsourced-tax.webp",
+    "sections": [
+      {
+        "title": "Map access beyond the assigned preparer",
+        "text": "Start with a blank diagram or a list of roles. Include the person organizing documents, the preparer opening the return, the supervisor reviewing a screenshot and any backup who can access the same workspace. Record where each person works and what information they can see.\n\nA US software login alone doesn’t answer the location question. For an [India preparation arrangement](https://www.accentraaccounting.com/blogs/outsourcing-tax-preparation-to-india), ask what happens if the US reviewer needs help from a support team in another country."
+      },
+      {
+        "title": "Which rule covers this activity?",
+        "text": "Review [26 CFR § 301.7216-2](https://www.law.cornell.edu/cfr/text/26/301.7216-2) with counsel to identify whether an exception covers the specific activity and under what conditions. Check disclosure to another person separately from using information for a different purpose. Don’t assume that an exception for domestic work extends to overseas access.\n\nWhere consent is required, review [26 CFR § 301.7216-3](https://www.law.cornell.edu/cfr/text/26/301.7216-3) before disclosure or use. For Form 1040 series clients, check [IRS Revenue Procedure 2013-14](https://www.irs.gov/pub/irs-drop/rp-13-14.pdf) and any applicable updates for consent format and content. Have counsel review required language, timing and signatures."
+      },
+      {
+        "title": "Treat Social Security numbers separately",
+        "text": "For a US preparer disclosing information to a preparer outside the US, the regulations restrict disclosure of Social Security numbers. Ask specifically about masking, the conditions for any permitted unmasked disclosure, adequate data protection safeguards and required consent wording. A signed engagement letter alone should never be treated as proof that all conditions are met."
+      },
+      {
+        "title": "Record the decision before releasing access",
+        "text": "| Record | What to document |\n| --- | --- |\n| Recipient | Role, location, purpose and permitted records |\n| Basis | Applicable exception and conditions or required consent evidence |\n| Restrictions | Masking, approved environment and access limits |\n| Approval | Named reviewer, date and events requiring a new assessment |\n\nIf the provider changes staff locations, adds a subcontractor or proposes using files for training, pause the affected activity and reassess. Use invented data for demonstrations while questions remain open."
+      }
+    ],
+    "related": [
+      "/blogs/outsourcing-tax-preparation-to-india",
+      "/blogs/tax-preparation-outsourcing-risks",
+      "/services/tax-preparation"
+    ]
+  },
+  {
+    "path": "blogs/small-cpa-firm-tax-outsourcing",
+    "title": "How Small CPA Firms Can Outsource Tax Returns",
+    "description": "Plan a manageable first week for a two-person CPA practice with eight complete returns, limited partner time and a clear rule for pausing new work.",
+    "answer": "For a small CPA firm, the first batch should fit the owner’s review calendar. Work backward from protected review time and leave room for corrections. A provider may be ready for eight returns while the owner has time for only four.",
+    "group": "Tax season",
+    "datePublished": "2026-12-15",
+    "thumb": "/images/blog/bookkeeper-backup-close.webp",
+    "sections": [
+      {
+        "title": "Start with the owner’s calendar",
+        "text": "Consider a practice with one owner and one coordinator. Eight repeat clients have complete files. The owner can protect 30 minutes on Tuesday and 30 minutes on Thursday. Based on comparable returns, a first review takes about 12 minutes.\n\nFour drafts take 48 minutes. That leaves 12 minutes for follow-up. Sending all eight would create 96 minutes of first review before a single correction. Keep the other four queued until the owner sees what comes back."
+      },
+      {
+        "title": "Assign the work for week one",
+        "text": "Complete provider checks and access approvals before this schedule begins. Choose similar returns from the [1040 pilot checklist](https://www.accentraaccounting.com/blogs/outsource-1040-tax-preparation-pilot) so one unusually complex file doesn’t dominate the test.\n\n| Day | Coordinator | Owner |\n| --- | --- | --- |\n| Monday | Release two complete files | Confirm exclusions and the review standard |\n| Tuesday | Log questions and client requests | Review both drafts and return one combined note |\n| Wednesday | Release the next pair if corrections fit | Decide any open technical questions |\n| Thursday | Track revised versions | Review the second pair and corrections |\n| Friday | Count accepted drafts | Set the next batch size |"
+      },
+      {
+        "title": "What if the first two take 40 minutes?",
+        "text": "Stop the second release. Use Thursday to finish the first pair and identify what consumed the extra time. If both drafts lacked the same reconciliation, show the preparer one acceptable example. If the owner spent the time chasing documents, give the coordinator a tighter intake rule.\n\nA useful [outsourced preparation workflow](https://www.accentraaccounting.com/blogs/outsourcing-tax-preparation-in-us) records waiting time separately from active review. That distinction tells a small practice where an extra hour would help."
+      },
+      {
+        "title": "Decide whether to add volume",
+        "text": "Compare the owner’s actual time with preparing and reviewing similar files internally. Include instructions, corrections and calls. If the arrangement saves time but Thursday still runs over, negotiate smaller deliveries with the [preparation team](https://www.accentraaccounting.com/services/tax-preparation) before committing to a larger weekly total."
+      }
+    ],
+    "related": [
+      "/services/tax-preparation",
+      "/blogs/outsourcing-tax-preparation-in-us",
+      "/blogs/outsource-1040-tax-preparation-pilot"
+    ]
+  },
+  {
+    "path": "blogs/tax-preparation-outsourcing-risks",
+    "title": "Tax Preparation Outsourcing Risks and How to Test Controls",
+    "description": "Run four practical tests for unauthorized access, conflicting return versions, missed deadlines and preparer absences before expanding a tax outsourcing contract.",
+    "answer": "A useful outsourcing risk review gives each failure a named owner and a test. Ask the provider to demonstrate the response with fictional data, then keep the evidence your firm needs to decide whether live work can begin.",
+    "group": "Tax season",
+    "datePublished": "2026-12-15",
+    "thumb": "/images/blog/accounts-payable-outsourcing-controls.webp",
+    "sections": [
+      {
+        "title": "Test the limits of an account",
+        "text": "Create two fictional client folders in an approved test environment. Assign the preparer only the first. Ask your administrator to verify the second stays inaccessible, then revoke the assignment and confirm access ends. Record the result and who checked it.\n\nRepeat for the backup role. Before enabling real accounts, complete the [taxpayer disclosure assessment](https://www.accentraaccounting.com/blogs/section-7216-tax-preparation-outsourcing). A successful permissions test answers only one part of the access decision."
+      },
+      {
+        "title": "Rehearse four common failures",
+        "text": "| Scenario | Responsible person | Evidence to request |\n| --- | --- | --- |\n| Unassigned folder visible | Firm administrator | Corrected permissions and a repeat test |\n| Two current drafts | Preparation lead | Revision record and one superseded copy |\n| Delivery cutoff missed | Engagement manager | Revised delivery list and reviewer acknowledgment |\n| Preparer unavailable | Provider supervisor | Approved backup and a complete handoff note |"
+      },
+      {
+        "title": "Trace a revision that arrives late",
+        "text": "Give the team an updated source statement after a draft reaches the review queue. Ask the reviewer which copy is on hold. Ask the preparer which figures changed. Finally, have the coordinator identify every person who received the earlier draft.\n\nIf anyone still treats the old draft as current, correct the release process. A useful rule is to mark the earlier version superseded before circulating its replacement and obtain acknowledgment from the reviewer."
+      },
+      {
+        "title": "Agree on when to stop",
+        "text": "For a possible unauthorized disclosure, pause affected transfers, preserve records and activate the firm’s incident response process immediately. Let designated personnel assess reporting duties. For a missed cutoff, hold the next batch until the manager confirms a revised schedule.\n\nAdd the test results to your [provider scorecard](https://www.accentraaccounting.com/blogs/choosing-outsourced-tax). Give each open issue an owner and a retest date. Keep unresolved access failures separate from service preferences so a low quote or fast turnaround cannot offset them."
+      }
+    ],
+    "related": [
+      "/services/tax-preparation",
+      "/blogs/section-7216-tax-preparation-outsourcing",
+      "/blogs/choosing-outsourced-tax"
+    ]
+  },
+  {
     "path": "blogs/outsourcing-tax-preparation-in-us",
     "title": "Outsourcing Tax Preparation in the US: A CPA Firm’s Guide",
     "seoTitle": "Outsourcing Tax Preparation in the US for CPA Firms",
@@ -11,7 +331,7 @@
     "sections": [
       {
         "title": "Should your firm outsource tax preparation?",
-        "text": "Look at the last ten returns that missed an internal deadline. Count how many were waiting for documents, how many were ready for a preparer and how many sat in review. Each delay calls for a different response.\n\nIf seven complete files sat untouched while your seniors prepared other returns, an outside preparer could take part of that queue. If seven finished drafts sat with a partner, another batch of drafts could make the wait longer. In that case, ask the partner which workpaper checks or missing explanations consumed the most time."
+        "text": "Look at the last ten returns that missed an internal deadline. Count how many were waiting for documents, how many were ready for a preparer and how many sat in review. Each delay calls for a different response.\n\nIf seven complete files sat untouched while your seniors prepared other returns, an outside preparer could take part of that queue. If seven finished drafts sat with a partner, another batch of drafts could make the wait longer. In that case, ask the partner which workpaper checks or missing explanations consumed the most time.\n\nIf the owner is also the only reviewer, use the [two-person practice schedule](https://www.accentraaccounting.com/blogs/small-cpa-firm-tax-outsourcing) to size the first batch."
       },
       {
         "title": "What can a CPA firm delegate by return type?",
@@ -19,7 +339,7 @@
       },
       {
         "title": "Where will the work take place?",
-        "text": "A US tax return can be prepared by a team working domestically or abroad. Ask where each person will access the information, including backup staff and subcontractors. Before sharing any taxpayer records, have the person responsible for compliance assess the arrangement, determine applicable disclosure and consent requirements, and document the approvals.\n\nUse fictional records for an initial demonstration. Ask the provider to show how it restricts access to assigned files, records changes and removes access when a preparer leaves. Ask who handles an incident and how your firm would be notified. Record the answers alongside the agreed scope."
+        "text": "A US tax return can be prepared by a team working domestically or abroad. Ask where each person will access the information, including backup staff and subcontractors. Before sharing any taxpayer records, have the person responsible for compliance assess the arrangement, determine applicable disclosure and consent requirements, and document the approvals.\n\nUse fictional records for an initial demonstration. Ask the provider to show how it restricts access to assigned files, records changes and removes access when a preparer leaves. Ask who handles an incident and how your firm would be notified. Record the answers alongside the agreed scope.\n\nCompare [offshore and onshore preparation](https://www.accentraaccounting.com/blogs/offshore-vs-onshore-tax-preparation) using the same sample files. For overseas access, add a [Section 7216 review](https://www.accentraaccounting.com/blogs/section-7216-tax-preparation-outsourcing) before releasing taxpayer information."
       },
       {
         "title": "A sample batch of ten returns",
@@ -31,7 +351,7 @@
       },
       {
         "title": "What should you ask before expanding the arrangement?",
-        "text": "Ask the reviewer to select one figure at random and trace it to the source. Check how many drafts came back for avoidable corrections, how quickly those corrections were resolved and whether anyone had to rebuild a workpaper. Repeat the exercise on a business return before expanding beyond individual returns.\n\nIf review time rose, identify the cause. A missing cross-reference may be easy to fix with a workpaper template. A repeated technical mistake may call for a narrower assignment or a different preparer. Decide on the next batch only after the reviewer has explained the difference."
+        "text": "Ask the reviewer to select one figure at random and trace it to the source. Check how many drafts came back for avoidable corrections, how quickly those corrections were resolved and whether anyone had to rebuild a workpaper. Repeat the exercise on a business return before expanding beyond individual returns.\n\nIf review time rose, identify the cause. A missing cross-reference may be easy to fix with a workpaper template. A repeated technical mistake may call for a narrower assignment or a different preparer. Decide on the next batch only after the reviewer has explained the difference.\n\nAsk for a demonstration in your own software. The [UltraTax CS diagnostic checklist](https://www.accentraaccounting.com/blogs/ultratax-cs-outsourced-tax-preparation) and [Drake Tax review process](https://www.accentraaccounting.com/blogs/drake-tax-outsourced-preparation) show what to request."
       },
       {
         "title": "How does Accentra work with US firms?",
@@ -65,7 +385,7 @@
       },
       {
         "title": "Send a single request the client can answer",
-        "text": "A coordinator can turn the tracker into a short message. “Thanks for uploading the wage statement. We still need Broker B’s consolidated tax statement and the rental expense summary. Please upload both through the portal. If you have an expected date for the partnership K-1, please send that too.”\n\nLog the request against each open row. When the client replies, update those rows before another team member contacts them. Keep sensitive files in the firm’s approved document system."
+        "text": "A coordinator can turn the tracker into a short message. “Thanks for uploading the wage statement. We still need Broker B’s consolidated tax statement and the rental expense summary. Please upload both through the portal. If you have an expected date for the partnership K-1, please send that too.”\n\nLog the request against each open row. When the client replies, update those rows before another team member contacts them. Keep sensitive files in the firm’s approved document system.\n\nFor an outside team, set [white label communication rules](https://www.accentraaccounting.com/blogs/white-label-tax-preparation-services) so the client receives one request from the right person."
       },
       {
         "title": "Decide when preparation can begin",
@@ -101,7 +421,7 @@
       },
       {
         "title": "Let review capacity set the first delivery",
-        "text": "Imagine the reviewer has six hours available this week. At 40 minutes per file, that allows nine reviews. If the firm reserves two hours for questions and corrections, six reviews fit. Ask for the first six drafts early in the week and agree on a delivery date for the other six.\n\nTrack the actual minutes on those first six. One difficult partnership can use the time set aside for several individual returns. Split the next delivery by complexity if the original estimate proves too optimistic."
+        "text": "Imagine the reviewer has six hours available this week. At 40 minutes per file, that allows nine reviews. If the firm reserves two hours for questions and corrections, six reviews fit. Ask for the first six drafts early in the week and agree on a delivery date for the other six.\n\nTrack the actual minutes on those first six. One difficult partnership can use the time set aside for several individual returns. Split the next delivery by complexity if the original estimate proves too optimistic.\n\nThe [US tax preparation outsourcing guide](https://www.accentraaccounting.com/blogs/outsourcing-tax-preparation-in-us) shows how to measure time recovered from a batch after review."
       },
       {
         "title": "Trace a late K-1 through the draft",
@@ -133,7 +453,7 @@
       },
       {
         "title": "Give both options the same paid work sample",
-        "text": "Build a fictional client file with a prior-year return, two wage statements and an investment summary. Include a duplicate statement and leave out one document referenced in the organizer. Use a training environment. Ask the preparer to draft the available sections, identify missing information and leave a note for the reviewer.\n\nGive every participant the same instructions and time allowance. Watch how they handle the duplicate and what they do when evidence is missing. An explicit question can save a reviewer more time than a quickly completed draft with an unexplained figure."
+        "text": "Build a fictional client file with a prior-year return, two wage statements and an investment summary. Include a duplicate statement and leave out one document referenced in the organizer. Use a training environment. Ask the preparer to draft the available sections, identify missing information and leave a note for the reviewer.\n\nGive every participant the same instructions and time allowance. Watch how they handle the duplicate and what they do when evidence is missing. An explicit question can save a reviewer more time than a quickly completed draft with an unexplained figure.\n\nFor a dedicated role, use this [offshore tax preparer assessment](https://www.accentraaccounting.com/blogs/hire-offshore-tax-preparer) to score source checks and escalation separately."
       },
       {
         "title": "Use a scorecard your reviewer can repeat",
@@ -291,7 +611,7 @@
       },
       {
         "title": "What does a batch of 20 Form 1040s cost?",
-        "text": "Suppose a batch of 20 straightforward 1040s qualifies for Accentra’s $65 starting rate. The preparation quote would be $1,300. If a reviewer spends 20 minutes per file at an internal cost of $90 an hour, add $600. That brings the total to $1,900, or $95 per return, before any separate software or setup costs.\n\nAt the $18 hourly starting rate, the preparation fee reaches $65 after about 3 hours and 37 minutes per file. If the hourly option needs more review, its total cost can be higher even when the preparation fee is lower. These are planning examples. Use your actual quote and pilot results for budgeting."
+        "text": "Suppose a batch of 20 straightforward 1040s qualifies for Accentra’s $65 starting rate. The preparation quote would be $1,300. If a reviewer spends 20 minutes per file at an internal cost of $90 an hour, add $600. That brings the total to $1,900, or $95 per return, before any separate software or setup costs.\n\nAt the $18 hourly starting rate, the preparation fee reaches $65 after about 3 hours and 37 minutes per file. If the hourly option needs more review, its total cost can be higher even when the preparation fee is lower. These are planning examples. Use your actual quote and pilot results for budgeting.\n\nTo include internal time and a lower-volume scenario, adapt the [2027 tax season budget worksheet](https://www.accentraaccounting.com/blogs/tax-preparation-outsourcing-budget-2027)."
       },
       {
         "title": "Why do 1065 and 1120-S quotes vary?",
@@ -303,7 +623,7 @@
       },
       {
         "title": "How should you test a quote before sending a full batch?",
-        "text": "Choose a small set that reflects the batch you plan to send. Include a straightforward file and one that normally takes longer to review. Agree on the expected workpapers and record preparation charges, reviewer time, and any extra charges. If reviewers repeatedly need to ask where a number came from, fix that handoff before adding volume. Use the results to compare providers on the cost of an accepted file."
+        "text": "Choose a small set that reflects the batch you plan to send. Include a straightforward file and one that normally takes longer to review. Agree on the expected workpapers and record preparation charges, reviewer time, and any extra charges. If reviewers repeatedly need to ask where a number came from, fix that handoff before adding volume. Use the results to compare providers on the cost of an accepted file.\n\nFollow a [sample batch from intake through review](https://www.accentraaccounting.com/blogs/outsourcing-tax-preparation-in-us) before committing to weekly volume."
       }
     ],
     "related": [
@@ -423,7 +743,7 @@
       },
       {
         "title": "What should your engagement lead approve before access?",
-        "text": "Document which people need access, which systems they can use, how credentials and permissions are managed, and when access ends. Have your firm review applicable disclosure, consent, and data handling requirements before sharing client information. Use a redacted or fictional file when comparing providers without approved access."
+        "text": "Document which people need access, which systems they can use, how credentials and permissions are managed, and when access ends. Have your firm review applicable disclosure, consent, and data handling requirements before sharing client information. Use a redacted or fictional file when comparing providers without approved access.\n\nRun these [four outsourcing risk tests](https://www.accentraaccounting.com/blogs/tax-preparation-outsourcing-risks) before approving live access. If the provider works from India, agree on a [US and India handoff schedule](https://www.accentraaccounting.com/blogs/outsourcing-tax-preparation-to-india)."
       },
       {
         "title": "What tells you whether the partnership is working?",
@@ -443,7 +763,7 @@
       },
       {
         "title": "Keep reviewer effort next to the score",
-        "text": "Record reviewer minutes and the number of follow-up questions for each sample. Treat material issues, such as a figure with no supporting record, as a reason to revisit the process even if the overall score looks good. Ask the provider to correct the sample and explain what it will change before your next batch. Your firm keeps responsibility for final review, filing, and client communication."
+        "text": "Record reviewer minutes and the number of follow-up questions for each sample. Treat material issues, such as a figure with no supporting record, as a reason to revisit the process even if the overall score looks good. Ask the provider to correct the sample and explain what it will change before your next batch. Your firm keeps responsibility for final review, filing, and client communication.\n\nCompare the results with the [ten-return example for US firms](https://www.accentraaccounting.com/blogs/outsourcing-tax-preparation-in-us)."
       }
     ],
     "related": [
@@ -516,7 +836,7 @@
       },
       {
         "title": "Score the pilot before adding volume",
-        "text": "Compare the trial batch with similar returns prepared in-house. Track active review minutes per return, files accepted on first review, material corrections, and time from complete intake to draft delivery. If the first two files come back with the same review note, update the instructions before the rest of the batch moves.\n\nIf review time is lower and the workpapers hold up under review, send a second batch with a similar mix. Then decide which return types you’re comfortable adding. See what [Accentra’s outsourced tax preparation team](https://www.accentraaccounting.com/services/tax-preparation) can prepare and what your firm gets back for review."
+        "text": "Compare the trial batch with similar returns prepared in-house. Track active review minutes per return, files accepted on first review, material corrections, and time from complete intake to draft delivery. If the first two files come back with the same review note, update the instructions before the rest of the batch moves.\n\nIf review time is lower and the workpapers hold up under review, send a second batch with a similar mix. Then decide which return types you’re comfortable adding. See what [Accentra’s outsourced tax preparation team](https://www.accentraaccounting.com/services/tax-preparation) can prepare and what your firm gets back for review.\n\nIf you plan to expand beyond individual returns, compare the [scope by return type](https://www.accentraaccounting.com/blogs/outsourcing-tax-preparation-in-us) before adding entities."
       }
     ],
     "related": [
@@ -526,7 +846,7 @@
       "/blogs"
     ],
     "answer": "Send five to ten complete Form 1040 files before committing busy-season volume. Ask the preparer to return the draft, referenced workpapers, and an open-items log. Your firm handles final review, signing, filing, and client communication. Before sharing any taxpayer information, have the person responsible for your firm’s privacy procedures approve the files and how they’ll be shared.",
-    "dateModified": "2026-12-09",
+    "dateModified": "2026-12-15",
     "thumbAlt": "Paper tax forms and a calculator on a green desk",
     "photoCredit": {
       "name": "Nataliya Vaitkevich",
@@ -555,7 +875,7 @@
       },
       {
         "title": "Send one organized review package",
-        "text": "Group the draft, trial balance tie-outs, partner activity and open items in the order your reviewers use. Mark items that can be reviewed now and items blocked by an unresolved fact. Open the package from the reviewer’s account before delivery to check that links and permissions work.\n\nAfter review, carry any standing decisions into the next year’s firm-approved instructions. Keep temporary assumptions and one-off client responses with the current file."
+        "text": "Group the draft, trial balance tie-outs, partner activity and open items in the order your reviewers use. Mark items that can be reviewed now and items blocked by an unresolved fact. Open the package from the reviewer’s account before delivery to check that links and permissions work.\n\nAfter review, carry any standing decisions into the next year’s firm-approved instructions. Keep temporary assumptions and one-off client responses with the current file.\n\nFor firms using UltraTax CS, include a [diagnostic review log](https://www.accentraaccounting.com/blogs/ultratax-cs-outsourced-tax-preparation) with the partner schedules."
       }
     ],
     "related": [
@@ -564,7 +884,7 @@
       "/blogs"
     ],
     "answer": "Hand off one dated trial balance, a partner activity schedule, the current agreement and approved allocation instructions, and an issue log. Mark missing records and decisions for the engagement team before releasing the draft for final review.",
-    "dateModified": "2026-12-02"
+    "dateModified": "2026-12-15"
   },
   {
     "path": "blogs/1120s-tax-workpapers-review-checklist",
@@ -587,7 +907,7 @@
       },
       {
         "title": "Define what review-ready means",
-        "text": "Have the preparer deliver the draft, tie-outs, open issues, and relevant software diagnostics. Give each issue an owner and label any item that blocks final review. Update the schedules and issue log together after each revision so the draft and the supporting file describe the same figures.\n\nAsk the first reviewer where they looked twice for the same information. Reorder the checklists and references around that answer before handing off another batch."
+        "text": "Have the preparer deliver the draft, tie-outs, open issues, and relevant software diagnostics. Give each issue an owner and label any item that blocks final review. Update the schedules and issue log together after each revision so the draft and the supporting file describe the same figures.\n\nAsk the first reviewer where they looked twice for the same information. Reorder the checklists and references around that answer before handing off another batch.\n\nIf you use Drake Tax Desktop, include the [EF Message and notes check](https://www.accentraaccounting.com/blogs/drake-tax-outsourced-preparation) with the revised schedules."
       }
     ],
     "related": [
@@ -596,7 +916,7 @@
       "/blogs"
     ],
     "answer": "For a Form 1120-S review, start with the agreed trial balance, a reconciliation of draft adjustments, and supporting schedules for shareholder activity. Make it easy for the reviewer to trace draft figures to the workpapers and see which questions still need a decision.",
-    "dateModified": "2026-12-05",
+    "dateModified": "2026-12-15",
     "thumbAlt": "Colleagues reviewing financial paperwork at a desk with a calculator",
     "photoCredit": {
       "name": "Mikhail Nilov",
@@ -616,7 +936,7 @@
       },
       {
         "title": "Release work in reviewable batches",
-        "text": "Assign each batch to someone before asking the preparers to release it. Set a cutoff for when the next batch is accepted. When the queue is full, use prep time to finish source indexing, clear issues, or fix repeat review notes rather than creating more drafts that will sit.\n\nUse a simple queue with four working states: ready to prepare, in preparation, ready for review, and back for corrections. Mark blocked files with a reason and an owner so they can be excluded from the ready totals."
+        "text": "Assign each batch to someone before asking the preparers to release it. Set a cutoff for when the next batch is accepted. When the queue is full, use prep time to finish source indexing, clear issues, or fix repeat review notes rather than creating more drafts that will sit.\n\nUse a simple queue with four working states: ready to prepare, in preparation, ready for review, and back for corrections. Mark blocked files with a reason and an owner so they can be excluded from the ready totals.\n\nFor a single reviewer, try this [small firm release schedule](https://www.accentraaccounting.com/blogs/small-cpa-firm-tax-outsourcing) before adding more preparers."
       },
       {
         "title": "Separate corrections from judgment calls",
@@ -658,7 +978,7 @@
       },
       {
         "title": "Make the bridge repeatable",
-        "text": "Have bookkeeping hand over the accepted balance and support. Have tax own its mappings and document proposed adjustments in the review package. If tax identifies a posting that should go back to the books, route it through the agreed approval process and record whether it was posted.\n\nOn the next client, reuse the schedule index and handoff note. Track which accounts produced the most follow-up so those balances get extra attention in the next monthly close."
+        "text": "Have bookkeeping hand over the accepted balance and support. Have tax own its mappings and document proposed adjustments in the review package. If tax identifies a posting that should go back to the books, route it through the agreed approval process and record whether it was posted.\n\nOn the next client, reuse the schedule index and handoff note. Track which accounts produced the most follow-up so those balances get extra attention in the next monthly close.\n\nWhen a provider takes over from here, agree on the [tax preparation deliverables](https://www.accentraaccounting.com/services/tax-preparation) for each entity."
       }
     ],
     "related": [
@@ -667,7 +987,7 @@
       "/blogs"
     ],
     "answer": "Give the tax team a dated, accepted trial balance with reconciliations, supporting schedules, and an issue log. Identify which open items block reliance on a balance and who will resolve them.",
-    "dateModified": "2026-12-02"
+    "dateModified": "2026-12-15"
   },
   {
     "path": "blogs/ecommerce-payout-reconciliation",
@@ -996,7 +1316,7 @@
     "sections": [
       {
         "title": "Scope the preparation role",
-        "text": "Confirm the return types, software and complexity involved before assigning work. The engagement should distinguish preparation tasks from technical decisions, review, signing and filing authority."
+        "text": "Confirm the return types, software and complexity involved before assigning work. The engagement should distinguish preparation tasks from technical decisions, review, signing and filing authority.\n\nUse this [45-minute tax preparer work sample](https://www.accentraaccounting.com/blogs/hire-offshore-tax-preparer) to agree on what a strong draft looks like."
       },
       {
         "title": "Make document readiness visible",
@@ -1017,7 +1337,8 @@
       "/engagement-model"
     ],
     "headline": "More preparation capacity for your firm’s tax workflow.",
-    "cta": "Discuss this role"
+    "cta": "Discuss this role",
+    "dateModified": "2026-12-15"
   },
   {
     "path": "services/hire-dedicated-ap-specialist",
@@ -1423,7 +1744,7 @@
       },
       {
         "title": "Give reviewers a decision log",
-        "text": "Capture unresolved points with a reference to the source document, the question and the preparer’s notes. Keep technical conclusions with the qualified professional responsible for them. A scattered message history makes it harder to see which assumptions remain unresolved."
+        "text": "Capture unresolved points with a reference to the source document, the question and the preparer’s notes. Keep technical conclusions with the qualified professional responsible for them. A scattered message history makes it harder to see which assumptions remain unresolved.\n\nSet out [who contacts the client](https://www.accentraaccounting.com/blogs/white-label-tax-preparation-services) before an internal question turns into a document request."
       },
       {
         "title": "Make status labels meaningful",
@@ -1653,7 +1974,7 @@
       },
       {
         "title": "Buy capacity that matches how the work arrives",
-        "text": "For a seasonal hire, price paid hours, onboarding, software, and supervision. For per-return outsourcing, quote the same return mix and ask how late records and corrections are billed. For a dedicated preparer, ask how many scheduled hours are included and what happens when the queue is light or spikes. Compare the total across all four weeks and check that each model can handle the busiest one."
+        "text": "For a seasonal hire, price paid hours, onboarding, software, and supervision. For per-return outsourcing, quote the same return mix and ask how late records and corrections are billed. For a dedicated preparer, ask how many scheduled hours are included and what happens when the queue is light or spikes. Compare the total across all four weeks and check that each model can handle the busiest one.\n\nTranslate the weekly plan into a [seasonal outsourcing budget](https://www.accentraaccounting.com/blogs/tax-preparation-outsourcing-budget-2027) and check how much [review time the firm recovers](https://www.accentraaccounting.com/blogs/outsourcing-tax-preparation-in-us)."
       }
     ],
     "related": [
