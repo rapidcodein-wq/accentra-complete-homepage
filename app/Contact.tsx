@@ -7,6 +7,18 @@ import styles from "./Contact.module.css";
 const email = "hello@accentraaccounting.com";
 const undecided = "Let’s explore the options";
 
+function consultationSource() {
+  let page = '';
+  try {
+    const referrer = new URL(document.referrer);
+    if (referrer.origin === window.location.origin) page = referrer.pathname;
+  } catch { /* No referrer available. */ }
+  return {
+    page: page.slice(0, 160),
+    popup: new URLSearchParams(window.location.search).get('via') === 'tax-popup'
+  };
+}
+
 export default function Contact() {
   const [service, setService] = useState("");
   const [busy, setBusy] = useState(false);
@@ -38,7 +50,7 @@ export default function Contact() {
       const response = await fetch("/api/consultations", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ ...fields, consent: fields.consent === "on" }),
+        body: JSON.stringify({ ...fields, source: consultationSource(), consent: fields.consent === "on" }),
       });
       const result = await response.json() as { id?: string; error?: string };
       if (!response.ok || !result.id) {

@@ -75,3 +75,18 @@
   .intro p { font-size: 16px; max-width: none; }
   .byline { font-size: 14px; padding-block: 16px; }
 }
+
+.profile {display:flex; align-items:center; gap:14px; scroll-margin-top:110px;}
+.profile p {margin:0; line-height:1.55; font-size:15px;}
+.avatar {flex:none; width:54px; height:54px; border-radius:50%; background: url('/images/authors.webp') left center / 200% 100% no-repeat;}
+.avatar[data-author="hannah"] {background-position:right center;}
+.profiles {display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%, 340px),1fr)); gap:22px; margin:24px 0 64px;}
+.profiles .profile {background:var(--pale); border-radius:16px; padding:22px;}
+.profiles .avatar {width:76px;height:76px;}
+.profiles h3 {margin:0 0 6px;}
+@media(max-width:650px) {
+  .profile p {font-size:13px;}
+  .profile {gap:10px;}
+  .avatar {width:44px;height:44px;}
+  .byline p time {white-space:nowrap;}
+}

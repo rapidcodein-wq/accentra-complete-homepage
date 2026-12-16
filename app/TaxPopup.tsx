@@ -4,8 +4,8 @@ import { usePathname } from "next/navigation";
 import { useEffect, useRef } from "react";
 import styles from "./TaxPopup.module.css";
 
-const delayMs = 20_000;
-const seenKey = "accentra:tax-offer-seen";
+const delayMs = 10_000;
+
 
 export default function TaxPopup() {
   const pathname = usePathname();
@@ -29,30 +29,17 @@ export default function TaxPopup() {
     const stop = () => {
       window.clearTimeout(timer);
       document.removeEventListener("visibilitychange", onVisibilityChange);
-      window.removeEventListener("scroll", onScroll);
     };
 
     const show = () => {
       if (document.hidden) return;
       stop();
       if (document.querySelector("dialog[open]")) return;
-      try {
-        if (sessionStorage.getItem(seenKey)) return;
-        sessionStorage.setItem(seenKey, "1");
-      } catch {
-        // Avoid repeated prompts when session storage is unavailable.
-        return;
-      }
       if (window.matchMedia("(max-width: 650px), (max-height: 400px)").matches) {
         popup.show();
       } else {
         popup.showModal();
       }
-    };
-
-    const onScroll = () => {
-      const distance = document.documentElement.scrollHeight - window.innerHeight;
-      if (distance > 0 && window.scrollY >= distance / 2) show();
     };
 
     const resume = () => {
@@ -66,13 +53,19 @@ export default function TaxPopup() {
       else resume();
     };
 
-    const close = () => popup.close();
+    const close = () => { stop(); popup.close(); };
+    const restore = (event: PageTransitionEvent) => {
+      if (!event.persisted) return;
+      remaining = delayMs;
+      document.addEventListener("visibilitychange", onVisibilityChange);
+      resume();
+    };
+    window.addEventListener("pageshow", restore);
     document.addEventListener("visibilitychange", onVisibilityChange);
-    window.addEventListener("scroll", onScroll, { passive: true });
     window.addEventListener("pagehide", close);
     resume();
     return () => {
-      stop();
+      window.removeEventListener("pageshow", restore);
       window.removeEventListener("pagehide", close);
       close();
     };
@@ -90,7 +83,7 @@ export default function TaxPopup() {
         if (event.target === event.currentTarget) event.currentTarget.close();
       }}
     >
-      <a className={styles.promo} href="/contact?service=Tax%20Preparation">
+      <a className={styles.promo} href="/contact?service=Tax%20Preparation&via=tax-popup">
         <div className={styles.copy}>
           <span className={styles.label}>ACCENTRA ACCOUNTING</span>
           <h2 id="tax-promo-title">
@@ -121,3 +114,4 @@ export default function TaxPopup() {
     </dialog>
   );
 }
+

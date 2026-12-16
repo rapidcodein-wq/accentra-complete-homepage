@@ -29,7 +29,8 @@
       "/services/tax-preparation",
       "/blogs/offshore-vs-onshore-tax-preparation",
       "/blogs/section-7216-tax-preparation-outsourcing"
-    ]
+    ],
+    "author": "craig"
   },
   {
     "path": "blogs/offshore-vs-onshore-tax-preparation",
@@ -61,7 +62,8 @@
       "/services/tax-preparation",
       "/blogs/outsourcing-tax-preparation-to-india",
       "/blogs/choosing-outsourced-tax"
-    ]
+    ],
+    "author": "craig"
   },
   {
     "path": "blogs/white-label-tax-preparation-services",
@@ -93,7 +95,8 @@
       "/services/tax-preparation",
       "/blogs/tax-preparation-handoff",
       "/blogs/section-7216-tax-preparation-outsourcing"
-    ]
+    ],
+    "author": "craig"
   },
   {
     "path": "blogs/hire-offshore-tax-preparer",
@@ -125,7 +128,8 @@
       "/services/hire-dedicated-tax-preparer",
       "/blogs/choosing-outsourced-tax",
       "/blogs/outsource-1040-tax-preparation-pilot"
-    ]
+    ],
+    "author": "craig"
   },
   {
     "path": "blogs/tax-preparation-outsourcing-budget-2027",
@@ -157,7 +161,8 @@
       "/blogs/tax-preparation-outsourcing-cost",
       "/services/tax-preparation",
       "/blogs/tax-return-review-queue-cpa-firms"
-    ]
+    ],
+    "author": "craig"
   },
   {
     "path": "blogs/ultratax-cs-outsourced-tax-preparation",
@@ -189,7 +194,8 @@
       "/services/tax-preparation",
       "/blogs/drake-tax-outsourced-preparation",
       "/blogs/tax-preparation-handoff"
-    ]
+    ],
+    "author": "hannah"
   },
   {
     "path": "blogs/drake-tax-outsourced-preparation",
@@ -221,7 +227,8 @@
       "/services/tax-preparation",
       "/blogs/ultratax-cs-outsourced-tax-preparation",
       "/blogs/tax-document-collection-checklist-cpa-firms"
-    ]
+    ],
+    "author": "hannah"
   },
   {
     "path": "blogs/section-7216-tax-preparation-outsourcing",
@@ -253,7 +260,8 @@
       "/blogs/outsourcing-tax-preparation-to-india",
       "/blogs/tax-preparation-outsourcing-risks",
       "/services/tax-preparation"
-    ]
+    ],
+    "author": "hannah"
   },
   {
     "path": "blogs/small-cpa-firm-tax-outsourcing",
@@ -285,7 +293,8 @@
       "/services/tax-preparation",
       "/blogs/outsourcing-tax-preparation-in-us",
       "/blogs/outsource-1040-tax-preparation-pilot"
-    ]
+    ],
+    "author": "craig"
   },
   {
     "path": "blogs/tax-preparation-outsourcing-risks",
@@ -317,7 +326,8 @@
       "/services/tax-preparation",
       "/blogs/section-7216-tax-preparation-outsourcing",
       "/blogs/choosing-outsourced-tax"
-    ]
+    ],
+    "author": "craig"
   },
   {
     "path": "blogs/outsourcing-tax-preparation-in-us",
@@ -364,7 +374,8 @@
       "/blogs/tax-document-collection-checklist-cpa-firms",
       "/blogs/seasonal-tax-preparer-vs-outsourcing",
       "/blogs/tax-extension-season-outsourcing"
-    ]
+    ],
+    "author": "craig"
   },
   {
     "path": "blogs/tax-document-collection-checklist-cpa-firms",
@@ -400,7 +411,8 @@
       "/services/tax-preparation",
       "/blogs/tax-preparation-handoff",
       "/blogs/seasonal-tax-preparer-vs-outsourcing"
-    ]
+    ],
+    "author": "hannah"
   },
   {
     "path": "blogs/tax-extension-season-outsourcing",
@@ -436,7 +448,8 @@
       "/services/tax-preparation",
       "/blogs/tax-return-review-queue-cpa-firms",
       "/blogs/seasonal-tax-preparer-vs-outsourcing"
-    ]
+    ],
+    "author": "hannah"
   },
   {
     "path": "blogs/seasonal-tax-preparer-vs-outsourcing",
@@ -472,7 +485,8 @@
       "/services/tax-preparation",
       "/blogs/tax-season-capacity-planning",
       "/services/hire-dedicated-tax-preparer"
-    ]
+    ],
+    "author": "craig"
   },
   {
     "path": "blogs/white-label-bookkeeping-for-cpa-firms",
@@ -509,7 +523,8 @@
       "/blogs/white-label-client-communication",
       "/blogs/outsourced-bookkeeping-cost-comparison",
       "/blogs/bookkeeping-outsourcing-pilot"
-    ]
+    ],
+    "author": "craig"
   },
   {
     "path": "blogs/outsource-bookkeeping-to-india",
@@ -547,7 +562,8 @@
       "/blogs/time-zone-accounting-handoff",
       "/blogs/bookkeeping-outsourcing-pilot",
       "/blogs/outsourced-bookkeeping-cost-comparison"
-    ]
+    ],
+    "author": "craig"
   },
   {
     "path": "blogs/outsourced-client-accounting-services-for-cpa-firms",
@@ -590,7 +606,8 @@
       "/blogs/outsourcing-accounting-in-the-us",
       "/blogs/outsourced-bookkeeping-cost-comparison"
     ],
-    "dateModified": "2026-12-10"
+    "dateModified": "2026-12-10",
+    "author": "craig"
   },
   {
     "path": "blogs/tax-preparation-outsourcing-cost",
@@ -634,7 +651,8 @@
       "/blogs/tax-season-capacity-planning",
       "/blogs/outsourcing-accounting-in-the-us"
     ],
-    "dateModified": "2026-12-15"
+    "dateModified": "2026-12-15",
+    "author": "craig"
   },
   {
     "path": "blogs/outsourcing-accounting-in-the-us",
@@ -676,7 +694,8 @@
       "/services/tax-preparation",
       "/how-it-works"
     ],
-    "dateModified": "2026-12-09"
+    "dateModified": "2026-12-09",
+    "author": "craig"
   },
   {
     "path": "blogs/choosing-outsourced-bookkeeping",
@@ -722,7 +741,8 @@
     "photoCredit": {
       "name": "Mikhail Nilov",
       "url": "https://www.pexels.com/photo/a-person-working-on-the-documents-using-a-calculator-8297220/"
-    }
+    },
+    "author": "craig"
   },
   {
     "path": "blogs/choosing-outsourced-tax",
@@ -778,7 +798,8 @@
     "photoCredit": {
       "name": "Tima Miroshnichenko",
       "url": "https://www.pexels.com/photo/an-accountant-s-workspace-6694492/"
-    }
+    },
+    "author": "craig"
   },
   {
     "path": "blogs/choosing-outsourced-accounting",
@@ -817,7 +838,8 @@
       "/services/accounting-bookkeeping"
     ],
     "seoTitle": "How to Outsource Accounting for US CPA Firms",
-    "dateModified": "2026-12-09"
+    "dateModified": "2026-12-09",
+    "author": "craig"
   },
   {
     "path": "blogs/outsource-1040-tax-preparation-pilot",
@@ -852,7 +874,9 @@
       "name": "Nataliya Vaitkevich",
       "url": "https://www.pexels.com/photo/tax-documents-on-the-table-6863184/"
     },
-    "seoTitle": "Outsourced 1040 Tax Preparation for CPA Firms | Pilot Guide"
+    "seoTitle": "Outsourced 1040 Tax Preparation for CPA Firms | Pilot Guide",
+    "author": "hannah",
+    "datePublished": "2026-12-05"
   },
   {
     "path": "blogs/form-1065-workpaper-handoff-checklist",
@@ -884,7 +908,9 @@
       "/blogs"
     ],
     "answer": "Hand off one dated trial balance, a partner activity schedule, the current agreement and approved allocation instructions, and an issue log. Mark missing records and decisions for the engagement team before releasing the draft for final review.",
-    "dateModified": "2026-12-15"
+    "dateModified": "2026-12-15",
+    "author": "hannah",
+    "datePublished": "2026-12-05"
   },
   {
     "path": "blogs/1120s-tax-workpapers-review-checklist",
@@ -921,7 +947,9 @@
     "photoCredit": {
       "name": "Mikhail Nilov",
       "url": "https://www.pexels.com/photo/analyzing-a-document-over-a-wooden-table-6964077/"
-    }
+    },
+    "author": "hannah",
+    "datePublished": "2026-12-05"
   },
   {
     "path": "blogs/tax-return-review-queue-cpa-firms",
@@ -955,7 +983,9 @@
       "/blogs"
     ],
     "answer": "Estimate review time by return type, then release drafts in batches that fit the available reviewer hours. Track the oldest ready file and recurring corrections so additional preparation work doesn’t create a larger queue.",
-    "dateModified": "2026-12-15"
+    "dateModified": "2026-12-15",
+    "author": "hannah",
+    "datePublished": "2026-12-05"
   },
   {
     "path": "blogs/tax-ready-trial-balance-checklist",
@@ -987,7 +1017,9 @@
       "/blogs"
     ],
     "answer": "Give the tax team a dated, accepted trial balance with reconciliations, supporting schedules, and an issue log. Identify which open items block reliance on a balance and who will resolve them.",
-    "dateModified": "2026-12-15"
+    "dateModified": "2026-12-15",
+    "author": "hannah",
+    "datePublished": "2026-12-05"
   },
   {
     "path": "blogs/ecommerce-payout-reconciliation",
@@ -1017,7 +1049,10 @@
       "/services/bank-reconciliations",
       "/blogs"
     ],
-    "dateModified": "2026-12-02"
+    "dateModified": "2026-12-16",
+    "author": "hannah",
+    "datePublished": "2026-12-05",
+    "answer": "Match the bank deposit to its payout ID, then reconcile the gross sales, refunds, fees and reserves for that settlement. If the difference is $499, account for each part before recording an expense. Some of the money may still be with the processor."
   },
   {
     "path": "blogs/scope-bookkeeping-cleanup",
@@ -1047,7 +1082,10 @@
       "/services/accounting-bookkeeping",
       "/blogs"
     ],
-    "dateModified": "2026-12-02"
+    "dateModified": "2026-12-16",
+    "author": "hannah",
+    "datePublished": "2026-12-05",
+    "answer": "Start with the last reconciled month. Count outstanding accounts, duplicate transactions, missing statements and unresolved opening balances. Test one difficult month before quoting the full cleanup, and agree who will obtain missing records."
   },
   {
     "path": "blogs/inventory-count-cutoff",
@@ -1077,7 +1115,10 @@
       "/services/financial-reporting",
       "/blogs"
     ],
-    "dateModified": "2026-12-10"
+    "dateModified": "2026-12-16",
+    "author": "hannah",
+    "datePublished": "2026-12-05",
+    "answer": "Convert boxes and partial cartons into individual units, then check receipts and shipments around the count time. Keep a record of the last movement included in the count so the ledger and warehouse represent the same point in time."
   },
   {
     "path": "blogs/payroll-clearing-balance",
@@ -1107,7 +1148,10 @@
       "/services/bank-reconciliations",
       "/blogs"
     ],
-    "dateModified": "2026-12-10"
+    "dateModified": "2026-12-16",
+    "author": "hannah",
+    "datePublished": "2026-12-05",
+    "answer": "Match each open payroll entry to a payroll run, its funding withdrawal and the later bank settlement. Document the expected clearing date. Investigate amounts that remain after that date before posting an adjustment."
   },
   {
     "path": "blogs/restaurant-deposit-cutoff",
@@ -1128,7 +1172,11 @@
     "related": [
       "/services/bank-reconciliations",
       "/blogs"
-    ]
+    ],
+    "author": "hannah",
+    "datePublished": "2026-12-05",
+    "answer": "Reconcile each shift’s card sales to the processor batch, then trace the batch to the bank. List unsettled batches separately at month-end so the reviewer can see which deposits to check in the next statement.",
+    "dateModified": "2026-12-16"
   },
   {
     "path": "blogs/quickbooks-migration-checks",
@@ -1149,7 +1197,11 @@
     "related": [
       "/services/accounting-bookkeeping",
       "/blogs"
-    ]
+    ],
+    "author": "hannah",
+    "datePublished": "2026-12-05",
+    "answer": "Compare the opening balances and outstanding customer and supplier items in both systems at the same cutoff. Then test a payment against an older invoice and trace the result through the customer balance and bank reconciliation.",
+    "dateModified": "2026-12-16"
   },
   {
     "path": "blogs/contractor-job-cost-review",
@@ -1170,7 +1222,11 @@
     "related": [
       "/services/financial-reporting",
       "/blogs"
-    ]
+    ],
+    "author": "hannah",
+    "datePublished": "2026-12-05",
+    "answer": "Trace an unexpected margin change back to the largest movements in labor, materials and subcontractor costs. Check job codes, service dates and the supporting invoices before asking a project manager to explain a cost overrun.",
+    "dateModified": "2026-12-16"
   },
   {
     "path": "blogs/time-zone-accounting-handoff",
@@ -1191,7 +1247,11 @@
     "related": [
       "/services/offshore-staffing",
       "/blogs"
-    ]
+    ],
+    "author": "craig",
+    "datePublished": "2026-12-05",
+    "answer": "End the shift with a note that names the file, the last completed step, the decision needed and its owner. Give the next team a task it can complete while it waits for a reply. Include the deadline in both time zones.",
+    "dateModified": "2026-12-16"
   },
   {
     "path": "blogs/bookkeeper-backup-close",
@@ -1212,7 +1272,11 @@
     "related": [
       "/services/offshore-staffing",
       "/blogs"
-    ]
+    ],
+    "author": "hannah",
+    "datePublished": "2026-12-05",
+    "answer": "Ask the backup bookkeeper to complete one reconciliation using only the close instructions and approved access. Record where they need help, revise those steps and repeat the exercise before the primary bookkeeper takes leave.",
+    "dateModified": "2026-12-16"
   },
   {
     "path": "blogs/first-outsourced-close-review",
@@ -1243,7 +1307,10 @@
       "/services/white-label-accounting",
       "/blogs"
     ],
-    "dateModified": "2026-12-02"
+    "dateModified": "2026-12-16",
+    "author": "craig",
+    "datePublished": "2026-12-05",
+    "answer": "Choose one balance from the final report and trace it back to the supporting records. Add up the reviewer’s correction time and count questions still open at delivery. Use the findings to decide what must change before adding another client."
   },
   {
     "path": "services/hire-dedicated-accountant",
@@ -1730,7 +1797,11 @@
       "/services/accounting-bookkeeping",
       "/resources/offshore-onboarding-checklist"
     ],
-    "thumb": "/images/editorial/scope.webp"
+    "thumb": "/images/editorial/scope.webp",
+    "author": "craig",
+    "datePublished": "2026-12-05",
+    "answer": "Write down what the outside team receives, what it must return and who approves the work. Include the cutoff, the exception process and one example of a request that would require a separate quote.",
+    "dateModified": "2026-12-16"
   },
   {
     "path": "blogs/tax-preparation-handoff",
@@ -1772,7 +1843,9 @@
     ],
     "thumb": "/images/editorial/handoff.webp",
     "answer": "Hand tax reviewers one indexed package with the draft, supporting documents, and open questions. Label which questions need client information and which need a decision from the firm.",
-    "dateModified": "2026-12-15"
+    "dateModified": "2026-12-15",
+    "author": "hannah",
+    "datePublished": "2026-12-05"
   },
   {
     "path": "blogs/accounting-team-access",
@@ -1806,7 +1879,11 @@
       "/how-it-works",
       "/resources/offshore-onboarding-checklist"
     ],
-    "thumb": "/images/editorial/access.webp"
+    "thumb": "/images/editorial/access.webp",
+    "author": "craig",
+    "datePublished": "2026-12-05",
+    "answer": "Give each team member an individual account limited to the clients and tasks assigned. Test permissions with a sample file, document who can approve changes and assign someone to remove access when the work ends.",
+    "dateModified": "2026-12-16"
   },
   {
     "path": "blogs",
@@ -1879,7 +1956,7 @@
       },
       {
         "title": "Decide whether to expand",
-        "text": "Record reviewer minutes, reopened items and questions that arrived too late. If a reviewer spends an hour correcting merchant fees, inspect the settlement instructions before adding another file. Expand once your reviewer can trace the work and explain what an additional file would require."
+        "text": "Record reviewer minutes, reopened items and questions that arrived too late. If a reviewer spends an hour correcting merchant fees, inspect the settlement instructions before adding another file. Expand once your reviewer can trace the work and explain what an additional file would require.\n\nFor example, if one pilot close used 45 of the 90 minutes a senior has available, adding two more similar files would exceed the review window. Use the [first close review checklist](https://www.accentraaccounting.com/blogs/first-outsourced-close-review) to decide which corrections could be prevented next month."
       }
     ],
     "related": [
@@ -1890,7 +1967,9 @@
     ],
     "thumb": "/images/blog/bookkeeping-outsourcing-pilot.webp",
     "answer": "Test outsourced bookkeeping on one client and one full reporting period. Judge the reconciliations, supporting schedules, open items, and your reviewer’s time before adding more clients.",
-    "dateModified": "2026-12-02"
+    "dateModified": "2026-12-16",
+    "author": "craig",
+    "datePublished": "2026-12-05"
   },
   {
     "path": "blogs/month-end-close-checklist-cpa-firms",
@@ -1940,7 +2019,9 @@
     "photoCredit": {
       "name": "Tima Miroshnichenko",
       "url": "https://www.pexels.com/photo/banknotes-and-calculator-on-table-6694543/"
-    }
+    },
+    "author": "hannah",
+    "datePublished": "2026-12-05"
   },
   {
     "path": "blogs/tax-season-capacity-planning",
@@ -1987,7 +2068,10 @@
       "/blogs"
     ],
     "thumb": "/images/blog/tax-season-capacity-planning.webp",
-    "dateModified": "2026-12-15"
+    "dateModified": "2026-12-16",
+    "author": "craig",
+    "datePublished": "2026-12-05",
+    "answer": "Count the returns ready to start each week and estimate the hours needed for preparation and review separately. Compare seasonal hiring, per-return support and a dedicated preparer against the busiest week your reviewers can handle."
   },
   {
     "path": "blogs/outsourced-bookkeeping-cost-comparison",
@@ -2019,7 +2103,9 @@
     "thumb": "/images/blog/outsourced-bookkeeping-cost-comparison.webp",
     "answer": "In the illustrative 20-client example below, outsourced bookkeeping costs $116.25 per accepted monthly close on a per-client quote and $130 on an hourly quote. Both totals include provider fees, software costs where applicable, and your firm’s review time. Track setup and cleanup separately when comparing quotes.",
     "dateModified": "2026-12-09",
-    "seoTitle": "Outsourced Bookkeeping Cost for CPA Firms"
+    "seoTitle": "Outsourced Bookkeeping Cost for CPA Firms",
+    "author": "craig",
+    "datePublished": "2026-12-05"
   },
   {
     "path": "blogs/accounts-payable-outsourcing-controls",
@@ -2052,7 +2138,9 @@
     "photoCredit": {
       "name": "Kampus Production",
       "url": "https://www.pexels.com/photo/couple-looking-at-a-document-7477713/"
-    }
+    },
+    "author": "hannah",
+    "datePublished": "2026-12-05"
   },
   {
     "path": "blogs/accounts-receivable-aging-review",
@@ -2080,7 +2168,9 @@
     ],
     "thumb": "/images/blog/accounts-receivable-aging-review.webp",
     "answer": "Review accounts receivable aging as of a fixed date. Tie the report to the general ledger and flag unapplied payments, disputed invoices, and older balances separately. Give each item an owner and a next action.",
-    "dateModified": "2026-12-05"
+    "dateModified": "2026-12-05",
+    "author": "hannah",
+    "datePublished": "2026-12-05"
   },
   {
     "path": "blogs/bank-reconciliation-outstanding-items",
@@ -2112,7 +2202,9 @@
     ],
     "thumb": "/images/blog/bank-reconciliation-outstanding-items.webp",
     "answer": "Reconciling items are differences between the bank statement and the cash ledger. Some, such as deposits in transit and outstanding checks, are timing differences. Others, such as a bank fee missing from the ledger, need a book entry after review.",
-    "dateModified": "2026-12-09"
+    "dateModified": "2026-12-09",
+    "author": "hannah",
+    "datePublished": "2026-12-05"
   },
   {
     "path": "blogs/white-label-client-communication",
@@ -2138,7 +2230,11 @@
       "/blogs/bookkeeping-outsourcing-pilot",
       "/blogs"
     ],
-    "thumb": "/images/blog/white-label-client-communication.webp"
+    "thumb": "/images/blog/white-label-client-communication.webp",
+    "author": "craig",
+    "datePublished": "2026-12-05",
+    "answer": "Choose one person at the firm to contact clients. The preparation team records missing items in a shared log, the firm sends one request and the assigned preparer checks the response before closing the item.",
+    "dateModified": "2026-12-16"
   },
   {
     "path": "blogs/audit-support-pbc-tracker",
@@ -2164,7 +2260,11 @@
       "/blogs/month-end-close-checklist-cpa-firms",
       "/blogs"
     ],
-    "thumb": "/images/blog/audit-support-pbc-tracker.webp"
+    "thumb": "/images/blog/audit-support-pbc-tracker.webp",
+    "author": "hannah",
+    "datePublished": "2026-12-05",
+    "answer": "Give each audit request a unique number, a responsible person, a due date and a link to the current evidence. Track delivery and auditor acceptance separately so the team can spot requests that still need a response.",
+    "dateModified": "2026-12-16"
   },
   {
     "path": "blogs/offshore-accountant-interview",
@@ -2190,6 +2290,10 @@
       "/blogs/bookkeeping-outsourcing-pilot",
       "/blogs"
     ],
-    "thumb": "/images/blog/choosing-outsourced-bookkeeping.webp"
+    "thumb": "/images/blog/choosing-outsourced-bookkeeping.webp",
+    "author": "craig",
+    "datePublished": "2026-12-05",
+    "answer": "Give every candidate the same fictional reconciliation with a missing document and a conflicting entry. Ask them to explain the difference and write a reviewer note. Score the evidence, the proposed next step and the clarity of the handoff.",
+    "dateModified": "2026-12-16"
   }
 ]

@@ -1,9 +1,12 @@
 import { saveConsultation } from '@/db/save-consultation';
 import { z } from 'zod';
 import { after } from 'next/server';
+import { allPaths } from '../../seo';
 import { services } from '../../data';
 export const runtime = 'nodejs';
-const schema=z.object({name:z.string().trim().min(2).max(120),email:z.string().trim().email().max(200),firm:z.string().trim().min(1).max(200),service:z.string().refine(v=>[...services.map(s=>s.name),'Let’s explore the options'].includes(v)),message:z.string().max(3000).default(''),consent:z.literal(true),website:z.string().max(0).optional()});
+const schema=z.object({
+ source: z.object({page:z.string().max(160),popup:z.boolean()}).optional().catch(undefined),
+ name:z.string().trim().min(2).max(120),email:z.string().trim().email().max(200),firm:z.string().trim().min(1).max(200),service:z.string().refine(v=>[...services.map(s=>s.name),'Let’s explore the options'].includes(v)),message:z.string().max(3000).default(''),consent:z.literal(true),website:z.string().max(0).optional()});
 async function notifyConsultation(id: string, webhook: string) {
   try {
     const response = await fetch(webhook, {
@@ -32,6 +35,10 @@ export async function POST(req:Request){
  const id=crypto.randomUUID();
  const saved=await saveConsultation({id,name,email:email.toLowerCase(),firm,service,message});
  if(!saved)return Response.json({error:'You’ve already sent several requests. Please try again later.'},{status:429});
+ // Only count a confirmed save. Never log form fields, full URLs or arbitrary paths.
+ const source = parsed.data.source;
+ const page = allPaths.find(path => '/' + path === source?.page);
+ console.info(JSON.stringify({event:'consultation_saved', page:page === undefined ? 'unknown' : '/' + page, popup:source?.popup === true}));
  const webhook = process.env.CONSULTATION_ALERT_WEBHOOK_URL;
  if (webhook) after(() => notifyConsultation(id, webhook));
  return Response.json({id},{status:201,headers:{'Cache-Control':'no-store'}});

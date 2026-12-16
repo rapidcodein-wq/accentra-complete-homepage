@@ -13,7 +13,7 @@ export default function ClientExperience() {
             <div><dt>Clients supported by our team</dt><dd>67</dd></div>
             <div><dt>Accentra founded</dt><dd>2021</dd></div>
           </dl>
-          <a className="textlink" href="/about">Meet Accentra Partners</a>
+          <a className="textlink" href="/about">Meet Accentra Accounting</a>
         </div>
         <figure>
           <img src="/images/editorial/accounting-experience.webp" width="1200" height="675" alt="Colleagues reviewing printed charts around a table" loading="lazy" />
