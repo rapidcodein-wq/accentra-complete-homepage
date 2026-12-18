@@ -115,7 +115,7 @@ export default function HomeHero() {
             <p>When month-end runs into tax season, we handle bookkeeping, reconciliations, and draft returns in your firm’s workflow. You keep the client relationship and final review.</p>
             <aside>Start with <strong>one client close or one tax prep batch.</strong></aside>
             <div className="hero-actions">
-              <a className="button" href="/contact">Schedule a Consultation</a>
+              <a className="button" href="/book-a-meeting">Schedule a Consultation</a>
               <a className="model-link" href="/engagement-model">See how we work</a>
             </div>
           </div>
