@@ -1,0 +1,2 @@
+export const metadata={title:'Book a discovery call',description:'Schedule a complimentary 30-minute conversation with Accentra Accounting.',alternates:{canonical:'https://www.accentraaccounting.com/book-a-meeting'}};
+export default function BookingPage(){return <iframe title="Book an Accentra Accounting discovery call" src="/discovery/index.html" style={{display:'block',border:0,width:'100%',height:'100dvh'}}/>}
