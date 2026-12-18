@@ -27,3 +27,10 @@ test('customer management links cannot escape Zoho',()=>{
  assert.ok(safeZohoLink('https://accentra.zohobookings.in/#/customer/example'));
  for(const value of ['javascript:alert(1)','https://evil.com','https://zoho.in.evil.com','https://user:pass@zoho.in'])assert.equal(safeZohoLink(value),null);
 });
+import {seal,unseal} from '../lib/discovery/vault.mjs';
+test('private grant storage binds ciphertext to the same Zoho client',()=>{
+ const value=seal('private-example','secret','client');
+ assert.equal(unseal(value,'secret','client'),'private-example');
+ assert.throws(()=>unseal(value,'secret','other'));
+ assert.throws(()=>unseal(value,'incorrect','client'));
+});
