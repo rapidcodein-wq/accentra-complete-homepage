@@ -18,7 +18,7 @@ export async function POST(req:Request){
   const code=String((await req.formData()).get('grant'));
   if(!/^1000\.[A-Za-z0-9._-]{15,500}$/.test(code))return html('Invalid grant format.');
   const r=await fetch('https://accounts.zoho.in/oauth/v2/token',{method:'POST',redirect:'error',cache:'no-store',body:new URLSearchParams({grant_type:'authorization_code',code,client_id:id,client_secret:secret}),signal:AbortSignal.timeout(12000)});
-  const d=await r.json();
+  const d=await r.json() as {refresh_token?:string,access_token?:string,api_domain?:string};
   if(!r.ok||!d.refresh_token||!d.access_token||d.api_domain!=='https://www.zohoapis.in')return html('Exchange declined.');
   const envelope=seal(d.refresh_token,secret,id);
   return html('<label>Encrypted Vercel value <input readonly id="sealed" value="'+envelope+'"></label>');
