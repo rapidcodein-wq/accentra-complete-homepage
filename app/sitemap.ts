@@ -8,7 +8,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
       .map(({ path, datePublished, dateModified }) => [path, dateModified ?? datePublished]),
   );
 
-  return [...new Set(allPaths)].filter(path => !isNoindex(path)).map(path => {
+  return [...new Set([...allPaths, 'book-a-meeting'])].filter(path => !isNoindex(path)).map(path => {
     const lastModified = articleDates.get(path);
     return {
       url: new URL('/' + path, origin).href,

@@ -9,3 +9,9 @@ CREATE TABLE IF NOT EXISTS discovery_budget (day TEXT PRIMARY KEY, calls INTEGER
 CREATE TABLE IF NOT EXISTS discovery_rate (key TEXT PRIMARY KEY, count INTEGER NOT NULL DEFAULT 0);
 -- An ambiguous booking keeps the host lock until an operator reconciles it against Zoho.
 -- Never delete an ambiguous lock without checking whether Zoho created the appointment.
+
+-- Hourly abuse-control counters with explicit expiry buckets for maintenance.
+CREATE TABLE IF NOT EXISTS discovery_rate_windows (
+ scope TEXT NOT NULL, bucket INTEGER NOT NULL, actor TEXT NOT NULL,
+ count INTEGER NOT NULL DEFAULT 0, PRIMARY KEY(scope,bucket,actor)
+);

@@ -22,7 +22,41 @@ terms:{title:'Terms & Conditions',description:'Read the Accentra website terms, 
 export const allPaths=[...Object.keys(base),...services.map(s=>'services/'+s.slug),...articles.map(a=>'resources/'+a.slug),...expanded.map(p=>p.path)];
 export function pageInfo(path:string){const e=expanded.find(e=>e.path===path);if(e)return e;const s=services.find(s=>'services/'+s.slug===path);if(s)return{title:s.full,description:s.desc};const a=articles.find(a=>'resources/'+a.slug===path);if(a)return{title:a.title,description:a.desc};return base[path]||null;}
 export function isNoindex(path:string){return ['privacy','terms','do-not-sell-my-info'].includes(path)||!!expanded.find(e=>e.path===path)?.noindex;}
-export function metadataFor(path:string){const i=pageInfo(path);if(!i)return{};const url=origin+(path?'/'+path:'/');const page=expanded.find(p=>p.path===path);const thumb=page?.thumb;const image=origin+(thumb||'/images/office.webp');return{title:page?.seoTitle||i.title,description:i.description,alternates:{canonical:url},robots:{index:!isNoindex(path),follow:true},openGraph:{title:i.title+' | Accentra Accounting',description:i.description,url,type:path.startsWith('blogs/')?'article':'website',siteName:'Accentra Accounting',locale:'en_US',images:[{url:image,width:thumb?960:1200,height:thumb?540:800,alt:thumb?(page?.thumbAlt||i.title):'Illustrative office workspace'}]},twitter:{card:'summary_large_image',title:i.title+' | Accentra Accounting',description:i.description,images:[image]}};}
+const seoOverrides: Record<string, {title:string;description:string}> = {
+  "": {
+    "title": "Accounting Outsourcing Services for US CPA Firms | Accentra",
+    "description": "Outsource accounting, bookkeeping and tax preparation to Accentra. Flexible offshore support for US CPA firms, with bookkeeping from $12 per hour."
+  },
+  "services": {
+    "title": "CPA Outsourcing Services for US Accounting Firms",
+    "description": "Get white-label accounting, bookkeeping, tax preparation, AP/AR and reporting support. Choose project-based or dedicated offshore assistance for your CPA firm."
+  },
+  "services/tax-preparation": {
+    "title": "Tax Preparation Outsourcing for US CPA Firms",
+    "description": "Get tax preparation support for Forms 1040, 1065, 1120 and 1120-S. From $18/hour or $65 per straightforward 1040. Your firm reviews and files."
+  },
+  "services/accounting-bookkeeping": {
+    "title": "Outsourced Bookkeeping Services for CPA Firms",
+    "description": "Outsource client bookkeeping, bank reconciliations, AP/AR and month-end close to Accentra. White-label support for US CPA firms from $12/hour."
+  },
+  "services/offshore-staffing": {
+    "title": "Offshore Accounting Staff for US CPA Firms",
+    "description": "Add dedicated offshore bookkeepers, accountants and tax preparers to your US CPA firm. Work in your existing software with agreed review standards."
+  },
+  "services/white-label-accounting": {
+    "title": "White-Label Accounting Services for CPA Firms",
+    "description": "Get behind-the-scenes accounting support for your CPA firm, including bookkeeping, reporting and reconciliations. Keep your client relationships and review."
+  },
+  "services/hire-dedicated-tax-preparer": {
+    "title": "Hire a Dedicated Offshore Tax Preparer for CPA Firms",
+    "description": "Add tax preparation capacity for busy season. Work with an offshore preparer in your existing software and retain final review and filing control."
+  },
+  "blogs/outsourcing-tax-preparation-in-us": {
+    "title": "Tax Preparation Outsourcing for CPA Firms: How It Works",
+    "description": "See how US CPA firms can outsource tax preparation, organize a pilot batch and review completed workpapers before expanding capacity for busy season."
+  }
+};
+export function metadataFor(path:string){const i=pageInfo(path);if(!i)return{};const url=origin+(path?'/'+path:'/');const page=expanded.find(p=>p.path===path);const override=seoOverrides[path];const title=override?.title||page?.seoTitle||i.title;const description=override?.description||i.description;const socialTitle=title.endsWith(' | Accentra')?title:title+' | Accentra Accounting';const thumb=page?.thumb;const image=origin+(thumb||'/images/office.webp');return{title,description,alternates:{canonical:url},robots:{index:!isNoindex(path),follow:true},openGraph:{title:socialTitle,description,url,type:path.startsWith('blogs/')?'article':'website',siteName:'Accentra Accounting',locale:'en_US',images:[{url:image,width:thumb?960:1200,height:thumb?540:800,alt:thumb?(page?.thumbAlt||i.title):'Illustrative office workspace'}]},twitter:{card:'summary_large_image',title:socialTitle,description,images:[image]}};}
 export function breadcrumbs(path:string){const i=pageInfo(path);const parent=path.startsWith('services/')?'services':path.startsWith('blogs/')?'blogs':path.startsWith('resources/')?'resources':null;return[{name:'Home',url:'/'},...(parent?[{name:pageInfo(parent)!.title,url:'/'+parent}]:[]),...(path?[{name:i?.title||path,url:'/'+path}]:[])];}
 function personSchema(key: keyof typeof authors) {
   const person = authors[key];
