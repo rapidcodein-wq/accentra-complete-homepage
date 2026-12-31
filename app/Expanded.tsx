@@ -46,7 +46,7 @@ function ArticleBlock({text,tableCaption}:{text:string;tableCaption:string}){
     </table></div>;
   }
   // Only link known article routes and trusted reference publishers.
-  const parts=text.split(/\[([^\]]+)\]\((https:\/\/(?:www\.accentraaccounting\.com\/(?:blogs|services)\/[a-z0-9-]+|(?:www\.law\.cornell\.edu|www\.irs\.gov|kb\.drakesoftware\.com|www\.thomsonreuters\.com)\/[\w./-]+))\)/g);
+  const parts=text.split(/\[([^\]]+)\]\((https:\/\/(?:www\.accentraaccounting\.com\/(?:blogs|services)\/[a-z0-9-]+|(?:www\.law\.cornell\.edu|www\.irs\.gov|kb\.drakesoftware\.com|www\.thomsonreuters\.com|www\.wolterskluwer\.com|accountants\.intuit\.com|www\.fbi\.gov)\/[\w./-]+))\)/g);
   return <p>{parts.map((part,index)=>{
     if(index%3===1)return <a key={index} href={parts[index+1].replace('https://www.accentraaccounting.com/', '/')}>{part}</a>;
     if(index%3===0)return part;
@@ -69,11 +69,13 @@ export function AuthorProfiles() {
   </section>;
 }
 
+const brandedBlogThumbs = new Set(["blogs/tax-preparer-vs-tax-reviewer","blogs/dedicated-tax-preparer-cost-2027","blogs/white-label-tax-return-deliverables","blogs/cch-axcess-outsourced-tax-preparation","blogs/lacerte-outsourced-tax-preparation","blogs/dedicated-accountant-vs-hourly","blogs/missing-k1-tax-workflow","blogs/schedule-c-e-outsourcing","blogs/offshore-month-end-close-team","blogs/ap-vendor-payment-exceptions"]);
+
 function ArticleHero({ page }: { page: ExpandedPage }) {
   const person = page.author && authors[page.author];
   return (
     <>
-      <section className={page.path==='blogs/tax-preparer-vs-tax-reviewer' ? `${styles.hero} ${styles.staffingHero}` : styles.hero}>
+      <section className={brandedBlogThumbs.has(page.path) ? `${styles.hero} ${styles.staffingHero}` : styles.hero}>
         <img src={page.thumb} alt={page.thumbAlt ?? ''} fetchPriority="high" />
         <div className={`wrap ${styles.intro}`}>
           <nav aria-label="Breadcrumb" className="page-breadcrumbs">
