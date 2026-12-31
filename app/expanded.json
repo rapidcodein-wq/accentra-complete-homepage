@@ -1,5 +1,51 @@
 [
   {
+    "path": "blogs/tax-preparer-vs-tax-reviewer",
+    "title": "Tax Preparer vs. Tax Reviewer: Who Should Your CPA Firm Hire?",
+    "description": "Compare hiring a tax preparer or tax reviewer using your CPA firm’s weekly workload. Estimate how many more returns each hire could get through review.",
+    "seoTitle": "Tax Preparer vs. Tax Reviewer: Who Should Your CPA Firm Hire?",
+    "group": "Tax season",
+    "author": "craig",
+    "datePublished": "2026-12-31",
+    "dateModified": "2026-12-31",
+    "thumb": "/images/blog/tax-preparer-vs-tax-reviewer.webp",
+    "thumbAlt": "Tax preparer vs. tax reviewer, illustrated with a pencil and magnifying glass over Form 1040.",
+    "answer": "If complete files wait to be started, look at preparation capacity first. If clean drafts wait for a decision, look at review. If your partner spends Friday fixing the same errors, identify the cause before adding headcount.",
+    "sections": [
+      {
+        "title": "What would each person do with the same 1040?",
+        "text": "Imagine you’ve got 32 returns marked ready for review. You ask your partner how many she can finish by Friday. Her first question: which ones still need the rental schedules?\n\nSome of those 32 returns may need a reviewer. Others need a preparer to finish the work. A few may be waiting on the client.\n\nTake a client with two rental properties. The organizer shows both addresses, but the expense summary combines repairs into one number.\n\nThe preparer matches each invoice to a property where the records support it, ties the totals back to the summary and flags anything unclear. A useful note might read, “The $4,800 invoice has no property address. Can the client confirm which building it belongs to and what work was done?”\n\nThe reviewer checks the work against the records, considers whether the treatment is supported and decides what additional evidence the firm needs. If the invoice is already in the file and nobody opened it, that’s a different staffing problem from a judgment call about the work performed."
+      },
+      {
+        "title": "Check the last 20 files before you hire",
+        "text": "Pick 20 recent returns of similar complexity, including unfinished ones. For each, write down the last thing that stopped it moving and who could have moved it forward.\n\nUse a specific note such as “complete Monday, first assigned Thursday” or “draft finished Tuesday, reviewer first opened it Friday.” Record time spent waiting on the client separately. Neither hire can make a missing K-1 arrive sooner.\n\nThen look for repeat work. If six files went back because the preparer left out the same supporting schedule, add that schedule to the handoff checklist and test the next batch. You may get some reviewer time back before you add payroll."
+      },
+      {
+        "title": "How many more returns would each hire finish?",
+        "text": "Suppose 40 complete files arrive each week. Your team can prepare 32 and review 24. Another preparer could bring draft capacity to 44, but only 24 would get through review. A reviewer who adds 12 slots could get you to 32. That’s eight more returns a week, even though you bought 12 slots."
+      },
+      {
+        "title": "What if neither hire changes the result?",
+        "text": "Check the three numbers again. If you receive 18 complete files and can prepare and review 25, look at intake. If both teams can handle exactly 25 and you receive 40, adding one person to either side alone leaves the other side capped at 25.\n\nFor an existing backlog, make a separate plan. A reviewer might clear old drafts this week even if next month’s incoming work won’t justify a permanent hire. Use the [review backlog guide](https://www.accentraaccounting.com/blogs/tax-return-review-queue-cpa-firms) to work out how much time to reserve."
+      },
+      {
+        "title": "Give the next hire a clear assignment",
+        "text": "If preparation is behind, give a candidate a fictional return and ask for a draft, supporting workpapers and a short list of questions. Have your reviewer time how long it takes to check the work.\n\nIf review is behind, give a reviewer candidate a sample draft with a missing source document, a transcription error and a technical question. Ask what they’d send back, what they’d resolve and what they’d take to the partner. Their notes should tell the next person exactly what to do."
+      },
+      {
+        "title": "Are complete files waiting for a preparer?",
+        "text": "At Accentra, we organize source documents, prepare workpapers and draft returns under your reviewer’s direction. Your firm keeps final review and filing. Bring your weekly volume and return mix to the first conversation. There’s no need to share client records.\n\n[See what a dedicated tax preparer can take on](https://www.accentraaccounting.com/services/hire-dedicated-tax-preparer)."
+      }
+    ],
+    "related": [
+      "/services/hire-dedicated-tax-preparer",
+      "/services/tax-preparation",
+      "/blogs/tax-return-review-queue-cpa-firms",
+      "/blogs/hire-offshore-tax-preparer"
+    ],
+    "cta": "Discuss your tax season staffing"
+  },
+  {
     "path": "blogs/outsourcing-tax-preparation-to-india",
     "title": "Outsourcing Tax Preparation to India for US CPA Firms",
     "description": "Plan a US to India tax return handoff with a sample workday, a decision log and a checklist for approving access before the first live file.",
@@ -980,7 +1026,8 @@
       "/blogs/choosing-outsourced-tax",
       "/services/tax-preparation",
       "/blogs/tax-season-capacity-planning",
-      "/blogs"
+      "/blogs",
+      "/blogs/tax-preparer-vs-tax-reviewer"
     ],
     "answer": "Estimate review time by return type, then release drafts in batches that fit the available reviewer hours. Track the oldest ready file and recurring corrections so additional preparation work doesn’t create a larger queue.",
     "dateModified": "2026-12-15",
@@ -1401,7 +1448,8 @@
     "related": [
       "/services/tax-preparation",
       "/blogs/tax-preparation-handoff",
-      "/engagement-model"
+      "/engagement-model",
+      "/blogs/tax-preparer-vs-tax-reviewer"
     ],
     "headline": "More preparation capacity for your firm’s tax workflow.",
     "cta": "Discuss this role",

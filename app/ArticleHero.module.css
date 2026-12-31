@@ -90,3 +90,21 @@
   .avatar {width:44px;height:44px;}
   .byline p time {white-space:nowrap;}
 }
+
+/* Dedicated thumbnail layout for the tax staffing comparison. */
+.staffingHero img { object-fit: contain; object-position: center; width: 48%; background: #f4f6fb; }
+.staffingHero::after { background: none; display: none; }
+.staffingHero .intro h1, .staffingHero .intro p { max-width: 49%; }
+.staffingCalculator { margin: 22px 0; background: var(--pale); border: 1px solid var(--line); border-radius: 14px; padding: clamp(16px,3vw,26px); }
+.staffingCalculator h3 { margin-top: 0; }
+.staffingCalculator label { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 9px 0; border-bottom: 1px solid var(--line); font-size: 15px; }
+.staffingCalculator input { min-width: 0; width: 92px; padding: 8px; border: 1px solid #9facce; border-radius: 6px; background: #fff; color: var(--navy); font: inherit; }
+.staffingCalculator button { margin: 16px 0; }
+.staffingCalculator output { display: block; background: var(--navy); color: #fff; padding: 10px 16px; border-radius: 10px; margin-bottom: 16px; }
+.staffingCalculator output div { display: flex; justify-content: space-between; align-items: center; gap: 10px; padding: 8px 0; border-bottom: 1px solid #34456a; }
+.staffingCalculator output div:last-child { border: 0; }
+.staffingCalculator output strong { white-space: nowrap; }
+@media(max-width:760px) {
+  .staffingHero img { width: 100%; height: auto; max-height: 235px; bottom: 0; }
+  .staffingHero .intro h1, .staffingHero .intro p { max-width: none; }
+}
